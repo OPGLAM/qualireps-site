@@ -27,5 +27,6 @@ export const NAV = [
   { href: '/', label: 'Home' },
   { href: '/how-it-works', label: 'How it works' },
   { href: '/forms', label: 'Forms' },
+  { href: '/science/training-to-failure', label: 'Science' },
   { href: '/pricing', label: 'Pricing' },
 ];

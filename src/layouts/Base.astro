@@ -41,15 +41,16 @@ const ogImageUrl = new URL(ogImage, Astro.site).href;
 
 // Primary header nav. Active state is derived from `path`: Home matches only
 // the root; the others match their section (so /forms/{slug} keeps Forms lit).
-const navItems = [
+const navItems: { href: string; label: string; section?: string }[] = [
   { href: '/', label: 'Home' },
   { href: '/how-it-works', label: 'How it works' },
   { href: '/forms', label: 'Forms' },
+  { href: '/science/training-to-failure', label: 'Science', section: '/science' },
   { href: '/pricing', label: 'Pricing' },
 ];
-function isActive(href: string): boolean {
+function isActive(href: string, section?: string): boolean {
   if (href === '/') return path === '/';
-  const base = href.replace(/\/$/, '');
+  const base = (section ?? href).replace(/\/$/, '');
   return path === base || path.startsWith(`${base}/`);
 }
 ---
@@ -116,7 +117,7 @@ function isActive(href: string): boolean {
             navItems.map((item) => (
               <a
                 href={item.href}
-                aria-current={isActive(item.href) ? 'page' : undefined}
+                aria-current={isActive(item.href, item.section) ? 'page' : undefined}
               >
                 {item.label}
               </a>
@@ -139,6 +140,7 @@ function isActive(href: string): boolean {
         <nav aria-label="Footer">
           <a href="/how-it-works">How it works</a>
           <a href="/forms">Forms</a>
+          <a href="/science/training-to-failure">Science</a>
           <a href="/pricing">Pricing</a>
           <a href="/privacy">Privacy</a>
           <a href="/terms">Terms</a>

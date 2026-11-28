@@ -105,7 +105,7 @@ const rules: Rule[] = [
     h: 'What the app does not do',
     items: [
       'No program. No imposed goal. No automatic move to the next level or the next load.',
-      'It never asks you to go to failure.',
+      'It never asks you to go to failure. Why stop short of failure? See <a href="/science/training-to-failure">what the research says</a>.',
       'The app shows when the next set is safe. What you train stays your decision.',
     ],
   },
@@ -238,6 +238,11 @@ const rules: Rule[] = [
   .rule-body li :global(em) {
     font-style: normal;
     color: var(--accent-hi);
+  }
+  .rule-body li :global(a) {
+    color: var(--accent-hi);
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
   .rule-body li :global(strong) {
     font-weight: 600;

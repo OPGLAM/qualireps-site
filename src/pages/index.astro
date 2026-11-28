@@ -209,7 +209,7 @@ const faqs = [
           <div class="principles">
             <div class="p"><span class="n">01</span><div><span class="t">The next set.</span><span class="d">Given as a range, sized from your max: from half your max for strength to your max minus 3 for muscle. Always at least two reps short of your max. You choose where to land.</span></div></div>
             <div class="p"><span class="n">02</span><div><span class="t">The rest.</span><span class="d">After each set, tap how many reps you had left: 0, 1, 2 or 3+. The rest follows: two, three or five minutes. A set with nothing left is a maximal effort, and that exercise rests for 24 hours; well below your max, the app asks first.</span></div></div>
-            <div class="p"><span class="n">03</span><div><span class="t">Your max.</span><span class="d">Set it with a check set: as many clean reps as you can while keeping 2 in reserve. For a hold, a check hold: stop at the first sign your position slips. No failure, no 24-hour rest. A full test is there if you want it; it rests that exercise for 24 hours.</span></div></div>
+            <div class="p"><span class="n">03</span><div><span class="t">Your max.</span><span class="d">Set it with a check set: as many clean reps as you can while keeping 2 in reserve. For a hold, a check hold: stop at the first sign your position slips. No failure, no 24-hour rest. A full test is there if you want it; it rests that exercise for 24 hours.</span><span class="d research-line">Why stop short of failure? See <a href="/science/training-to-failure" class="inline-link">what the research says</a>.</span></div></div>
           </div>
           <p class="after-grid">
             The next set button stays off until the rest is over. The rules are
@@ -715,6 +715,10 @@ const faqs = [
     color: var(--fg-mute);
     font-size: 15px;
     line-height: 1.6;
+  }
+  .principles .research-line {
+    display: block;
+    margin-top: 6px;
   }
   .dash-list {
     list-style: none;
