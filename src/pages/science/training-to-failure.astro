@@ -1,0 +1,292 @@
+---
+// Science page (2026-11-28): training to failure, what the research says.
+// Copy validated by Olivier (English), with the changes listed in the
+// science-page report: the 2016 Int J Sports Med study cited by its authors,
+// the RIR scale's stated purpose (Zourdos et al. 2016, abstract), and the
+// muscle bullet (the app has no Focus setting since lot B: the range's high end).
+// App rules checked against qualireps-v2 @ c52ff14 and /how-it-works.
+// Sources, their checks and the JSON-LD: src/lib/science.ts.
+import Base from '../../layouts/Base.astro';
+import {
+  SCIENCE_DESCRIPTION,
+  SCIENCE_HEADLINE,
+  SCIENCE_PATH,
+  SCIENCE_TITLE,
+  SOURCES,
+  doiUrl,
+  pmcUrl,
+  scienceJsonLd,
+  sourceByCite,
+} from '../../lib/science';
+
+const ref = (cite: string) => `#${sourceByCite(cite).id}`;
+---
+
+<Base
+  title={SCIENCE_TITLE}
+  description={SCIENCE_DESCRIPTION}
+  path={SCIENCE_PATH}
+  ogType="article"
+  jsonLd={[scienceJsonLd()]}
+>
+  <div class="wrap">
+    <article class="sci">
+      <header class="sci-head">
+        <div class="eyebrow">Science</div>
+        <h1>{SCIENCE_HEADLINE}</h1>
+        <p class="date">Published <time datetime="2026-11">November 2026</time></p>
+        <p class="lead">
+          <strong>Short answer: for strength, no.</strong> Stopping a couple of reps short of failure builds
+          strength about as well as going all the way, and you recover faster. For muscle size, getting close to
+          failure matters more — close, not necessarily all the way.
+        </p>
+        <p>
+          Training to failure means continuing a set until you cannot complete another rep in good form.
+          Submaximal training means stopping before that point, with reps left in reserve (RIR).
+        </p>
+      </header>
+
+      <section class="sci-section">
+        <h2>What the research reviews say</h2>
+        <p>
+          In 2026, the American College of Sports Medicine published a position stand built on 137 systematic
+          reviews and more than 30,000 participants. Its conclusion on this point is direct: "Completing sets to
+          fatigue (momentary muscular failure) does not enhance gains in strength, hypertrophy, and power." It
+          counts bodyweight exercises and resistance bands as resistance training too, and notes that the evidence
+          is not precise enough to set an exact number of reps in reserve (<a href={ref('ACSM 2026')}>ACSM 2026</a>).
+        </p>
+        <p>
+          A 2022 meta-analysis of 15 studies found no significant difference between failure and non-failure
+          training, for strength or for muscle size. When the total amount of work was not matched, stopping short
+          of failure came out slightly ahead for strength. In trained lifters, the analysis found an advantage for
+          failure on muscle size (<a href={ref('Grgic et al. 2022')}>Grgic et al. 2022</a>).
+        </p>
+        <p>
+          An earlier meta-analysis of eight studies, as corrected by its erratum, also found similar strength gains
+          with and without failure (<a href={ref('Davies et al. 2016')}>Davies et al. 2016</a>).
+        </p>
+        <p>
+          A 2024 analysis looked at how close to failure sets were stopped, measured in reps in reserve. Strength
+          gains stayed similar across a wide range of reps in reserve. Muscle growth improved as sets ended closer
+          to failure (<a href={ref('Robinson et al. 2024')}>Robinson et al. 2024</a>).
+        </p>
+        <p>
+          A 2023 meta-analysis focused on muscle size found only a trivial advantage for failure overall, and no
+          evidence that going to momentary failure beats stopping short
+          (<a href={ref('Refalo et al. 2023')}>Refalo et al. 2023</a>).
+        </p>
+      </section>
+
+      <section class="sci-section">
+        <h2>Fatigue and recovery</h2>
+        <p>
+          Failure has a cost that results tables don't show: recovery. In a 2017 study of trained lifters, sets
+          taken to failure slowed recovery by up to 24 to 48 hours compared with stopping short, even when the
+          total work was the same (<a href={ref('Morán-Navarro et al. 2017')}>Morán-Navarro et al. 2017</a>). In a
+          2016 study, three sets of eight to failure still reduced jump height 48 hours later, while three sets of
+          four with the same load had recovered within six hours
+          (<a href={ref('González-Badillo et al. 2016')}>González-Badillo et al. 2016</a>).
+        </p>
+        <p>Faster recovery matters if you want to practise a movement often.</p>
+      </section>
+
+      <section class="sci-section">
+        <h2>Estimating your reps in reserve</h2>
+        <p>
+          Stopping short only works if you can tell how many reps you have left. People are reasonably good at it,
+          with a bias: on average, they underestimate the reps they have left by about one
+          (<a href={ref('Halperin et al. 2022')}>Halperin et al. 2022</a>). Estimates are more accurate close to
+          failure and on shorter sets, and less accurate far from failure and on long sets
+          (<a href={ref('Halperin et al. 2022')}>Halperin et al. 2022</a>;
+          <a href={ref('Zourdos et al. 2021')}>Zourdos et al. 2021</a>). The reps-in-reserve scale was introduced
+          as a practical way to regulate the daily training load
+          (<a href={ref('Zourdos et al. 2016')}>Zourdos et al. 2016</a>).
+        </p>
+        <p>
+          Two practical consequences: keep a margin of a couple of reps rather than aiming for exactly one, and
+          re-check your max from time to time, because your estimate drifts.
+        </p>
+      </section>
+
+      <section class="sci-section">
+        <h2>What the research does not say</h2>
+        <ul class="dash">
+          <li>It does not show that stopping short prevents injuries. None of these studies measured that.</li>
+          <li>
+            It does not show that stopping short builds more muscle than failure. For muscle size, getting closer
+            to failure seems to help.
+          </li>
+          <li>
+            Most of these studies involved young adults lifting weights. The ACSM counts bodyweight training as
+            resistance training, but few studies test bodyweight exercises directly.
+          </li>
+        </ul>
+      </section>
+
+      <section class="sci-section">
+        <h2>How QualiReps applies it</h2>
+        <p>
+          QualiReps is a strength log built on submaximal training: every set stops short of failure, with reps
+          left in reserve — even when you measure your max.
+        </p>
+        <ul class="dash">
+          <li>Every set is sized from your max and stays at least two reps short of it.</li>
+          <li>
+            After each set, you note how many reps were left: 0, 1, 2 or 3+. The harder it was, the longer the
+            rest: 2, 3 or 5 minutes.
+          </li>
+          <li>
+            To update your max without going to failure, a check set stops with two reps left, and a check hold
+            stops at the first sign your position slips. Neither needs a 24-hour rest.
+          </li>
+          <li>
+            A set that truly reaches your max counts as a max test: that exercise rests for 24 hours. Your other
+            exercises are not affected.
+          </li>
+          <li>
+            If muscle size is your main goal, aim for the high end of each range: it brings sets closer to your
+            max, still with a margin.
+          </li>
+        </ul>
+        <p>QualiReps applies these findings. It is not endorsed by the ACSM or by any of the authors cited.</p>
+        <div class="sci-cta">
+          <a href="/how-it-works" class="btn btn-ghost">See how it works →</a>
+          <a href="/#install" class="btn btn-primary">Install QualiReps — free</a>
+        </div>
+      </section>
+
+      <section class="sci-section sources" aria-labelledby="sources">
+        <h2 id="sources">Sources</h2>
+        <ol class="source-list">
+          {
+            SOURCES.map((s) => (
+              <li id={s.id}>
+                {s.authors} ({s.year}). {s.title}. <em>{s.journal}</em>, {s.locator}.{' '}
+                <a href={doiUrl(s.doi)}>{doiUrl(s.doi)}</a>
+                {s.pmc && (
+                  <>
+                    {' · '}
+                    <a href={pmcUrl(s.pmc)}>Free full text ({s.pmc})</a>
+                  </>
+                )}
+                {s.erratum && (
+                  <span class="erratum">
+                    {s.erratum.title}. <em>{s.journal}</em>, {s.erratum.locator}.{' '}
+                    <a href={doiUrl(s.erratum.doi)}>{doiUrl(s.erratum.doi)}</a>
+                  </span>
+                )}
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+    </article>
+  </div>
+</Base>
+
+<style>
+  .sci {
+    padding: clamp(32px, 5vw, 64px) 0 clamp(48px, 7vw, 96px);
+    max-width: 72ch;
+  }
+  .sci-head {
+    margin-bottom: clamp(28px, 4vw, 44px);
+  }
+  .sci-head .eyebrow {
+    margin-bottom: 20px;
+  }
+  .sci h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0 0 14px;
+    color: var(--fg);
+  }
+  .date {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: var(--fg-mute);
+    margin: 0 0 24px;
+  }
+  .sci .lead {
+    font-size: clamp(17px, 1.6vw, 20px);
+  }
+  .sci p,
+  .dash li,
+  .source-list li {
+    color: var(--fg);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .sci p {
+    margin: 0 0 1rem;
+  }
+  .sci p strong {
+    font-weight: 600;
+  }
+  .sci-section {
+    padding: clamp(24px, 3vw, 36px) 0;
+    border-top: 1px solid var(--hairline-soft);
+  }
+  .sci-section h2 {
+    font-size: clamp(20px, 2.2vw, 26px);
+    margin: 0 0 16px;
+    color: var(--fg);
+  }
+  .sci a:not(.btn) {
+    color: var(--accent-hi);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    overflow-wrap: anywhere;
+  }
+  .dash {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+  }
+  .dash li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin: 0 0 0.8rem;
+  }
+  .dash li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .sci-cta {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .source-list {
+    list-style: decimal;
+    margin: 0;
+    padding-left: 1.75rem;
+  }
+  .source-list li {
+    margin: 0 0 1rem;
+    font-size: 15px;
+    padding-left: 4px;
+    scroll-margin-top: 120px;
+  }
+  .source-list li::marker {
+    color: var(--fg-mute);
+    font-family: var(--font-mono);
+    font-size: 13px;
+  }
+  .source-list li:target {
+    outline: 1px solid var(--accent);
+    outline-offset: 6px;
+  }
+  .source-list em {
+    font-style: italic;
+  }
+  .erratum {
+    display: block;
+    margin-top: 4px;
+  }
+</style>

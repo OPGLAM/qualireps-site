@@ -25,3 +25,6 @@ Thumbs.db
 # build (Vercel) has no access to that sibling repo, so the synced fiches must
 # be in version control for the build to succeed. Re-sync + commit when the app
 # content changes.
+
+# Local captures (science page, 2026-11-28)
+screenshots/output/
