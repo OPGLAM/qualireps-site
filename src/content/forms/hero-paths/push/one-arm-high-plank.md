@@ -41,4 +41,4 @@ Short breaths behind a firm brace; never release the trunk to breathe. Think "br
 - *Easier:* feet wider; rest the fingertips of the free hand on the floor for balance, taking less weight on them over time.
 
 ## Dose
-Test a clean max hold on each side; hold half of the weaker side (rounded down to whole seconds, 30 s at most) per set, same duration both sides, weaker side first. Stop each hold well short of form failure.
+Measure your max with a check hold on each side: hold until the first sign your position is slipping, then stop — the time held is your max. A full test stays possible. Hold half of the weaker side (rounded down to whole seconds, 30 s at most) per set, same duration both sides, weaker side first. Stop each hold well short of form failure.
