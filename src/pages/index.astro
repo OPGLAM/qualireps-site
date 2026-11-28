@@ -29,17 +29,19 @@ const shots = [
   { src: shotCustom, caption: 'Your own exercises, with loads', alt: 'Custom exercise form: reps or seconds, bilateral or unilateral, With load set to 10 kg (kg or lb) — “Pick a load you can lift 5 to 10 times in clean form. Your max is tied to it.” — and a criterion of 10 reps: “When your max reaches it, the app suggests a heavier load.”' },
 ];
 
-// "Built on research": each claim links to its source (opens in a new tab).
+// "Built on research": each claim links to its source (opens in a new tab):
+// the article itself, by its DOI or on PubMed — never a press release or a
+// commentary (checked 2026-11-28).
 const studies = [
   {
-    text: '<strong>Early strength comes mostly from your nervous system</strong>: after four weeks of training, motor units fired about 17% faster.',
+    text: '<strong>Early strength comes mostly from your nervous system</strong>: after four weeks of training, motor units fired faster, by about 3 impulses per second.',
     label: 'Del Vecchio et al., 2019 →',
-    href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6441901',
+    href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6441907/',
   },
   {
     text: '<strong>Stopping short of failure builds strength about as well as going all the way</strong>, and you recover faster.',
-    label: 'Meta-analysis of 55 studies →',
-    href: 'https://www.fau.edu/newsdesk/articles/muscle-growth-strength-study',
+    label: 'Robinson et al., 2024 →',
+    href: 'https://doi.org/10.1007/s40279-024-02069-2',
   },
   {
     text: '<strong>Sets kept well short of failure are recovered from within hours; sets taken to failure take one to two days.</strong> That is why QualiReps measures your max with 2 reps in reserve, and why a full test to failure starts a 24-hour recovery.',
@@ -49,7 +51,7 @@ const studies = [
   {
     text: '<strong>Adding reps or adding load: both make you stronger.</strong> You choose when to move up.',
     label: 'Plotkin et al., 2022 →',
-    href: 'https://peerj.com/articles/14142',
+    href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/',
   },
 ];
 
