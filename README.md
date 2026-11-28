@@ -48,7 +48,7 @@ qualireps-site/
 ├─ public/
 │  ├─ fonts/               # self-hosted Inter (variable, latin woff2)
 │  ├─ icons/               # favicon + app icons
-│  ├─ og-default.svg       # single brand OG image (V1 placeholder — see below)
+│  ├─ og-default.svg/.png  # single brand OG image (the PNG is the one used — see below)
 │  └─ robots.txt
 └─ src/
    ├─ content.config.ts    # `forms` collection (zod schema)
@@ -96,9 +96,10 @@ exact on Windows too.
    the real TWA package name from Play Console (must match the Digital Asset
    Links published for `qualireps.app`). Note: all Play markup is currently
    gated out by `PLAY_TWA_ENABLED = false` (Play TWA postponed to V1.5).
-2. **OG image** (`public/og-default.svg`) is a single brand placeholder used on
-   every page. Replace with a designed 1200×630 PNG (and update `OG_IMAGE` in
-   `src/lib/site.ts`). Per-page OG generation is deferred to Phase 2.
+2. **OG image**: every page points to `public/og-default.png` (1200×630, with
+   its width, height and alt tags), rendered on 2026-11-28 from
+   `public/og-default.svg` in Chromium with the site's Inter font. Re-render
+   the PNG after changing the SVG. Per-page OG generation is deferred to Phase 2.
 3. **Play badge** (`src/components/PlayBadge.astro`) is an in-house rendition.
    Consider swapping Google's official badge artwork to follow their branding
    guidelines.
