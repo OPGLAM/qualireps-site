@@ -32,7 +32,7 @@ const shots = [
 // "Built on research": each claim links to its source (opens in a new tab):
 // the article itself, by its DOI or on PubMed — never a press release or a
 // commentary (checked 2026-11-28).
-const studies = [
+const studies: { text: string; label: string; href: string; more?: { label: string; href: string } }[] = [
   {
     text: '<strong>Early strength comes mostly from your nervous system</strong>: after four weeks of training, motor units fired faster, by about 3 impulses per second.',
     label: 'Del Vecchio et al., 2019 →',
@@ -47,6 +47,7 @@ const studies = [
     text: '<strong>Sets kept well short of failure are recovered from within hours; sets taken to failure take one to two days.</strong> That is why QualiReps measures your max with 2 reps in reserve, and why a full test starts a 24-hour recovery.',
     label: 'Morán-Navarro et al., 2017 →',
     href: 'https://pubmed.ncbi.nlm.nih.gov/28965198/',
+    more: { label: 'González-Badillo et al., 2016 →', href: 'https://doi.org/10.1055/s-0035-1564254' },
   },
   {
     text: '<strong>Adding reps or adding load: both make you stronger.</strong> You choose when to move up.',
@@ -210,8 +211,8 @@ const faqs = [
         <div class="body">
           <div class="principles">
             <div class="p"><span class="n">01</span><div><span class="t">The next set.</span><span class="d">Given as a range, sized from your max: from half your max for strength to your max minus 3 for muscle. Always at least two reps short of your max. You choose where to land.</span></div></div>
-            <div class="p"><span class="n">02</span><div><span class="t">The rest.</span><span class="d">After each set, tap how many reps you had left: 0, 1, 2 or 3+. The rest follows: two, three or five minutes. A set with nothing left is a maximal effort, and that exercise rests for 24 hours; well below your max, the app asks first.</span></div></div>
-            <div class="p"><span class="n">03</span><div><span class="t">Your max.</span><span class="d">Set it with a check set: as many clean reps as you can while keeping 2 in reserve. For a hold, a check hold: stop at the first sign your position slips. No failure, no 24-hour rest. A full test is there if you want it; it rests that exercise for 24 hours.</span><span class="d research-line">Why stop short of failure? See <a href="/science/training-to-failure" class="inline-link">what the research says</a>.</span></div></div>
+            <div class="p"><span class="n">02</span><div><span class="t">The rest.</span><span class="d">After each set, tap how many reps you had left: 0, 1, 2 or 3+. The rest follows: two, three or five minutes. A set with nothing left is a maximal effort, and that exercise rests for 24 hours; the app asks you to confirm first, and well below your max, whether it really was your limit.</span></div></div>
+            <div class="p"><span class="n">03</span><div><span class="t">Your max.</span><span class="d">Set it with a check set: as many clean reps as you can while keeping 2 in reserve. For a hold, a check hold: stop at the first sign your position slips. No 24-hour rest. A full test is there if you want it; it rests that exercise for 24 hours.</span><span class="d research-line">Why stop short of failure? See <a href="/science/training-to-failure" class="inline-link">what the research says</a>.</span></div></div>
           </div>
           <p class="after-grid">
             The next set button stays off until the rest is over. The rules are
@@ -241,7 +242,12 @@ const faqs = [
             studies.map((s) => (
               <li>
                 <span class="claim" set:html={s.text} />
-                <a class="study-link" href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a>
+                <span class="study-links">
+                  <a class="study-link" href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a>
+                  {s.more && (
+                    <a class="study-link" href={s.more.href} target="_blank" rel="noopener noreferrer">{s.more.label}</a>
+                  )}
+                </span>
               </li>
             ))
           }
@@ -802,6 +808,11 @@ const faqs = [
   .studies .claim :global(strong) {
     color: var(--fg);
     font-weight: 600;
+  }
+  .study-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
   }
   .study-link {
     font-family: var(--font-mono);
