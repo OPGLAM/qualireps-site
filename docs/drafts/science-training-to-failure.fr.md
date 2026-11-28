@@ -48,12 +48,12 @@ Deux conséquences pratiques : gardez une marge d'une ou deux répétitions plut
 
 ## Comment QualiReps l'applique
 
-QualiReps est un carnet de force fondé sur l'entraînement sous-maximal : chaque série s'arrête avant l'échec, avec des répétitions en réserve — même quand vous mesurez votre max.
+QualiReps est un carnet d'entraînement de force fondé sur l'entraînement sous-maximal : chaque série s'arrête avant l'échec, avec des répétitions en réserve, et le max se mesure sans aller à l'échec.
 
 - Chaque série est calculée à partir de votre max et reste à au moins deux répétitions de celui-ci.
 - Après chaque série, vous notez combien de répétitions il restait : 0, 1, 2 ou 3+. Plus c'était dur, plus le repos est long : 2, 3 ou 5 minutes.
 - Pour mettre à jour votre max sans aller à l'échec, une série de contrôle s'arrête avec deux répétitions en réserve, et un Check hold s'arrête au premier signe que votre position se dégrade. Ni l'une ni l'autre ne demande 24 heures de repos.
-- Une série qui atteint vraiment votre max compte comme un test de max : cet exercice se repose 24 heures. Vos autres exercices ne sont pas concernés.
+- Un test de max, ou toute série terminée sans répétition en réserve, est suivi de 24 heures de repos pour cet exercice. Vos autres exercices ne sont pas concernés.
 - Si le volume musculaire est votre objectif principal, visez le haut de chaque fourchette : il rapproche les séries de votre max, toujours avec une marge.
 
 QualiReps applique ces résultats. L'application n'est approuvée ni par l'ACSM ni par aucun des auteurs cités.
