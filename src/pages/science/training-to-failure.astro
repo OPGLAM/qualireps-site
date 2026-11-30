@@ -6,7 +6,13 @@
 // muscle bullet (the app has no Focus setting since lot B: the range's high end).
 // App rules checked against qualireps-v2 @ c52ff14 and /how-it-works.
 // Sources, their checks and the JSON-LD: src/lib/science.ts.
+// English only for now: `PAGE_LANGS` (src/i18n/index.ts) lists it under
+// '/science' with ['en'], so no /fr|de|es version is linked or declared. Part B
+// of the i18n lot moves this markup to a view taking `lang` (like
+// src/views/HowItWorksPage.astro), adds src/pages/[lang]/science/… and the
+// language to PAGE_LANGS.
 import Base from '../../layouts/Base.astro';
+import { routeLangs } from '../../i18n';
 import {
   SCIENCE_DESCRIPTION,
   SCIENCE_HEADLINE,
@@ -26,6 +32,7 @@ const ref = (cite: string) => `#${sourceByCite(cite).id}`;
   title={SCIENCE_TITLE}
   description={SCIENCE_DESCRIPTION}
   path={SCIENCE_PATH}
+  langs={routeLangs(SCIENCE_PATH)}
   ogType="article"
   jsonLd={[scienceJsonLd()]}
 >

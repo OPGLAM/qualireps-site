@@ -1,0 +1,14 @@
+---
+// The same page in French, German and Spanish (/fr, /de, /es). Markup and
+// logic: src/views/PricingPage.astro; texts: src/i18n/<lang>.ts.
+import View from '../../views/PricingPage.astro';
+import { langStaticPaths, type Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return langStaticPaths();
+}
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<View lang={lang} />

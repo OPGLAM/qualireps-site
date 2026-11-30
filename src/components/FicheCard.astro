@@ -1,21 +1,23 @@
 ---
-/** Form-sheet preview card for the /forms/ index. */
+/** Form-sheet preview card for the guide index (any language). */
 import type { FormEntry } from '../lib/content';
 import { exerciseName, essenceLine, ficheSlug } from '../lib/content';
+import { fmt, localizePath, t, type Lang } from '../i18n';
 
 interface Props {
   entry: FormEntry;
+  lang?: Lang;
 }
-const { entry } = Astro.props;
+const { entry, lang = 'en' } = Astro.props;
 const name = exerciseName(entry);
 const essence = essenceLine(entry);
 const slug = ficheSlug(entry);
 const level = entry.data.level;
 ---
 
-<a class="fiche-card" href={`/forms/${slug}`}>
+<a class="fiche-card" href={localizePath(`/forms/${slug}`, lang)}>
   <span class="fiche-card__head">
-    {level !== null && <span class="fiche-card__level">L{level}</span>}
+    {level !== null && <span class="fiche-card__level">{fmt(t(lang).forms.levelBadge, { n: level })}</span>}
     <span class="fiche-card__name">{name}</span>
   </span>
   {essence && <span class="fiche-card__essence">{essence}</span>}

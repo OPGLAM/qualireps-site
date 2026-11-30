@@ -22,7 +22,14 @@ export const ROOT = path.resolve(__dirname, '..');
 /** Folder of the source repo that holds the guides. */
 export const SOURCE_DIR = 'coach-content';
 
-/** Where the guides land in this site. */
+/**
+ * The language folders copied from SOURCE_DIR (`coach-content/en/`,
+ * `coach-content/fr/`…): the site's languages. Anything else in
+ * coach-content/ is not copied.
+ */
+export const LANG_DIRS = ['en', 'fr', 'de', 'es'];
+
+/** Where the guides land in this site (`src/content/forms/<lang>/`). */
 export const DEST = path.resolve(ROOT, 'src', 'content', 'forms');
 
 /** File recording the qualireps-v2 commit the guides were copied from. */
@@ -35,7 +42,10 @@ export function v2Dir() {
     : path.resolve(ROOT, '..', 'qualireps-v2');
 }
 
-/** True when `dir` is a git checkout we can read. */
+/**
+ * True when `dir` is a git checkout we can read.
+ * @param {string} dir
+ */
 export function isGitRepo(dir) {
   if (!existsSync(dir)) return false;
   try {
@@ -58,22 +68,30 @@ export function git(cwd, args) {
   });
 }
 
-/** Full 40-char SHA for `rev`, or throws if it is not a commit in `dir`. */
+/**
+ * Full 40-char SHA for `rev`, or throws if it is not a commit in `dir`.
+ * @param {string} dir
+ * @param {string} rev
+ */
 export function resolveCommit(dir, rev) {
   return git(dir, ['rev-parse', '--verify', '--quiet', `${rev}^{commit}`])
     .toString()
     .trim();
 }
 
-/** Markdown is compared and stored with LF line endings. */
+/**
+ * Markdown is compared and stored with LF line endings.
+ * @param {string} text
+ */
 export function normalize(text) {
   return text.replace(/\r\n/g, '\n');
 }
 
 /**
- * Reads `coach-content/` at commit `sha` via `git archive`, independent of the
- * working tree. Returns a map of path (relative to coach-content/, forward
- * slashes) → file text.
+ * Reads the language folders of `coach-content/` (LANG_DIRS) at commit `sha`
+ * via `git archive`, independent of the working tree. Returns a map of path
+ * (relative to coach-content/, forward slashes, e.g. `fr/kb-press-path.md`) →
+ * file text.
  *
  * @param {string} dir
  * @param {string} sha
@@ -85,7 +103,9 @@ export function readSourceAt(dir, sha) {
   for (const entry of parseTar(tar)) {
     const prefix = `${SOURCE_DIR}/`;
     if (!entry.name.startsWith(prefix)) continue;
-    files.set(entry.name.slice(prefix.length), entry.data.toString('utf8'));
+    const rel = entry.name.slice(prefix.length);
+    if (!LANG_DIRS.includes(rel.split('/')[0])) continue;
+    files.set(rel, entry.data.toString('utf8'));
   }
   return files;
 }
@@ -105,6 +125,7 @@ function parseTar(buf) {
   while (offset + 512 <= buf.length) {
     const header = buf.subarray(offset, offset + 512);
     if (header.every((b) => b === 0)) break;
+    /** @param {number} start @param {number} len */
     const field = (start, len) =>
       header.subarray(start, start + len).toString('utf8').replace(/\0.*$/s, '');
     const size = parseInt(field(124, 12).trim() || '0', 8);

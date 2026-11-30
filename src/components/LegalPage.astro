@@ -1,46 +1,57 @@
 ---
 /**
- * A legal page (lot L5): Terms, Privacy, Refund (website and Google Play) and
- * the Legal notice, each in English and in French with the same value. The
- * text is the repo-root markdown (TERMS.md / TERMS.fr.md…), the single source
- * the app also copies (qualireps-v2 `npm run sync-legal`). Paragraphs about
- * buying on this website sit between `<!-- web-only -->` markers: the site
- * shows them, the Android app leaves them out.
+ * A legal page (lot L5, extended to German and Spanish): Terms, Privacy,
+ * Refund (website and Google Play) and the Legal notice, each in every
+ * language that has its file, with the same value. The text is the repo-root
+ * markdown (TERMS.md / TERMS.fr.md / TERMS.de.md / TERMS.es.md…), the single
+ * source the app also copies (qualireps-v2 `npm run sync-legal`). Paragraphs
+ * about buying on this website sit between `<!-- web-only -->` markers: the
+ * site shows them, the Android app leaves them out. The German and Spanish
+ * versions carry a proposed language clause after an HTML comment
+ * `<!-- PROPOSED CLAUSE … -->`: rendered as written (the owner validates it
+ * before any merge to main).
  *
- * Each page links to its other language and declares both with hreflang.
+ * Each page links to its other language versions and declares them with
+ * hreflang (Base.astro). Title and description: src/i18n/<lang>.ts, `legal`.
  */
 import Base from '../layouts/Base.astro';
+import { LANG_NAMES, localizePath, t, type Lang } from '../i18n';
+import { LEGAL_DOCS, legalLangs, legalModule, type LegalDoc } from '../lib/legal';
 
 interface Props {
-  title: string;
-  description: string;
-  lang: 'en' | 'fr';
-  /** The English path, e.g. "/terms"; the French one is "/fr" + it. */
-  enPath: string;
+  doc: LegalDoc;
+  lang: Lang;
 }
 
-const { title, description, lang, enPath } = Astro.props;
-const frPath = `/fr${enPath}`;
-const path = lang === 'fr' ? frPath : enPath;
-const other = lang === 'fr' ? { href: enPath, label: 'English version', hreflang: 'en' } : { href: frPath, label: 'Version française', hreflang: 'fr' };
+const { doc, lang } = Astro.props;
+const { route } = LEGAL_DOCS[doc];
+const d = t(lang);
+const { title, description } = d.legal[doc];
+const langs = legalLangs(doc);
+const page = await legalModule(doc, lang);
+if (!page) throw new Error(`No ${doc} page in ${lang}`);
+const { Content } = page;
+const others = langs
+  .filter((code) => code !== lang)
+  .map((code) => ({ code, href: localizePath(route, code), label: LANG_NAMES[code] }));
 ---
 
-<Base
-  title={title}
-  description={description}
-  path={path}
-  lang={lang}
-  alternates={[
-    { lang: 'en', path: enPath },
-    { lang: 'fr', path: frPath },
-  ]}
->
+<Base title={title} description={description} path={route} lang={lang} langs={langs}>
   <div class="wrap">
-    <p class="lang-switch">
-      <a href={other.href} hreflang={other.hreflang} lang={other.hreflang}>{other.label}</a>
-    </p>
+    {
+      others.length > 0 && (
+        <p class="lang-switch" aria-label={d.legal.otherVersionsLabel}>
+          {others.map((o, i) => (
+            <Fragment>
+              {i > 0 && <span aria-hidden="true"> · </span>}
+              <a href={o.href} hreflang={o.code} lang={o.code}>{o.label}</a>
+            </Fragment>
+          ))}
+        </p>
+      )
+    }
     <article class="prose legal">
-      <slot />
+      <Content />
     </article>
   </div>
 </Base>
@@ -48,6 +59,12 @@ const other = lang === 'fr' ? { href: enPath, label: 'English version', hreflang
 <style>
   .legal {
     padding: 0 0 2rem;
+    overflow-wrap: break-word;
+  }
+  /* Long compound words (German "Nutzungsbedingungen") would overflow a
+     360 px screen in the large title: hyphenate in the page's language. */
+  .legal:not(:lang(en)) {
+    hyphens: auto;
   }
   .lang-switch {
     margin: 0;

@@ -1,0 +1,140 @@
+---
+// Buy, in every language (routes: src/pages/buy.astro,
+// src/pages/[lang]/buy.astro). Texts: src/i18n/<lang>.ts, `buy` and `offer`.
+// The checkout's own language and the language of the license e-mail are
+// part B of the i18n lot (Paddle `settings.locale`, custom data).
+import Base from '../layouts/Base.astro';
+import PaddlePrice from '../components/PaddlePrice.astro';
+import { priceHtml } from '../lib/site';
+import { fmt, localizeLinks, t, type Lang } from '../i18n';
+
+// Prerendered. Paddle.js is loaded + initialized once by <PaddlePrice />, which
+// also drives the localized price display. This page only wires the checkout
+// button to that shared init (window.__qrPaddle).
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const d = t(lang);
+const b = d.buy;
+/** A dictionary HTML text: `{price}` filled, internal links in this language. */
+const html = (text: string) => localizeLinks(fmt(text, { price: priceHtml() }), lang);
+
+const title = b.title;
+const description = b.description;
+---
+
+<Base title={title} description={description} path="/buy" lang={lang} noindex>
+  <div class="wrap">
+    <article class="buy">
+      <div class="eyebrow">{b.eyebrow}</div>
+      <h1>{b.h1}</h1>
+      <p class="lead" set:html={html(b.leadHtml)} />
+
+      <ul class="buy-list">
+        {d.offer.paid.map((f) => <li>{f}</li>)}
+      </ul>
+
+      <button id="buy-btn" class="btn btn-primary" type="button" set:html={html(b.buttonHtml)} />
+      <p id="buy-error" class="buy-error" hidden>{b.error}</p>
+
+      <p class="fine" set:html={html(b.fineHtml)} />
+    </article>
+  </div>
+
+  <!-- Loads + initializes Paddle.js once, and drives the localized price. -->
+  <PaddlePrice />
+
+  <script is:inline>
+    (function () {
+      var btn = document.getElementById('buy-btn');
+      var err = document.getElementById('buy-error');
+      function fail() {
+        if (btn) btn.disabled = true;
+        if (err) err.hidden = false;
+      }
+      // <PaddlePrice /> renders above this script, so __qrPaddle is set by now.
+      var paddle = window.__qrPaddle;
+      if (!paddle) {
+        fail();
+        return;
+      }
+      paddle.ready.then(function (ok) {
+        if (!ok) {
+          fail();
+          return;
+        }
+        if (btn) {
+          btn.addEventListener('click', function () {
+            Paddle.Checkout.open({
+              items: [{ priceId: paddle.priceId, quantity: 1 }],
+              settings: {
+                displayMode: 'overlay',
+                theme: 'dark',
+              },
+            });
+          });
+        }
+      });
+    })();
+  </script>
+</Base>
+
+<style>
+  .buy {
+    max-width: 44rem;
+    padding: clamp(32px, 5vw, 64px) 0;
+  }
+  .buy .eyebrow {
+    margin-bottom: 20px;
+  }
+  .buy h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    color: var(--fg);
+  }
+  .buy .lead {
+    font-size: clamp(16px, 1.5vw, 19px);
+    line-height: 1.6;
+    color: var(--fg-mute);
+    margin: 0 0 28px;
+    max-width: 60ch;
+  }
+  .buy-list {
+    list-style: none;
+    margin: 0 0 32px;
+    padding: 24px 0 0;
+    border-top: 1px solid var(--hairline-soft);
+  }
+  .buy-list li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin: 0.7rem 0;
+    color: var(--fg);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .buy-list li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .buy-error {
+    margin: 14px 0 0;
+    color: var(--warning);
+    font-size: 14px;
+  }
+  .fine {
+    margin: 28px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid var(--hairline-soft);
+    color: var(--fg-dim);
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+  .fine a {
+    color: var(--accent-hi);
+  }
+</style>

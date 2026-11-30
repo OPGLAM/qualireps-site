@@ -7,8 +7,11 @@
  * edits fiches directly. Guides are copied from a commit, never from a working
  * tree, and the commit is recorded so a test can detect drift.
  *
- * Source : <qualireps-v2>/coach-content/ at <sha>  (via `git archive`)
- * Dest   : ./src/content/forms/  (+ .source-sha)
+ * Source : <qualireps-v2>/coach-content/{en,fr,de,es}/ at <sha>  (via `git archive`)
+ * Dest   : ./src/content/forms/{en,fr,de,es}/  (+ .source-sha)
+ *
+ * Every language folder must be present at <sha> (the English one moved from
+ * coach-content/ to coach-content/en/ on qualireps-v2 branch `i18n`).
  *
  * Run:  npm run sync-content <sha>
  * It is NOT part of the build: `npm run build` only uses the committed
@@ -21,6 +24,7 @@ import { mkdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
   DEST,
+  LANG_DIRS,
   SHA_FILE,
   SOURCE_DIR,
   git,
@@ -31,7 +35,10 @@ import {
   v2Dir,
 } from './coach-content.mjs';
 
-/** @param {string} message */
+/**
+ * @param {string} message
+ * @returns {never}
+ */
 function fail(message) {
   console.error(`[sync-content] ${message}`);
   process.exit(1);
@@ -70,6 +77,11 @@ async function main() {
 
   const files = readSourceAt(repo, sha);
   if (files.size === 0) fail(`${SOURCE_DIR}/ is empty or missing at ${sha}.`);
+  for (const lang of LANG_DIRS) {
+    if (![...files.keys()].some((rel) => rel.startsWith(`${lang}/`))) {
+      fail(`${SOURCE_DIR}/${lang}/ is empty or missing at ${sha}.`);
+    }
+  }
 
   // Clean the destination so removed fiches don't linger.
   await rm(DEST, { recursive: true, force: true });

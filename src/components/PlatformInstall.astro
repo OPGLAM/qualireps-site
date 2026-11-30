@@ -11,72 +11,65 @@
  * badge + QR markup is preserved but gated behind PLAY_TWA_ENABLED (see
  * lib/config.ts). PlayBadge / QRCode / PLAY_STORE_URL stay imported so flipping
  * that one flag is all the V1.5 chantier needs.
+ *
+ * Texts: src/i18n/<lang>.ts, `install`.
  */
 import PlayBadge from './PlayBadge.astro';
 import QRCode from './QRCode.astro';
 import { PLAY_STORE_URL } from '../lib/playBilling';
 import { PLAY_TWA_ENABLED } from '../lib/config';
 import { APP_URL, APP_HOST } from '../lib/site';
+import { fmt, t, type Lang } from '../i18n';
+
+interface Props {
+  lang?: Lang;
+}
+const { lang = 'en' } = Astro.props;
+const i = t(lang).install;
+const host = (text: string) => fmt(text, { host: APP_HOST });
 ---
 
 <div class="install" data-platform-install>
   <!-- Android -->
-  <section class="how-card" data-platform="android" aria-label="Android">
-    <div class="plat"><span class="badge">Android</span><span>Chrome · install from browser</span></div>
-    <h3>Android</h3>
+  <section class="how-card" data-platform="android" aria-label={i.android.label}>
+    <div class="plat"><span class="badge">{i.android.badge}</span><span>{i.android.platform}</span></div>
+    <h3>{i.android.title}</h3>
     <ol class="steps">
-      <li>Open {APP_HOST} in Chrome.</li>
-      <li>Tap the menu (⋮), then "Install app" (or "Add to Home Screen").</li>
-      <li>It installs like a native app and runs fully offline.</li>
+      {i.android.steps.map((step) => <li>{host(step)}</li>)}
     </ol>
     {
       PLAY_TWA_ENABLED && (
         <>
           <div class="install__badge">
-            <PlayBadge />
+            <PlayBadge lang={lang} />
           </div>
-          <p class="qr-label">Scan with your phone:</p>
-          <QRCode value={PLAY_STORE_URL} alt="QR code linking to QualiReps on Google Play" />
+          <p class="qr-label">{i.android.qrLabel}</p>
+          <QRCode value={PLAY_STORE_URL} alt={i.android.qrAlt} />
         </>
       )
     }
-    <a href={APP_URL} class="btn btn-ghost open-btn">Open {APP_HOST}</a>
+    <a href={APP_URL} class="btn btn-ghost open-btn">{host(i.open)}</a>
   </section>
 
   <!-- Desktop -->
-  <section class="how-card" data-platform="desktop" aria-label="Desktop">
-    <div class="plat"><span class="badge">Desktop</span><span>Chrome · Edge</span></div>
-    <h3>Desktop</h3>
+  <section class="how-card" data-platform="desktop" aria-label={i.desktop.label}>
+    <div class="plat"><span class="badge">{i.desktop.badge}</span><span>{i.desktop.platform}</span></div>
+    <h3>{i.desktop.title}</h3>
     <ol class="steps">
-      <li>Open {APP_HOST} in Chrome or Edge.</li>
-      <li>Click the install icon in the address bar.</li>
-      <li>It runs offline as a standalone app.</li>
+      {i.desktop.steps.map((step) => <li>{host(step)}</li>)}
     </ol>
-    <a href={APP_URL} class="btn btn-ghost open-btn">Open {APP_HOST}</a>
+    <a href={APP_URL} class="btn btn-ghost open-btn">{host(i.open)}</a>
   </section>
 
   <!-- iOS -->
-  <section class="how-card" data-platform="ios" aria-label="iOS">
-    <div class="plat"><span class="badge">iOS</span><span>Safari</span></div>
-    <h3>iOS</h3>
+  <section class="how-card" data-platform="ios" aria-label={i.ios.label}>
+    <div class="plat"><span class="badge">{i.ios.badge}</span><span>{i.ios.platform}</span></div>
+    <h3>{i.ios.title}</h3>
     <ol class="steps">
-      <li>
-        Open {APP_HOST} in Safari. (If the page opened inside another app —
-        Reddit, Instagram, email — tap ⋯ or the Safari icon, then "Open in
-        Safari".)
-      </li>
-      <li>
-        Tap the Share button — the square with an upward arrow. (At the bottom
-        of the screen on iPhone, at the top on iPad.)
-      </li>
-      <li>Scroll down and tap "Add to Home Screen".</li>
-      <li>Tap "Add" in the top-right corner.</li>
+      {i.ios.steps.map((step) => <li>{host(step)}</li>)}
     </ol>
-    <p class="note">
-      QualiReps now lives on your home screen — opens full-screen, no browser
-      bar.
-    </p>
-    <a href={APP_URL} class="btn btn-ghost open-btn">Open {APP_HOST}</a>
+    <p class="note">{i.ios.note}</p>
+    <a href={APP_URL} class="btn btn-ghost open-btn">{host(i.open)}</a>
   </section>
 </div>
 

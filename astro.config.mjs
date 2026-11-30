@@ -21,6 +21,20 @@ export default defineConfig({
   // turns this setting into a permanent redirect from the slash form.
   trailingSlash: 'never',
 
+  // Four languages (lot i18n 2): English at the root, unprefixed; French,
+  // German and Spanish under /fr, /de, /es with the English slugs. The pages
+  // of the prefixed languages are src/pages/[lang]/…; the language helpers
+  // (addresses, hreflang, dictionaries) are src/i18n/. Never an automatic
+  // redirect by browser language.
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en', 'fr', 'de', 'es'],
+    routing: {
+      prefixDefaultLocale: false,
+      redirectToDefaultLocale: false,
+    },
+  },
+
   // Retired form guides → their closest remaining level, permanently. The push
   // path ends at level 17 (qualireps-v2 @ bd5bfda): the shoulder-width and
   // narrow stances (L18–L19) were removed.
@@ -37,14 +51,14 @@ export default defineConfig({
 
   integrations: [
     sitemap({
-      // Checkout and post-purchase pages stay out of the index (they also
-      // carry a robots noindex meta tag).
+      // Checkout and post-purchase pages stay out of the index in every
+      // language (/buy, /fr/buy…; they also carry a robots noindex meta tag).
       filter: (page) => !/\/(buy|thanks)\/?$/.test(new URL(page).pathname),
-      // Lot L5: the legal pages exist in English (/terms…) and French
-      // (/fr/terms…). Each URL gets its hreflang alternates in the sitemap.
+      // Each URL gets its hreflang alternates in the sitemap: the same page
+      // at the root (English) and under /fr, /de, /es.
       i18n: {
         defaultLocale: 'en',
-        locales: { en: 'en', fr: 'fr' },
+        locales: { en: 'en', fr: 'fr', de: 'de', es: 'es' },
       },
     }),
   ],

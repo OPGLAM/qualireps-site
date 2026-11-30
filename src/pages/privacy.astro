@@ -1,14 +1,6 @@
 ---
-// Rendered from the repo-root PRIVACY.md (single source of truth, lot L5;
-// the app copies it with `npm run sync-legal`).
+// The privacy page in English. Text: the repo-root markdown (src/lib/legal.ts).
 import LegalPage from '../components/LegalPage.astro';
-import { Content } from '../../PRIVACY.md';
-
-const title = 'Privacy Policy — QualiReps';
-const description =
-  'QualiReps has no account and collects no data about you: your practice data stays on your device. Purchases on this website and on Google Play, reminders, Android backup.';
 ---
 
-<LegalPage title={title} description={description} lang="en" enPath="/privacy">
-  <Content />
-</LegalPage>
+<LegalPage doc="privacy" lang="en" />

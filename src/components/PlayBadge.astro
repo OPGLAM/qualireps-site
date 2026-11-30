@@ -9,12 +9,16 @@
  * is a documented placeholder until the TWA package is confirmed.
  */
 import { PLAY_STORE_URL } from '../lib/playBilling';
+import { t, type Lang } from '../i18n';
 
 interface Props {
   href?: string;
   label?: string;
+  lang?: Lang;
 }
-const { href = PLAY_STORE_URL, label = 'Get it on Google Play' } = Astro.props;
+const { lang = 'en' } = Astro.props;
+const pb = t(lang).playBadge;
+const { href = PLAY_STORE_URL, label = pb.label } = Astro.props;
 ---
 
 <a
@@ -31,8 +35,8 @@ const { href = PLAY_STORE_URL, label = 'Get it on Google Play' } = Astro.props;
     <path fill="#4285F4" d="M61 26 311 256 405 209 130 6c-26-14-55-7-69 20z"></path>
   </svg>
   <span class="play-text">
-    <small>GET IT ON</small>
-    <strong>Google Play</strong>
+    <small>{pb.small}</small>
+    <strong>{pb.strong}</strong>
   </span>
 </a>
 

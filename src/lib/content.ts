@@ -1,31 +1,36 @@
 import type { CollectionEntry } from 'astro:content';
+import { fmt, t, type Lang } from '../i18n';
 
-export type FormEntry = CollectionEntry<'forms'>;
+/**
+ * A guide, in any language (one collection per language:
+ * src/content.config.ts; loading them: src/lib/guides.ts). This module only
+ * reads entries, so the tests can import it.
+ */
+export type FormEntry = CollectionEntry<'forms_en' | 'forms_fr' | 'forms_de' | 'forms_es'>;
 export type ChainKey = 'push' | 'pull' | 'squat' | 'kb_press_path';
 
 /**
- * Chain registry — names and order.
+ * Chain registry — order (the names are in the dictionaries, `forms.chains`).
  *
- * The canonical registry is coach-content/index.md (synced to
- * src/content/forms/index.md). These display names and this ordering mirror its
- * section headings ("Push-up path", "Pull-up path", "Squat path", "Kettlebell
- * press"). Within a chain, fiches are ordered by their `level` frontmatter
- * (the same order index.md tabulates). The kettlebell press is one exercise at
- * a load the user chooses, with a single fiche (level: null).
+ * The canonical registry is coach-content/<lang>/index.md (synced to
+ * src/content/forms/<lang>/index.md). The display names and this ordering
+ * mirror its section headings ("Push-up path", "Pull-up path", "Squat path",
+ * "Kettlebell press"). Within a chain, fiches are ordered by their `level`
+ * frontmatter (the same order index.md tabulates). The kettlebell press is one
+ * exercise at a load the user chooses, with a single fiche (level: null).
  */
-export const CHAINS: { key: ChainKey; name: string }[] = [
-  { key: 'push', name: 'Push-up path' },
-  { key: 'pull', name: 'Pull-up path' },
-  { key: 'squat', name: 'Squat path' },
-  { key: 'kb_press_path', name: 'Kettlebell press' },
-];
+export const CHAIN_KEYS: ChainKey[] = ['push', 'pull', 'squat', 'kb_press_path'];
 
-const CHAIN_NAME = new Map<ChainKey, string>(
-  CHAINS.map((c) => [c.key, c.name])
-);
+/** The chains with their names in a language (English by default). */
+export function chains(lang: Lang = 'en'): { key: ChainKey; name: string }[] {
+  return CHAIN_KEYS.map((key) => ({ key, name: t(lang).forms.chains[key] }));
+}
 
-export function chainName(key: ChainKey | null): string {
-  return key ? (CHAIN_NAME.get(key) ?? key) : 'Other';
+/** English chains, kept for existing imports. */
+export const CHAINS: { key: ChainKey; name: string }[] = chains('en');
+
+export function chainName(key: ChainKey | null, lang: Lang = 'en'): string {
+  return key ? t(lang).forms.chains[key] : t(lang).forms.otherChain;
 }
 
 /** The URL slug for a fiche = its exercise_id. */
@@ -59,15 +64,16 @@ export function essenceLine(entry: FormEntry): string | null {
 /**
  * Meta description for a fiche.
  * V1 order: frontmatter `description` (not present yet) → italic essence line →
- * a generic constructed fallback.
+ * a generic constructed fallback (in the guide's language).
  */
-export function ficheDescription(entry: FormEntry): string {
+export function ficheDescription(entry: FormEntry, lang: Lang = 'en'): string {
   return (
     entry.data.description?.trim() ||
     essenceLine(entry) ||
-    `${exerciseName(entry)} — a perfect form guide from the QualiReps ${chainName(
-      entry.data.chain
-    )}: the movement, the setup, the sensations, the common errors.`
+    fmt(t(lang).forms.guide.descriptionFallback, {
+      name: exerciseName(entry),
+      chain: chainName(entry.data.chain, lang),
+    })
   );
 }
 
@@ -83,11 +89,15 @@ function stripInlineMarkdown(s: string): string {
 }
 
 /**
- * Steps for HowTo JSON-LD, parsed from the "## The rep" section's bullet list.
- * Returns [] when the fiche has no such section (e.g. the KB press sheet), in
- * which case the page omits the HowTo schema.
+ * Steps for HowTo JSON-LD: the bullets of the section whose `## ` heading is
+ * the frontmatter `steps_heading` (present on every guide with a rep section,
+ * in every language: "The rep — rehearse it before you do it", "La
+ * répétition — …"). Returns [] when the guide has no such field (holds, the
+ * kettlebell press), in which case the page omits the HowTo schema.
  */
 export function howToSteps(entry: FormEntry): string[] {
+  const heading = entry.data.steps_heading?.trim();
+  if (!heading) return [];
   const body = entry.body ?? '';
   const lines = body.split('\n');
   const steps: string[] = [];
@@ -96,8 +106,7 @@ export function howToSteps(entry: FormEntry): string[] {
   for (const raw of lines) {
     const line = raw.trim();
     if (line.startsWith('## ')) {
-      // Enter the section whose heading begins with "The rep".
-      inSection = /^##\s+The rep/i.test(line);
+      inSection = line.slice(3).trim() === heading;
       continue;
     }
     if (!inSection) continue;
@@ -117,8 +126,8 @@ export type ChainGroup = {
 };
 
 /** All fiches grouped by chain, in registry order, each chain ordered by level. */
-export function groupByChain(entries: FormEntry[]): ChainGroup[] {
-  return CHAINS.map(({ key, name }) => {
+export function groupByChain(entries: FormEntry[], lang: Lang = 'en'): ChainGroup[] {
+  return chains(lang).map(({ key, name }) => {
     const fiches = entries
       .filter((e) => e.data.chain === key)
       .sort((a, b) => (a.data.level ?? 0) - (b.data.level ?? 0));

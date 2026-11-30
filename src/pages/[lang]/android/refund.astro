@@ -1,0 +1,15 @@
+---
+// The Google Play refund policy in the other languages that have its markdown
+// file (REFUND-ANDROID.<lang>.md, src/lib/legal.ts).
+import LegalPage from '../../../components/LegalPage.astro';
+import { legalStaticPaths } from '../../../lib/legal';
+import type { Lang } from '../../../i18n';
+
+export function getStaticPaths() {
+  return legalStaticPaths('androidRefund');
+}
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<LegalPage doc="androidRefund" lang={lang} />

@@ -1,7 +1,9 @@
-/** Site-wide constants. */
+/** Site-wide constants. Texts that change with the language live in src/i18n/. */
+import { en } from '../i18n/en';
 
 export const SITE_NAME = 'QualiReps';
-export const SITE_TAGLINE = 'The strength ledger.';
+/** English tagline (the dictionaries' `site.tagline`). */
+export const SITE_TAGLINE: string = en.site.tagline;
 export const SITE_ORIGIN = 'https://qualireps.app';
 
 /** The installable web-app origin users open to install the PWA. */
@@ -16,8 +18,17 @@ export const LEGAL_EMAIL = 'legal@qualireps.app';
 /** Public contact for support: license keys, payments, the app (footer + buy/thanks). */
 export const SUPPORT_EMAIL = 'support@qualireps.app';
 
-/** Price shown across the site. One purchase, lifetime access. */
+/** Price shown across the site. One purchase, lifetime access. The same in every language. */
 export const PRICE_LABEL = '9,99 €';
+
+/**
+ * The price element: the static price, which Paddle replaces with the local
+ * one (src/components/PaddlePrice.astro). Fills the `{price}` placeholder of
+ * the dictionaries' HTML texts.
+ */
+export function priceHtml(): string {
+  return `<span data-paddle-price>${PRICE_LABEL}</span>`;
+}
 
 /**
  * Default Open Graph image (single brand image for V1 — see README): a PNG,
@@ -26,13 +37,14 @@ export const PRICE_LABEL = '9,99 €';
 export const OG_IMAGE = '/og-default.png';
 export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
-export const OG_IMAGE_ALT = 'QualiReps — The strength ledger. Bodyweight, kettlebell, your own exercises.';
+/** English alt text of the share image (the dictionaries' `site.ogImageAlt`, per language). */
+export const OG_IMAGE_ALT: string = en.site.ogImageAlt;
 
-/** Primary navigation (EN). */
+/** Primary navigation (English labels; Base.astro builds it per language from `layout.nav`). */
 export const NAV = [
-  { href: '/', label: 'Home' },
-  { href: '/how-it-works', label: 'How it works' },
-  { href: '/forms', label: 'Forms' },
-  { href: '/science/training-to-failure', label: 'Science' },
-  { href: '/pricing', label: 'Pricing' },
+  { href: '/', label: en.layout.nav.home },
+  { href: '/how-it-works', label: en.layout.nav.howItWorks },
+  { href: '/forms', label: en.layout.nav.forms },
+  { href: '/science/training-to-failure', label: en.layout.nav.science },
+  { href: '/pricing', label: en.layout.nav.pricing },
 ];

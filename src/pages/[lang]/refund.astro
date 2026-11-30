@@ -1,0 +1,15 @@
+---
+// The refund page in the other languages that have its markdown file
+// (src/lib/legal.ts), at /fr/refund, /de/refund, /es/refund.
+import LegalPage from '../../components/LegalPage.astro';
+import { legalStaticPaths } from '../../lib/legal';
+import type { Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return legalStaticPaths('refund');
+}
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<LegalPage doc="refund" lang={lang} />

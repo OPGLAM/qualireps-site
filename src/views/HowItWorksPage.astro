@@ -1,0 +1,207 @@
+---
+// How it works, in every language (routes: src/pages/how-it-works.astro,
+// src/pages/[lang]/how-it-works.astro). Texts: src/i18n/<lang>.ts,
+// `howItWorks`.
+// Copy source: qualireps-v2/qualireps-audit/Landing page textes.md, section
+// "Page How it works", checked against the app code (qualireps-v2 @ 810f662:
+// src/lib/logic/dose.ts, reserve.ts, recovery.ts, criterion.ts, checkSet.ts,
+// triggers.ts, triggerMessages.ts, load.ts, pastSet.ts, retestKind.ts;
+// data/chains.ts; routes/ExerciseScreen.svelte, LogPastSet.svelte). Where
+// the code and the document differed, the page follows the code. On-screen words are the app's own.
+import Base from '../layouts/Base.astro';
+import { SITE_ORIGIN } from '../lib/site';
+import { linkTo, localizeLinks, localizePath, t, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const d = t(lang);
+const hw = d.howItWorks;
+const l = (route: string) => linkTo(route, lang);
+
+const title = hw.title;
+const description = hw.description;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: d.common.breadcrumbHome,
+        item: `${SITE_ORIGIN}${lang === 'en' ? '/' : localizePath('/', lang)}`,
+      },
+      { '@type': 'ListItem', position: 2, name: hw.breadcrumb, item: `${SITE_ORIGIN}${localizePath('/how-it-works', lang)}` },
+    ],
+  },
+];
+
+// Each rule: a heading and a few plain sentences. HTML is limited to <em>
+// for the app's on-screen labels. A rule with `paras` is explanatory prose
+// rather than a list of rules.
+const rules = hw.rules.map((rule) => ({
+  h: rule.h,
+  paras: rule.paras.map((p) => localizeLinks(p, lang)),
+  items: rule.items.map((item) => localizeLinks(item, lang)),
+}));
+---
+
+<Base title={title} description={description} path="/how-it-works" lang={lang} jsonLd={jsonLd}>
+  <div class="wrap">
+    <article class="how">
+      <header class="how-head">
+        <div class="eyebrow">{hw.eyebrow}</div>
+        <h1>{hw.h1}</h1>
+        <p class="lead">{hw.lead}</p>
+      </header>
+
+      <ol class="rules" role="list">
+        {
+          rules.map((rule, i) => (
+            <li class="rule">
+              <div class="rule-head">
+                <span class="n">{String(i + 1).padStart(2, '0')}</span>
+                <h2>{rule.h}</h2>
+              </div>
+              {rule.paras.length > 0 ? (
+                <div class="rule-prose">
+                  {rule.paras.map((p) => (
+                    <p set:html={p} />
+                  ))}
+                </div>
+              ) : (
+                <ul class="rule-body">
+                  {rule.items.map((item) => (
+                    <li set:html={item} />
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))
+        }
+      </ol>
+
+      <aside class="how-cta">
+        <a href={l('/#install')} class="btn btn-primary">{d.common.installFree}</a>
+        <a href={l('/pricing')} class="btn btn-ghost">{hw.pricing}</a>
+      </aside>
+    </article>
+  </div>
+</Base>
+
+<style>
+  .how {
+    padding: clamp(32px, 5vw, 64px) 0 clamp(48px, 7vw, 96px);
+  }
+  .how-head {
+    max-width: 60ch;
+    margin-bottom: clamp(32px, 5vw, 56px);
+  }
+  .how-head .eyebrow {
+    margin-bottom: 20px;
+  }
+  .how h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    color: var(--fg);
+  }
+  .how .lead {
+    font-size: clamp(16px, 1.5vw, 19px);
+    line-height: 1.6;
+    color: var(--fg-mute);
+    margin: 0;
+  }
+
+  .rules {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--hairline-soft);
+  }
+  .rule {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: clamp(16px, 5vw, 72px);
+    padding: clamp(24px, 3vw, 36px) 0;
+    border-bottom: 1px solid var(--hairline-soft);
+  }
+  .rule-head {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+  }
+  .rule-head .n {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    font-weight: 600;
+    min-width: 22px;
+  }
+  .rule-head h2 {
+    font-size: clamp(20px, 2.2vw, 26px);
+    margin: 0;
+    color: var(--fg);
+  }
+  .rule-body {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .rule-body li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin: 0 0 0.8rem;
+    color: var(--fg);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .rule-body li:last-child {
+    margin-bottom: 0;
+  }
+  .rule-body li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .rule-body li :global(em) {
+    font-style: normal;
+    color: var(--accent-hi);
+  }
+  .rule-body li :global(a) {
+    color: var(--accent-hi);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .rule-body li :global(strong) {
+    font-weight: 600;
+  }
+  .rule-prose p {
+    margin: 0 0 0.9rem;
+    color: var(--fg);
+    font-size: 16px;
+    line-height: 1.65;
+    max-width: 68ch;
+  }
+  .rule-prose p:last-child {
+    margin-bottom: 0;
+  }
+
+  .how-cta {
+    margin-top: clamp(32px, 5vw, 56px);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  @media (max-width: 760px) {
+    .rule {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

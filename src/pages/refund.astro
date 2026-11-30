@@ -1,14 +1,6 @@
 ---
-// Rendered from the repo-root REFUND.md (single source of truth, lot L5;
-// the app copies it with `npm run sync-legal`).
+// The refund page in English. Text: the repo-root markdown (src/lib/legal.ts).
 import LegalPage from '../components/LegalPage.astro';
-import { Content } from '../../REFUND.md';
-
-const title = 'Refund Policy — QualiReps';
-const description =
-  'Purchases on this website are processed by Paddle as merchant of record. You can withdraw within 14 days of purchase, without giving a reason, for a full refund.';
 ---
 
-<LegalPage title={title} description={description} lang="en" enPath="/refund">
-  <Content />
-</LegalPage>
+<LegalPage doc="refund" lang="en" />

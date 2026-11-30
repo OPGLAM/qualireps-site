@@ -1,0 +1,15 @@
+---
+// The terms page in the other languages that have its markdown file
+// (src/lib/legal.ts), at /fr/terms, /de/terms, /es/terms.
+import LegalPage from '../../components/LegalPage.astro';
+import { legalStaticPaths } from '../../lib/legal';
+import type { Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return legalStaticPaths('terms');
+}
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<LegalPage doc="terms" lang={lang} />

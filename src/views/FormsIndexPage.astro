@@ -1,0 +1,107 @@
+---
+// The guide index, in every language (routes: src/pages/forms/index.astro,
+// src/pages/[lang]/forms/index.astro). Texts: src/i18n/<lang>.ts, `forms`.
+import Base from '../layouts/Base.astro';
+import FicheCard from '../components/FicheCard.astro';
+import { groupByChain, guideCounts } from '../lib/content';
+import { getGuides } from '../lib/guides';
+import { SITE_ORIGIN } from '../lib/site';
+import { fmt, localizePath, t, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const d = t(lang);
+
+const entries = await getGuides(lang);
+const chains = groupByChain(entries, lang);
+const counts = guideCounts(entries);
+
+const title = d.forms.index.title;
+const description = fmt(d.forms.index.description, { bodyweight: counts.bodyweight });
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: d.common.breadcrumbHome,
+        item: SITE_ORIGIN + (lang === 'en' ? '/' : localizePath('/', lang)),
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: d.forms.breadcrumb,
+        item: SITE_ORIGIN + localizePath('/forms', lang),
+      },
+    ],
+  },
+];
+---
+
+<Base title={title} description={description} path="/forms" lang={lang} jsonLd={jsonLd}>
+  <div class="wrap">
+    <div class="forms-intro">
+    <h1>{d.forms.index.h1}</h1>
+    <p>{fmt(d.forms.index.intro, { total: counts.total, bodyweight: counts.bodyweight })}</p>
+    <p class="safety">{d.forms.index.safety}</p>
+  </div>
+
+    {
+      chains.map((chain) => (
+        <section class="chain">
+          <h2>{chain.name}</h2>
+          <div class="chain__grid">
+            {chain.fiches.map((entry) => (
+              <FicheCard entry={entry} lang={lang} />
+            ))}
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</Base>
+
+<style>
+  .forms-intro {
+    max-width: 50rem;
+    padding: 2rem 0 1rem;
+  }
+  .forms-intro h1 {
+    font-size: clamp(2.25rem, 7vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+    color: var(--color-fg);
+  }
+  .forms-intro p {
+    color: var(--color-fg-secondary);
+    line-height: 1.6;
+    margin: 0 0 1rem;
+  }
+  .forms-intro .safety {
+    color: var(--color-fg-tertiary);
+    font-size: 0.95rem;
+    border-left: 2px solid var(--color-border-default);
+    padding-left: 0.9rem;
+  }
+  .chain {
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--color-border-subtle);
+  }
+  .chain h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-fg);
+    margin: 0 0 1.25rem;
+  }
+  .chain__grid {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  }
+</style>

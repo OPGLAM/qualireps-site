@@ -21,6 +21,12 @@ Production origin: **https://qualireps.app**
 | `/refund`        | Refund policy (rendered from `REFUND.md`)                       |
 | `/forms`         | Index of all form guides, grouped by chain                     |
 | `/forms/{slug}`  | Individual form guide (`slug` = `exercise_id`)                 |
+| `/legal`, `/android/refund` | Legal notice, Google Play refund policy             |
+| `/science/training-to-failure` | Science page (English only for now)            |
+
+Every page but the Science page also exists in French, German and Spanish
+under `/fr`, `/de`, `/es` with the same English slug (`/fr/pricing`,
+`/de/forms/{slug}`). See "Languages" below.
 
 ## Quick start
 
@@ -51,12 +57,14 @@ qualireps-site/
 │  ├─ og-default.svg/.png  # single brand OG image (the PNG is the one used — see below)
 │  └─ robots.txt
 └─ src/
-   ├─ content.config.ts    # `forms` collection (zod schema)
-   ├─ content/forms/       # SYNCED fiches (committed — see "Content sync")
-   ├─ layouts/Base.astro   # head/SEO, header, footer, GoatCounter snippet (live)
-   ├─ components/          # PlatformInstall, FicheCard, PlayBadge, QRCode
-   ├─ lib/                 # platform.ts, playBilling.ts, content.ts, site.ts
-   ├─ pages/               # index, pricing, privacy, terms, forms/
+   ├─ content.config.ts    # `forms_en|fr|de|es` collections (zod schema)
+   ├─ content/forms/<lang>/ # SYNCED fiches (committed — see "Content sync")
+   ├─ i18n/                # en.ts (reference dictionary), fr/de/es.ts, index.ts (helpers)
+   ├─ layouts/Base.astro   # head/SEO, hreflang, header, footer, language switcher
+   ├─ views/               # each page's markup once, taking `lang`
+   ├─ components/          # PlatformInstall, FicheCard, LegalPage, PlayBadge, QRCode
+   ├─ lib/                 # content.ts, guides.ts, legal.ts, site.ts, …
+   ├─ pages/               # English routes; [lang]/ = the same pages in fr/de/es
    └─ styles/global.css    # brand tokens + prose
 ```
 
@@ -65,10 +73,10 @@ qualireps-site/
 The app repo **`qualireps-v2`** is the single source of truth for the perfect
 form guides. This site never edits fiches directly — it copies them:
 
-- **Source:** `coach-content/` of `../qualireps-v2` (a sibling of this repo),
+- **Source:** `coach-content/{en,fr,de,es}/` of `../qualireps-v2` (a sibling of this repo),
   or set `QUALIREPS_V2_DIR=/path/to/qualireps-v2`, read **at a given commit**
   with `git archive` — never from the working tree.
-- **Destination:** `src/content/forms/`, plus `src/content/forms/.source-sha`
+- **Destination:** `src/content/forms/{en,fr,de,es}/`, plus `src/content/forms/.source-sha`
   (the full commit SHA the guides were copied from).
 - Run `npm run sync-content <sha>`. It refuses if `coach-content/` has
   uncommitted or untracked changes in qualireps-v2, or if `<sha>` is not a
@@ -116,11 +124,17 @@ exact on Windows too.
 5. Verify Digital Asset Links for the `qualireps.app` origin (after the TWA
    build is ready).
 
-## Language
+## Languages
 
-English only. The site is served at `/` with `<html lang="en">`; form sheets
-live at `/forms/{slug}`. (The FR toggle and i18n stub were removed for V1; add
-real `src/pages/fr/*` routes and i18n config when French content lands.)
+English at the root, French, German and Spanish under `/fr`, `/de`, `/es`
+(English slugs kept; Astro `i18n` in `astro.config.mjs`, no automatic
+redirect). Interface texts: one dictionary per language in `src/i18n/`
+(`fr.ts`, `de.ts`, `es.ts` must `satisfies Dict`, the shape of `en.ts`).
+Guides: `src/content/forms/<lang>/`. Legal pages: the repo-root
+`TERMS.<lang>.md`… Each page carries `hreflang` alternates + `x-default`
+(English), `og:locale`, and the footer has a language switcher; a small
+dismissible line suggests the page in the browser's language. Details (in
+French): `qualireps-v2/i18n/SITE-NOTES.md`.
 
 ## Security headers
 

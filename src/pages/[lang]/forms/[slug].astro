@@ -1,0 +1,17 @@
+---
+// Form guides in French, German and Spanish at /{lang}/forms/{slug} (the
+// English slug). Markup and logic: src/views/FormGuidePage.astro; the guides:
+// src/content/forms/<lang>/.
+import FormGuidePage from '../../../views/FormGuidePage.astro';
+import { guideStaticPaths, type GuidePageProps } from '../../../lib/guides';
+import { PREFIXED_LANGS } from '../../../i18n';
+
+export async function getStaticPaths() {
+  const paths = await Promise.all(PREFIXED_LANGS.map((lang) => guideStaticPaths(lang)));
+  return paths.flat();
+}
+
+const props = Astro.props as GuidePageProps;
+---
+
+<FormGuidePage {...props} />

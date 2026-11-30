@@ -1,14 +1,6 @@
 ---
-// Rendered from the repo-root LEGAL.md (single source of truth, lot L5;
-// the app copies it with `npm run sync-legal`).
+// The notice page in English. Text: the repo-root markdown (src/lib/legal.ts).
 import LegalPage from '../components/LegalPage.astro';
-import { Content } from '../../LEGAL.md';
-
-const title = 'Legal Notice — QualiReps';
-const description =
-  'Publisher, publication director and hosting provider of qualireps.app and the QualiReps application.';
 ---
 
-<LegalPage title={title} description={description} lang="en" enPath="/legal">
-  <Content />
-</LegalPage>
+<LegalPage doc="notice" lang="en" />

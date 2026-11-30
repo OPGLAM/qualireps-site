@@ -1,14 +1,6 @@
 ---
-// Rendered from the repo-root TERMS.md (single source of truth, lot L5;
-// the app copies it with `npm run sync-legal`).
+// The terms page in English. Text: the repo-root markdown (src/lib/legal.ts).
 import LegalPage from '../components/LegalPage.astro';
-import { Content } from '../../TERMS.md';
-
-const title = 'Terms of Service — QualiReps';
-const description =
-  'The terms governing use of QualiReps: a strength training ledger. It is a tool, not coaching, medical advice, or a prescription. Purchases on this website and on Google Play.';
 ---
 
-<LegalPage title={title} description={description} lang="en" enPath="/terms">
-  <Content />
-</LegalPage>
+<LegalPage doc="terms" lang="en" />

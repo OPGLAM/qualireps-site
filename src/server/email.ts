@@ -3,25 +3,30 @@
  * tracking. Throws on a non-2xx response so the webhook can let Paddle retry.
  */
 import { requireEnv } from './env';
+import { SITE_ORIGIN } from '../lib/site';
+import { localizePath, t, type Lang } from '../i18n';
+
+/**
+ * Subject and body of the license e-mail in a language (texts:
+ * src/i18n/<lang>.ts, `email`). English unless the caller passes the
+ * language of the buy page (part B of the i18n lot wires it through the
+ * checkout's custom data).
+ */
+export function licenseEmail(licenseKey: string, lang: Lang = 'en'): { subject: string; text: string } {
+  const e = t(lang).email;
+  const refundUrl = SITE_ORIGIN + localizePath('/refund', lang);
+  const text = e.lines
+    .map((line) => line.replace('{key}', licenseKey).replace('{refundUrl}', refundUrl))
+    .join('\n');
+  return { subject: e.subject, text };
+}
 
 export async function sendLicenseEmail(
   to: string,
   licenseKey: string,
+  lang: Lang = 'en',
 ): Promise<void> {
-  const text = [
-    'Thank you for purchasing QualiReps.',
-    '',
-    'Your license key:',
-    '',
-    licenseKey,
-    '',
-    'Enter it in the app: Settings → License.',
-    '',
-    'One license covers every platform — Android, iOS, and desktop. Keep this',
-    'email; re-enter the key if you reinstall.',
-    '',
-    'Refund policy: https://qualireps.app/refund',
-  ].join('\n');
+  const { subject, text } = licenseEmail(licenseKey, lang);
 
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
@@ -32,7 +37,7 @@ export async function sendLicenseEmail(
     body: JSON.stringify({
       from: 'QualiReps <license@qualireps.app>',
       to,
-      subject: 'Your QualiReps license key',
+      subject,
       text,
     }),
   });

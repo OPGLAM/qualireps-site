@@ -1,25 +1,44 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
-import { SITE_NAME, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT, OG_IMAGE_ALT, SUPPORT_EMAIL } from '../lib/site';
+import { SITE_NAME, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT, SUPPORT_EMAIL } from '../lib/site';
+import {
+  DEFAULT_LANG,
+  LANGS,
+  LANG_NAMES,
+  OG_LOCALES,
+  fmt,
+  hreflangLinks,
+  linkTo,
+  localizePath,
+  switchPath,
+  t,
+  type Lang,
+} from '../i18n';
 
 interface Props {
   title: string;
   description: string;
-  /** Path of this page (e.g. "/pricing"). Used for the canonical URL. */
+  /**
+   * The page's route: its English path (e.g. "/pricing"), the same in every
+   * language. The page's address is `localizePath(path, lang)`: the canonical
+   * URL, the hreflang links and the language switcher are built from it.
+   */
   path: string;
   ogImage?: string;
   ogType?: 'website' | 'article';
   jsonLd?: Record<string, unknown>[];
   /** Keep this page out of search indexes (checkout / post-purchase pages). */
   noindex?: boolean;
-  /** The page's language (lot L5: the legal pages exist in English and French). */
-  lang?: 'en' | 'fr';
+  /** The page's language. */
+  lang?: Lang;
   /**
-   * The same page in each language, for the hreflang links (English is the
-   * x-default). Only pages that exist in several languages pass it.
+   * The languages this page exists in (hreflang links, og:locale:alternate,
+   * language switcher, browser-language suggestion). Every language by
+   * default; a page that is not translated passes fewer (the Science page:
+   * English only).
    */
-  alternates?: { lang: 'en' | 'fr'; path: string }[];
+  langs?: readonly Lang[];
 }
 
 const {
@@ -30,29 +49,55 @@ const {
   ogType = 'website',
   jsonLd = [],
   noindex = false,
-  lang = 'en',
-  alternates = [],
+  lang = DEFAULT_LANG,
+  langs = LANGS,
 } = Astro.props;
-const ogLocale = lang === 'fr' ? 'fr_FR' : 'en';
-const xDefault = alternates.find((a) => a.lang === 'en');
+const d = t(lang);
+const ogLocale = OG_LOCALES[lang];
+const ogAlternateLocales = LANGS.filter((code) => code !== lang && langs.includes(code)).map(
+  (code) => OG_LOCALES[code],
+);
+const alternates = hreflangLinks(path, langs);
 
-const canonical = new URL(path, Astro.site).href;
+const canonical = new URL(localizePath(path, lang), Astro.site).href;
 const ogImageUrl = new URL(ogImage, Astro.site).href;
+/** A link to a route, in this page's language when the route exists there. */
+const l = (route: string) => linkTo(route, lang);
 
-// Primary header nav. Active state is derived from `path`: Home matches only
-// the root; the others match their section (so /forms/{slug} keeps Forms lit).
+// Primary header nav. Active state is derived from `path` (the route): Home
+// matches only the root; the others match their section (so /forms/{slug}
+// keeps Forms lit).
 const navItems: { href: string; label: string; section?: string }[] = [
-  { href: '/', label: 'Home' },
-  { href: '/how-it-works', label: 'How it works' },
-  { href: '/forms', label: 'Forms' },
-  { href: '/science/training-to-failure', label: 'Science', section: '/science' },
-  { href: '/pricing', label: 'Pricing' },
+  { href: '/', label: d.layout.nav.home },
+  { href: '/how-it-works', label: d.layout.nav.howItWorks },
+  { href: '/forms', label: d.layout.nav.forms },
+  { href: '/science/training-to-failure', label: d.layout.nav.science, section: '/science' },
+  { href: '/pricing', label: d.layout.nav.pricing },
 ];
 function isActive(href: string, section?: string): boolean {
   if (href === '/') return path === '/';
   const base = (section ?? href).replace(/\/$/, '');
   return path === base || path.startsWith(`${base}/`);
 }
+
+// Footer language switcher: every language, in its own name; the same page
+// when it exists there, else that language's home page.
+const switcher = LANGS.map((code) => ({
+  code,
+  name: LANG_NAMES[code],
+  href: switchPath(path, code, langs),
+  current: code === lang,
+}));
+
+// Browser-language suggestion: the other versions of this page, each with its
+// line written in its own language. Shown client-side only, never a redirect.
+const suggestions = LANGS.filter((code) => code !== lang && langs.includes(code)).map((code) => ({
+  lang: code,
+  href: localizePath(path, code),
+  text: t(code).layout.suggest.text,
+  link: t(code).layout.suggest.link,
+  dismiss: t(code).layout.suggest.dismiss,
+}));
 ---
 
 <!doctype html>
@@ -68,10 +113,9 @@ function isActive(href: string, section?: string): boolean {
     {noindex && <meta name="robots" content="noindex" />}
     {
       alternates.map((a) => (
-        <link rel="alternate" hreflang={a.lang} href={new URL(a.path, Astro.site).href} />
+        <link rel="alternate" hreflang={a.hreflang} href={new URL(a.path, Astro.site).href} />
       ))
     }
-    {xDefault && <link rel="alternate" hreflang="x-default" href={new URL(xDefault.path, Astro.site).href} />}
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
@@ -89,14 +133,15 @@ function isActive(href: string, section?: string): boolean {
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content={String(OG_IMAGE_WIDTH)} />
     <meta property="og:image:height" content={String(OG_IMAGE_HEIGHT)} />
-    <meta property="og:image:alt" content={OG_IMAGE_ALT} />
+    <meta property="og:image:alt" content={d.site.ogImageAlt} />
     <meta property="og:locale" content={ogLocale} />
+    {ogAlternateLocales.map((loc) => <meta property="og:locale:alternate" content={loc} />)}
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
-    <meta name="twitter:image:alt" content={OG_IMAGE_ALT} />
+    <meta name="twitter:image:alt" content={d.site.ogImageAlt} />
 
     <!--
       GoatCounter analytics — live since 2026-06-10 (website only; the app has
@@ -113,14 +158,14 @@ function isActive(href: string, section?: string): boolean {
   <body>
     <header class="site-header" id="siteHeader">
       <div class="wrap header-inner">
-        <a href="/" class="logo" aria-label="QualiReps home">
+        <a href={l('/')} class="logo" aria-label={d.layout.logoLabel}>
           <Logo wordmark="#e8e4de" />
         </a>
-        <nav class="site-nav" aria-label="Primary">
+        <nav class="site-nav" aria-label={d.layout.navPrimaryLabel}>
           {
             navItems.map((item) => (
               <a
-                href={item.href}
+                href={l(item.href)}
                 aria-current={isActive(item.href, item.section) ? 'page' : undefined}
               >
                 {item.label}
@@ -139,27 +184,118 @@ function isActive(href: string, section?: string): boolean {
       <div class="wrap foot-inner">
         <div class="foot-logo">
           <Logo wordmark="#a59f97" />
-          <span class="foot-meta">A strength ledger · v1.0</span>
+          <span class="foot-meta">{d.layout.footer.meta}</span>
         </div>
-        <nav aria-label="Footer">
-          <a href="/how-it-works">How it works</a>
-          <a href="/forms">Forms</a>
-          <a href="/science/training-to-failure">Science</a>
-          <a href="/pricing">Pricing</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/terms">Terms</a>
-          <a href="/refund">Refund</a>
-          <a href="/legal">Legal</a>
-          <a href={`mailto:${SUPPORT_EMAIL}`}>Contact</a>
+        <nav aria-label={d.layout.navFooterLabel}>
+          <a href={l('/how-it-works')}>{d.layout.footer.howItWorks}</a>
+          <a href={l('/forms')}>{d.layout.footer.forms}</a>
+          <a href={l('/science/training-to-failure')}>{d.layout.footer.science}</a>
+          <a href={l('/pricing')}>{d.layout.footer.pricing}</a>
+          <a href={l('/privacy')}>{d.layout.footer.privacy}</a>
+          <a href={l('/terms')}>{d.layout.footer.terms}</a>
+          <a href={l('/refund')}>{d.layout.footer.refund}</a>
+          <a href={l('/legal')}>{d.layout.footer.legal}</a>
+          <a href={`mailto:${SUPPORT_EMAIL}`}>{d.layout.footer.contact}</a>
         </nav>
       </div>
       <div class="wrap">
         <div class="built">
-          <span>© 2026 {SITE_NAME}</span>
-          <span>No tracking in the app · No ads · No subscription</span>
+          <span>{fmt(d.layout.footer.copyright, { site: SITE_NAME })}</span>
+          <span>{d.layout.footer.built}</span>
         </div>
+        <nav class="lang-switch" aria-label={d.layout.footer.languagesLabel} data-lang-switch>
+          {
+            switcher.map((s) =>
+              s.current ? (
+                <span class="lang-current" lang={s.code} aria-current="page">{s.name}</span>
+              ) : (
+                <a href={s.href} hreflang={s.code} lang={s.code}>{s.name}</a>
+              )
+            )
+          }
+        </nav>
       </div>
     </footer>
+
+    {
+      suggestions.length > 0 && (
+        <aside
+          class="lang-suggest"
+          id="langSuggest"
+          hidden
+          data-page-lang={lang}
+          data-suggestions={JSON.stringify(suggestions)}
+        >
+          <p>
+            <span data-suggest-text /> <a data-suggest-link href={suggestions[0].href} />
+          </p>
+          <button type="button" class="lang-suggest-close" data-suggest-close>
+            <span aria-hidden="true">×</span>
+            <span class="visually-hidden" data-suggest-dismiss />
+          </button>
+        </aside>
+      )
+    }
+
+    <script>
+      // Browser-language suggestion (client-side only, never a redirect). When
+      // the browser's first offered language is another one this page exists
+      // in, a small dismissible line offers it, written in that language.
+      // Dismissing it, following it or choosing a language in the footer is
+      // remembered in localStorage: the line does not come back.
+      const SUGGEST_KEY = 'qualireps.langSuggest.dismissed';
+      const remember = () => {
+        try {
+          localStorage.setItem(SUGGEST_KEY, '1');
+        } catch {
+          /* storage unavailable: the line may come back next time */
+        }
+      };
+      document
+        .querySelectorAll('[data-lang-switch] a')
+        .forEach((a) => a.addEventListener('click', remember));
+
+      const box = document.getElementById('langSuggest');
+      if (box) {
+        let dismissed = false;
+        try {
+          dismissed = localStorage.getItem(SUGGEST_KEY) === '1';
+        } catch {
+          dismissed = false;
+        }
+        const pageLang = box.dataset.pageLang;
+        const offers: { lang: string; href: string; text: string; link: string; dismiss: string }[] =
+          JSON.parse(box.dataset.suggestions || '[]');
+        const prefs = navigator.languages?.length ? navigator.languages : [navigator.language];
+        // The visitor's first language the site offers decides: when it is the
+        // page's own, nothing is suggested.
+        const wanted = prefs
+          .map((tag) => (tag || '').toLowerCase().split('-')[0])
+          .find((code) => code === pageLang || offers.some((o) => o.lang === code));
+        const offer = offers.find((o) => o.lang === wanted);
+        if (!dismissed && offer) {
+          const text = box.querySelector('[data-suggest-text]');
+          const link = box.querySelector<HTMLAnchorElement>('[data-suggest-link]');
+          const close = box.querySelector<HTMLButtonElement>('[data-suggest-close]');
+          const closeLabel = box.querySelector('[data-suggest-dismiss]');
+          box.setAttribute('lang', offer.lang);
+          box.setAttribute('aria-label', offer.text);
+          if (text) text.textContent = offer.text;
+          if (closeLabel) closeLabel.textContent = offer.dismiss;
+          if (link) {
+            link.textContent = offer.link;
+            link.href = offer.href;
+            link.hreflang = offer.lang;
+            link.addEventListener('click', remember);
+          }
+          close?.addEventListener('click', () => {
+            remember();
+            box.hidden = true;
+          });
+          box.hidden = false;
+        }
+      }
+    </script>
 
     <script>
       // Sticky-header hairline on scroll (progressive enhancement).
@@ -338,6 +474,71 @@ function isActive(href: string, section?: string): boolean {
         letter-spacing: 0.06em;
         color: var(--fg-dim);
         text-transform: uppercase;
+      }
+
+      /* Footer language switcher: each language in its own name. */
+      .lang-switch {
+        margin-top: 20px;
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: 0.04em;
+      }
+      .lang-switch a {
+        color: var(--fg-mute);
+      }
+      .lang-switch a:hover {
+        color: var(--accent-hi);
+      }
+      .lang-current {
+        color: var(--fg);
+      }
+
+      /* Browser-language suggestion: small, at the bottom, dismissible. */
+      .lang-suggest {
+        position: fixed;
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+        z-index: 60;
+        max-width: 520px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 8px 8px 16px;
+        background: var(--bg-elev-2);
+        border: 1px solid var(--hairline);
+        border-radius: 10px;
+        color: var(--fg);
+        font-size: 14px;
+        line-height: 1.4;
+      }
+      .lang-suggest[hidden] {
+        display: none;
+      }
+      .lang-suggest p {
+        margin: 0;
+        flex: 1;
+      }
+      .lang-suggest a {
+        color: var(--accent-hi);
+      }
+      .lang-suggest-close {
+        flex: none;
+        width: 44px;
+        height: 44px;
+        border: 0;
+        background: transparent;
+        color: var(--fg-mute);
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
+      }
+      .lang-suggest-close:hover {
+        color: var(--fg);
       }
     </style>
   </body>

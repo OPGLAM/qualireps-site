@@ -1,0 +1,15 @@
+---
+// The privacy page in the other languages that have its markdown file
+// (src/lib/legal.ts), at /fr/privacy, /de/privacy, /es/privacy.
+import LegalPage from '../../components/LegalPage.astro';
+import { legalStaticPaths } from '../../lib/legal';
+import type { Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return legalStaticPaths('privacy');
+}
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<LegalPage doc="privacy" lang={lang} />

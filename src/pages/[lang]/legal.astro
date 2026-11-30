@@ -1,0 +1,15 @@
+---
+// The notice page in the other languages that have its markdown file
+// (src/lib/legal.ts), at /fr/legal, /de/legal, /es/legal.
+import LegalPage from '../../components/LegalPage.astro';
+import { legalStaticPaths } from '../../lib/legal';
+import type { Lang } from '../../i18n';
+
+export function getStaticPaths() {
+  return legalStaticPaths('notice');
+}
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<LegalPage doc="notice" lang={lang} />
