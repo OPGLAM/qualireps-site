@@ -10,6 +10,7 @@ import { en, type Dict } from './en';
 import { fr } from './fr';
 import { de } from './de';
 import { es } from './es';
+import { SCIENCE_LANGS } from '../content/science';
 
 export type { Dict };
 
@@ -51,11 +52,12 @@ export function isLang(value: unknown): value is Lang {
 
 /**
  * The pages that do not exist in every language, by route prefix. Every other
- * page exists in the four languages. Part B (the Science page in other
- * languages) adds a language here when its text exists.
+ * page exists in the four languages. The Science page exists in the languages
+ * whose text file exists (src/content/science/<lang>.ts, listed in
+ * src/content/science/index.ts).
  */
 export const PAGE_LANGS: { prefix: string; langs: readonly Lang[] }[] = [
-  { prefix: '/science', langs: ['en'] },
+  { prefix: '/science', langs: SCIENCE_LANGS },
 ];
 
 /** The languages a route exists in (by PAGE_LANGS; every language otherwise). */
@@ -92,7 +94,7 @@ export function splitPath(pathname: string): { lang: Lang; route: string } {
 
 /**
  * A link from a page in `lang` to `route`: the route in `lang` when it exists
- * there, else the English page (the Science page, for now).
+ * there, else the English page (a page not yet translated).
  */
 export function linkTo(route: string, lang: Lang): string {
   const path = route.split('#')[0] || '/';

@@ -1,0 +1,16 @@
+---
+// The Science page in the other languages that have its text
+// (src/content/science/<lang>.ts, SCIENCE_LANGS): no page is built for a
+// language without one. Markup and logic: src/views/SciencePage.astro.
+import View from '../../../views/SciencePage.astro';
+import { SCIENCE_LANGS } from '../../../content/science';
+import { langStaticPaths, type Lang } from '../../../i18n';
+
+export function getStaticPaths() {
+  return langStaticPaths(SCIENCE_LANGS);
+}
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<View lang={lang} />

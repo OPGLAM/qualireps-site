@@ -1,0 +1,223 @@
+---
+// Science page "Do you need to train to failure?", in every language it has a
+// text for (routes: src/pages/science/training-to-failure.astro,
+// src/pages/[lang]/science/training-to-failure.astro). Texts:
+// src/content/science/<lang>.ts (English is the authority; conventions in
+// ./types.ts there). Sources, their checks and the JSON-LD: src/lib/science.ts;
+// the references stay in their original language on every version.
+import Base from '../layouts/Base.astro';
+import { linkTo, localizeLinks, routeLangs, type Lang } from '../i18n';
+import { scienceContent } from '../content/science';
+import { SCIENCE_PATH, SOURCES, doiUrl, pmcUrl, scienceJsonLd, sourceByCite } from '../lib/science';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const c = scienceContent(lang);
+const l = (route: string) => linkTo(route, lang);
+
+/** A content text: `[[cite]]` → a link to that source, internal links in this language. */
+const html = (text: string) =>
+  localizeLinks(
+    text.replace(/\[\[([^\]]+)\]\]/g, (_whole, cite: string) => {
+      const s = sourceByCite(cite);
+      return `<a href="#${s.id}">${s.cite}</a>`;
+    }),
+    lang,
+  );
+const [publishedBefore, publishedAfter = ''] = c.published.split('{date}');
+/** Translated pages: the references are English, the link labels are not. */
+const refLang = lang === 'en' ? undefined : 'en';
+const labelLang = lang === 'en' ? undefined : lang;
+---
+
+<Base
+  title={c.title}
+  description={c.description}
+  path={SCIENCE_PATH}
+  lang={lang}
+  langs={routeLangs(SCIENCE_PATH)}
+  ogType="article"
+  jsonLd={[scienceJsonLd(lang)]}
+>
+  <div class="wrap">
+    <article class="sci">
+      <header class="sci-head">
+        <div class="eyebrow">{c.eyebrow}</div>
+        <h1>{c.headline}</h1>
+        <p class="date">{publishedBefore}<time datetime="2026-11">{c.publishedDate}</time>{publishedAfter}</p>
+        {c.intro.map((p, i) => <p class={i === 0 ? 'lead' : undefined} set:html={html(p)} />)}
+      </header>
+
+      {
+        c.sections.map((section) => (
+          <section class="sci-section">
+            <h2>{section.heading}</h2>
+            {section.blocks.map((block) =>
+              'p' in block ? (
+                <p set:html={html(block.p)} />
+              ) : (
+                <ul class="dash">
+                  {block.ul.map((item) => (
+                    <li set:html={html(item)} />
+                  ))}
+                </ul>
+              ),
+            )}
+            {section.cta && (
+              <div class="sci-cta">
+                <a href={l('/how-it-works')} class="btn btn-ghost">
+                  {c.cta.howItWorks}
+                </a>
+                <a href={l('/#install')} class="btn btn-primary">
+                  {c.cta.install}
+                </a>
+              </div>
+            )}
+          </section>
+        ))
+      }
+
+      <section class="sci-section sources" aria-labelledby="sources">
+        <h2 id="sources">{c.sourcesHeading}</h2>
+        {c.sourcesNote && <p class="sources-note">{c.sourcesNote}</p>}
+        <ol class="source-list">
+          {
+            SOURCES.map((s) => (
+              <li id={s.id} lang={refLang}>
+                {s.authors} ({s.year}). {s.title}. <em>{s.journal}</em>, {s.locator}.{' '}
+                <a href={doiUrl(s.doi)}>{doiUrl(s.doi)}</a>
+                {s.pmc && (
+                  <>
+                    {' · '}
+                    <a href={pmcUrl(s.pmc)} lang={labelLang}>
+                      {c.freeFullText} ({s.pmc})
+                    </a>
+                  </>
+                )}
+                {s.erratum && (
+                  <span class="erratum">
+                    {s.erratum.title}. <em>{s.journal}</em>, {s.erratum.locator}.{' '}
+                    <a href={doiUrl(s.erratum.doi)}>{doiUrl(s.erratum.doi)}</a>
+                  </span>
+                )}
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+    </article>
+  </div>
+</Base>
+
+<style>
+  .sci {
+    padding: clamp(32px, 5vw, 64px) 0 clamp(48px, 7vw, 96px);
+    max-width: 72ch;
+  }
+  .sci-head {
+    margin-bottom: clamp(28px, 4vw, 44px);
+  }
+  .sci-head .eyebrow {
+    margin-bottom: 20px;
+  }
+  .sci h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0 0 14px;
+    color: var(--fg);
+  }
+  .date {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: var(--fg-mute);
+    margin: 0 0 24px;
+  }
+  .sci .lead {
+    font-size: clamp(17px, 1.6vw, 20px);
+  }
+  .sci p,
+  .dash li,
+  .source-list li {
+    color: var(--fg);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .sci p {
+    margin: 0 0 1rem;
+  }
+  .sci p strong {
+    font-weight: 600;
+  }
+  .sci-section {
+    padding: clamp(24px, 3vw, 36px) 0;
+    border-top: 1px solid var(--hairline-soft);
+  }
+  .sci-section h2 {
+    font-size: clamp(20px, 2.2vw, 26px);
+    margin: 0 0 16px;
+    color: var(--fg);
+  }
+  .sci a:not(.btn) {
+    color: var(--accent-hi);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    overflow-wrap: anywhere;
+  }
+  .dash {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+  }
+  .dash li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin: 0 0 0.8rem;
+  }
+  .dash li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .sci-cta {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .source-list {
+    list-style: decimal;
+    margin: 0;
+    padding-left: 1.75rem;
+  }
+  .source-list li {
+    margin: 0 0 1rem;
+    font-size: 15px;
+    padding-left: 4px;
+    scroll-margin-top: 120px;
+  }
+  .source-list li::marker {
+    color: var(--fg-mute);
+    font-family: var(--font-mono);
+    font-size: 13px;
+  }
+  .source-list li:target {
+    outline: 1px solid var(--accent);
+    outline-offset: 6px;
+  }
+  .source-list em {
+    font-style: italic;
+  }
+  .sci .sources-note {
+    color: var(--fg-mute);
+    font-size: 14px;
+  }
+  .erratum {
+    display: block;
+    margin-top: 4px;
+  }
+</style>

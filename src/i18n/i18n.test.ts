@@ -117,8 +117,8 @@ describe('addresses', () => {
     }
   });
 
-  it('the Science page exists in English only (for now); every other page in every language', () => {
-    expect(routeLangs('/science/training-to-failure')).toEqual(['en']);
+  it('the Science page exists in the languages that have its text; every other page in every language', () => {
+    expect(routeLangs('/science/training-to-failure')).toEqual(['en', 'fr', 'de', 'es']);
     expect(routeLangs('/pricing')).toEqual(LANGS);
     expect(routeLangs('/forms/dead-hang')).toEqual(LANGS);
     expect(routeLangs('/sciences')).toEqual(LANGS);
@@ -127,7 +127,7 @@ describe('addresses', () => {
   it('a link stays in the page language when the target exists there, else goes to English', () => {
     expect(linkTo('/pricing', 'fr')).toBe('/fr/pricing');
     expect(linkTo('/#install', 'de')).toBe('/de#install');
-    expect(linkTo('/science/training-to-failure', 'es')).toBe('/science/training-to-failure');
+    expect(linkTo('/science/training-to-failure', 'es')).toBe('/es/science/training-to-failure');
     expect(linkTo('/pricing', 'en')).toBe('/pricing');
   });
 
@@ -188,12 +188,12 @@ describe('dictionary texts', () => {
     expect(fmt('{a} and {b}', { a: 'x' })).toBe('x and {b}');
   });
 
-  it('rewrites internal links to the page language, not external ones nor pages missing in it', () => {
+  it('rewrites internal links to the page language, not external ones', () => {
     const html =
       'See <a href="/privacy">privacy</a>, <a href="/science/training-to-failure">science</a>, <a href="https://doi.org/x">doi</a> and <a href="//gc.zgo.at/x">x</a>.';
     expect(localizeLinks(html, 'en')).toBe(html);
     expect(localizeLinks(html, 'fr')).toBe(
-      'See <a href="/fr/privacy">privacy</a>, <a href="/science/training-to-failure">science</a>, <a href="https://doi.org/x">doi</a> and <a href="//gc.zgo.at/x">x</a>.',
+      'See <a href="/fr/privacy">privacy</a>, <a href="/fr/science/training-to-failure">science</a>, <a href="https://doi.org/x">doi</a> and <a href="//gc.zgo.at/x">x</a>.',
     );
   });
 });

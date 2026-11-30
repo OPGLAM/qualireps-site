@@ -8,12 +8,14 @@
  * erratum for Davies et al. 2016.
  */
 import { SITE_NAME, SITE_ORIGIN } from './site';
+import { localizePath, type Lang } from '../i18n';
+import { scienceContent } from '../content/science';
 
 export const SCIENCE_PATH = '/science/training-to-failure';
-export const SCIENCE_TITLE = 'Do you need to train to failure? What the research says · QualiReps';
-export const SCIENCE_HEADLINE = 'Do you need to train to failure? What the research says';
-export const SCIENCE_DESCRIPTION =
-  'For strength, stopping a couple of reps short of failure works as well as failure, with faster recovery. What the meta-analyses and the ACSM say.';
+/** The English texts (each language's: src/content/science/<lang>.ts). */
+export const SCIENCE_TITLE = scienceContent('en').title;
+export const SCIENCE_HEADLINE = scienceContent('en').headline;
+export const SCIENCE_DESCRIPTION = scienceContent('en').description;
 /** ISO date of the first publication; the page shows "Published November 2026". */
 export const SCIENCE_PUBLISHED = '2026-11-28';
 export const SCIENCE_MODIFIED = '2026-11-28';
@@ -189,9 +191,14 @@ export function sourceByCite(cite: string): Source {
   return s;
 }
 
-/** The Article structured data (no FAQPage, no person: QualiReps is author and publisher). */
-export function scienceJsonLd(): Record<string, unknown> {
-  const url = `${SITE_ORIGIN}${SCIENCE_PATH}`;
+/**
+ * The Article structured data of the page in a language (no FAQPage, no
+ * person: QualiReps is author and publisher). The cited works keep their
+ * original (English) titles.
+ */
+export function scienceJsonLd(lang: Lang = 'en'): Record<string, unknown> {
+  const c = scienceContent(lang);
+  const url = `${SITE_ORIGIN}${localizePath(SCIENCE_PATH, lang)}`;
   const org = {
     '@type': 'Organization',
     name: SITE_NAME,
@@ -201,11 +208,11 @@ export function scienceJsonLd(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: SCIENCE_HEADLINE,
-    description: SCIENCE_DESCRIPTION,
+    headline: c.headline,
+    description: c.description,
     datePublished: SCIENCE_PUBLISHED,
     dateModified: SCIENCE_MODIFIED,
-    inLanguage: 'en',
+    inLanguage: lang,
     author: org,
     publisher: org,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
