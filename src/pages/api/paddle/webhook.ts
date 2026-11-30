@@ -4,11 +4,14 @@
  * Verifies the Paddle-Signature header, and on `transaction.completed` derives
  * the license key and emails it via Resend. Idempotent: re-delivery re-derives
  * and re-sends the same key (Ed25519 is deterministic), which is acceptable.
+ * The e-mail is written in the buy page's language, carried by the checkout's
+ * custom data (`licenseLangOf`).
  */
 import type { APIRoute } from 'astro';
 import {
   verifyPaddleSignature,
   fetchCustomerEmail,
+  licenseLangOf,
   transactionDate,
 } from '../../../server/paddle';
 import { deriveLicenseKey } from '../../../server/license';
@@ -22,6 +25,8 @@ interface TransactionCompletedData {
   customer_id: string | null;
   billed_at: string | null;
   created_at: string;
+  /** The checkout's custom data: `{ lang }`, the buy page's language (src/lib/checkout.ts). */
+  custom_data?: unknown;
 }
 
 interface PaddleWebhookEvent {
@@ -68,7 +73,8 @@ export const POST: APIRoute = async ({ request }) => {
     transactionDate(txn),
     requireEnv('LICENSE_SIGNING_KEY'),
   );
-  await sendLicenseEmail(email, key);
+  // In the language of the buy page; English when the checkout carried none.
+  await sendLicenseEmail(email, key, licenseLangOf(txn));
 
   return new Response('OK', { status: 200 });
 };

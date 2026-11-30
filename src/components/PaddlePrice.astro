@@ -21,7 +21,18 @@
  * The publishable client token + price id are read at build time and inlined
  * via define:vars — identical to the original buy.astro flow. Both values are
  * publishable, so baking them into the static HTML is safe.
+ *
+ * `lang` (the page's language): after payment the buyer lands on /thanks in
+ * that language (`thanksPath`, src/lib/checkout.ts).
  */
+import { thanksPath } from '../lib/checkout';
+import type { Lang } from '../i18n';
+
+interface Props {
+  lang?: Lang;
+}
+const { lang = 'en' } = Astro.props;
+const thanksUrlPath = thanksPath(lang);
 const clientToken: string = import.meta.env.PADDLE_CLIENT_TOKEN ?? '';
 const priceId: string = import.meta.env.PADDLE_PRICE_ID ?? '';
 const paddleEnv: 'sandbox' | 'production' =
@@ -29,7 +40,7 @@ const paddleEnv: 'sandbox' | 'production' =
 ---
 
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js" is:inline></script>
-<script is:inline define:vars={{ clientToken, priceId, paddleEnv }}>
+<script is:inline define:vars={{ clientToken, priceId, paddleEnv, thanksUrlPath }}>
   (function () {
     // Guard: only bootstrap once even if the component is included twice.
     if (window.__qrPaddle) return;
@@ -64,14 +75,15 @@ const paddleEnv: 'sandbox' | 'production' =
         token: clientToken,
         eventCallback: function (event) {
           // Redirect ourselves on completion, carrying the transaction id, so
-          // /thanks can fetch the license key. (Harmless on pages with no
-          // checkout — the event never fires there.)
+          // /thanks (in the page's language) can fetch the license key.
+          // (Harmless on pages with no checkout — the event never fires there.)
           if (event && event.name === 'checkout.completed') {
             var txnId = event.data && event.data.transaction_id;
             if (txnId) {
               window.location.href =
                 window.location.origin +
-                '/thanks?txn=' +
+                thanksUrlPath +
+                '?txn=' +
                 encodeURIComponent(txnId);
             }
           }

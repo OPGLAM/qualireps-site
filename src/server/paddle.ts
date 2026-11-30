@@ -4,6 +4,8 @@
  */
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import { requireEnv } from './env';
+import { DEFAULT_LANG, isLang, type Lang } from '../i18n';
+import { CHECKOUT_LANG_KEY } from '../lib/checkout';
 
 /** API base URL, chosen by PADDLE_ENV (defaults to sandbox). */
 export function paddleApiBase(): string {
@@ -91,6 +93,19 @@ export function transactionDate(txn: {
   created_at: string;
 }): string {
   return (txn.billed_at ?? txn.created_at).slice(0, 10);
+}
+
+/**
+ * The language of the license e-mail: the page language the checkout carried
+ * in its custom data (`{ lang: 'fr' }`, src/lib/checkout.ts). English when the
+ * custom data is missing (a checkout opened before lot i18n 2, or from
+ * elsewhere), not an object, or names a language the site does not offer.
+ */
+export function licenseLangOf(txn: { custom_data?: unknown }): Lang {
+  const data = txn.custom_data;
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return DEFAULT_LANG;
+  const value = (data as Record<string, unknown>)[CHECKOUT_LANG_KEY];
+  return isLang(value) ? value : DEFAULT_LANG;
 }
 
 /** Statuses that mean "paid for", per the /api/license contract. */

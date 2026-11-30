@@ -9,8 +9,8 @@ import { localizePath, t, type Lang } from '../i18n';
 /**
  * Subject and body of the license e-mail in a language (texts:
  * src/i18n/<lang>.ts, `email`). English unless the caller passes the
- * language of the buy page (part B of the i18n lot wires it through the
- * checkout's custom data).
+ * language of the buy page (the webhook reads it from the checkout's custom
+ * data: src/server/paddle.ts `licenseLangOf`).
  */
 export function licenseEmail(licenseKey: string, lang: Lang = 'en'): { subject: string; text: string } {
   const e = t(lang).email;

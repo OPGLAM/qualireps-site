@@ -1,12 +1,14 @@
 ---
 // Buy, in every language (routes: src/pages/buy.astro,
 // src/pages/[lang]/buy.astro). Texts: src/i18n/<lang>.ts, `buy` and `offer`.
-// The checkout's own language and the language of the license e-mail are
-// part B of the i18n lot (Paddle `settings.locale`, custom data).
+// The checkout opens in the page's language (Paddle `settings.locale`) and
+// carries it in its custom data, so the license e-mail is written in it
+// (src/lib/checkout.ts, src/server/paddle.ts `licenseLangOf`).
 import Base from '../layouts/Base.astro';
 import PaddlePrice from '../components/PaddlePrice.astro';
 import { priceHtml } from '../lib/site';
 import { fmt, localizeLinks, t, type Lang } from '../i18n';
+import { PADDLE_LOCALES, checkoutCustomData } from '../lib/checkout';
 
 // Prerendered. Paddle.js is loaded + initialized once by <PaddlePrice />, which
 // also drives the localized price display. This page only wires the checkout
@@ -43,9 +45,9 @@ const description = b.description;
   </div>
 
   <!-- Loads + initializes Paddle.js once, and drives the localized price. -->
-  <PaddlePrice />
+  <PaddlePrice lang={lang} />
 
-  <script is:inline>
+  <script is:inline define:vars={{ checkoutLocale: PADDLE_LOCALES[lang], customData: checkoutCustomData(lang) }}>
     (function () {
       var btn = document.getElementById('buy-btn');
       var err = document.getElementById('buy-error');
@@ -68,9 +70,11 @@ const description = b.description;
           btn.addEventListener('click', function () {
             Paddle.Checkout.open({
               items: [{ priceId: paddle.priceId, quantity: 1 }],
+              customData: customData,
               settings: {
                 displayMode: 'overlay',
                 theme: 'dark',
+                locale: checkoutLocale,
               },
             });
           });
