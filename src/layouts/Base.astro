@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
-import { SITE_NAME, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT, SUPPORT_EMAIL } from '../lib/site';
+import { SITE_NAME, OG_IMAGES, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT, SUPPORT_EMAIL } from '../lib/site';
 import {
   DEFAULT_LANG,
   LANGS,
@@ -25,6 +25,7 @@ interface Props {
    * URL, the hreflang links and the language switcher are built from it.
    */
   path: string;
+  /** The share image; by default the one of the page's language (OG_IMAGES). */
   ogImage?: string;
   ogType?: 'website' | 'article';
   jsonLd?: Record<string, unknown>[];
@@ -45,7 +46,7 @@ const {
   title,
   description,
   path,
-  ogImage = OG_IMAGE,
+  ogImage: ogImageProp,
   ogType = 'website',
   jsonLd = [],
   noindex = false,
@@ -60,6 +61,7 @@ const ogAlternateLocales = LANGS.filter((code) => code !== lang && langs.include
 const alternates = hreflangLinks(path, langs);
 
 const canonical = new URL(localizePath(path, lang), Astro.site).href;
+const ogImage = ogImageProp ?? OG_IMAGES[lang];
 const ogImageUrl = new URL(ogImage, Astro.site).href;
 /** A link to a route, in this page's language when the route exists there. */
 const l = (route: string) => linkTo(route, lang);

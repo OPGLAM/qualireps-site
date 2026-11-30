@@ -33,8 +33,20 @@ export function priceHtml(): string {
 /**
  * Default Open Graph image (single brand image for V1 — see README): a PNG,
  * because most networks do not show SVG. Rendered from og-default.svg (kept).
+ * The English one; each language has its own (`OG_IMAGES`).
  */
 export const OG_IMAGE = '/og-default.png';
+/**
+ * The share image of each language: og-default.svg with its two texts
+ * translated (og-default.<lang>.svg), rendered the same way. Base.astro picks
+ * it by the page's language.
+ */
+export const OG_IMAGES = {
+  en: OG_IMAGE,
+  fr: '/og-default.fr.png',
+  de: '/og-default.de.png',
+  es: '/og-default.es.png',
+} as const satisfies Record<'en' | 'fr' | 'de' | 'es', string>;
 export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
 /** English alt text of the share image (the dictionaries' `site.ogImageAlt`, per language). */

@@ -54,7 +54,7 @@ qualireps-site/
 ├─ public/
 │  ├─ fonts/               # self-hosted Inter (variable, latin woff2)
 │  ├─ icons/               # favicon + app icons
-│  ├─ og-default.svg/.png  # single brand OG image (the PNG is the one used — see below)
+│  ├─ og-default.svg/.png  # brand OG image, one per language (the PNG is the one used — see below)
 │  └─ robots.txt
 └─ src/
    ├─ content.config.ts    # `forms_en|fr|de|es` collections (zod schema)
@@ -107,7 +107,11 @@ exact on Windows too.
 2. **OG image**: every page points to `public/og-default.png` (1200×630, with
    its width, height and alt tags), rendered on 2026-11-28 from
    `public/og-default.svg` in Chromium with the site's Inter font. Re-render
-   the PNG after changing the SVG. Per-page OG generation is deferred to Phase 2.
+   the PNG after changing the SVG. Each other language has its own:
+   `og-default.fr|de|es.svg` (the two texts translated) → `.png`, rendered the
+   same way (Inter embedded as @font-face, a 1200×630 screenshot), picked by
+   the page's language (`OG_IMAGES`, `src/lib/site.ts`). Per-page OG
+   generation is deferred to Phase 2.
 3. **Play badge** (`src/components/PlayBadge.astro`) is an in-house rendition.
    Consider swapping Google's official badge artwork to follow their branding
    guidelines.
