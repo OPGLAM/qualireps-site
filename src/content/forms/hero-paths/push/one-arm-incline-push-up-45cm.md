@@ -41,4 +41,4 @@ Sharp exhale through the hardest part of the press. A brief brace-hold at the bo
 - *Easier:* widen the feet. If balance is the limiter, rest the free-hand fingertips on the support, reducing contact over time.
 
 ## Dose
-Set your max on each side with a check set: as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. Stop each set well short of failure.
+Set your max on each side with a check set (from a max of 3 on each side; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. Stop each set well short of failure.

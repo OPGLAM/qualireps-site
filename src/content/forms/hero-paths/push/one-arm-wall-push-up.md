@@ -11,11 +11,11 @@ unit: "reps"
 *The gentlest possible one-arm press. Load is minimal — the work is to groove the single-arm pattern: elbow tracking, hand-screw, square pelvis.*
 
 ## The movement
-Standing and leaning into a wall on one hand, bend the elbow to bring the shoulder toward the wall — not the face — then press back to a straight arm. The free arm is parked. This is the only pressing level of the path with feet flat. Do all reps on one side, then switch.
+Standing and leaning into a wall on one hand, bend the elbow to bring the shoulder toward the wall — not the face — then press back to a straight arm. The free arm is parked. Like the wall push-up (level 1), it keeps the feet flat; every other level is on the balls of the feet. Do all reps on one side, then switch.
 
 ## Set-up — and what each part is for
 - **Face the wall**, feet a short distance away (start with the toes about two foot-lengths from the wall). The lean should feel light. **Measure this foot-to-wall distance and reproduce it every session.**
-- **Feet** **flat, heels grounded** — unique to this level. Hip-width. If your heels start lifting, step the feet in.
+- **Feet** **flat, heels grounded** — as at the wall push-up, and at no other level. Hip-width. If your heels start lifting, step the feet in.
 - **Working hand** flat on the wall just below shoulder height.
 - **Free hand** parked in the small of the back. No contact.
 - **Body** one straight line. Glutes squeezed, abdominals braced, pelvis square to the wall. → *Feel a faint anti-rotation tension in the trunk; the free-side hip does not open.*
@@ -41,4 +41,4 @@ Inhale and brace at lockout; exhale gently as you press away from the wall.
 - *Easier:* step closer; widen the feet. If balance is the limiter, rest the free-hand fingertips beside the working hand and lean on them less over time.
 
 ## Dose
-Set your max on each side with a check set: as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. Stop each set well short of failure.
+Set your max on each side with a check set (from a max of 3 on each side; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. Stop each set well short of failure.

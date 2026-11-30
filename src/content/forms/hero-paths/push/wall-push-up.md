@@ -49,4 +49,4 @@ Inhale and brace at the top, hold the brace on the way down, exhale as you press
 
 ## Dose
 
-Set your max with a check set: as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of it (rounded down) to your max minus 3, always leaving at least 2 reps in reserve. Stop each set well short of failure. If your max is 2 or fewer, step closer to the wall and check your max again, or practice slow lowering only (3–5 s down, then step back to the start) until your max grows.
+Set your max with a check set (from a max of 3; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of it (rounded down) to your max minus 3, always leaving at least 2 reps in reserve. Stop each set well short of failure. If your max is 2 or fewer, the app proposes no full set: it suggests slow negatives and a hold in the hardest position, and single reps stay possible. Step closer to the wall and update your max with a full test (Update max), or practice slow lowering only (3–5 s down, then step back to the start) until your max grows.

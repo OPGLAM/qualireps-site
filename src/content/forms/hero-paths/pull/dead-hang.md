@@ -38,4 +38,4 @@ Free and continuous, no holding. If breathing gets labored, the grip is failing 
 - *Easier:* feet lightly on a support to offload weight; shorter holds, more sets.
 
 ## Dose
-Measure your max with a check hold: hang until the first sign your position is slipping, then stop — the time held is your max. A full test stays possible. Then hold half of that per set (30 s at most). Stop each hold well before the grip gives.
+Measure your max with a check hold (from a max of 10 s; below that, a full test): hang until the first sign your position is slipping, then stop — the time held is your max. A full test stays possible. Then hold half of that per set (30 s at most). Stop each hold well before the grip gives.

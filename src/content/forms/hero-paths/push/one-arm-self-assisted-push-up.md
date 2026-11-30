@@ -11,7 +11,7 @@ unit: "reps"
 *The first concentric one-arm press from the floor. The free hand gives just enough help to complete the rep — and the help is dialled down over time, fingertips → fewer fingers → one finger.*
 
 ## The movement
-On the floor, the working hand under the lower chest line; the free hand's fingertips lightly on the floor out to the side. Lower the chest to the floor and press back, on the working arm — the fingertips supply only the missing effort. The passage bar is set high on purpose: arrive at the next level with real margin once the help disappears.
+On the floor, the working hand under the lower chest line; the free hand's fingertips lightly on the floor out to the side. Lower the chest to the floor and press back, on the working arm — the fingertips supply only the missing effort.
 
 ## Set-up — and what each part is for
 - **Feet** on the balls of the feet, heels lifted, **wide**, about twice shoulder-width, for an anti-rotation base.
@@ -30,7 +30,7 @@ On the floor, the working hand under the lower chest line; the free hand's finge
 - **The free hand quietly turning into a full second press** → keep it on the fingertips, supplying only what is missing.
 - **A twist of the trunk** to launch the press → pelvis stays square; the working arm does the press.
 - **Range cut short** at the bottom → chest grazes the floor.
-- **Heavy reliance** on the fingertip assist that does not reduce over weeks → the dose is too high; reduce the work-set count.
+- **Heavy reliance** on the fingertip assist that does not reduce over weeks → the dose is too high; do fewer sets a day.
 
 ## Breathing
 Brace and inhale before the descent; decisive sharp exhale through the press.
@@ -40,4 +40,4 @@ Brace and inhale before the descent; decisive sharp exhale through the press.
 - *Easier:* increase the contact slightly (more of the fingers on the floor). Use 3 s descents to build strength at the bottom range.
 
 ## Dose
-Set your max on each side with a check set, at the current level of fingertip assist: as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. Stop each set well short of failure.
+Set your max on each side with a check set (from a max of 3 on each side; below that, a full test), at the current level of fingertip assist: as many clean reps as you can, keeping 2 in reserve. Work in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. Stop each set well short of failure.

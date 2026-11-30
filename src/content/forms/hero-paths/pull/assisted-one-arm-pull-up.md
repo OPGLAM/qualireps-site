@@ -42,4 +42,4 @@ Exhale on the pull, inhale on the lower.
 - *Easier:* more help — higher band grip, raise the towel hand, or more fingers.
 
 ## Dose
-Set your assist convention, then set your max on each side at that convention with a check set: as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. When you can do clean reps at minimal help, you're ready for the one-arm pull-up.
+Set your assist convention, then set your max on each side at that convention with a check set (from a max of 3 on each side; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. When you can do clean reps at minimal help, you're ready for the one-arm pull-up.

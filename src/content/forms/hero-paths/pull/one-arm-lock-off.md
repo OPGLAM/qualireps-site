@@ -35,4 +35,4 @@ Steady through the hold; exhale on the lower. No long breath-holds.
 - *Easier:* hold higher (chin well over); shorter holds; a light band or finger touch to steady, removed over time.
 
 ## Dose
-Measure your max with a check hold on each side: hold until the first sign your position is slipping, then stop — the time held is your max. A full test stays possible. Hold half of the weaker side (rounded down to whole seconds, 30 s at most) per set, same duration both sides, weaker side first. Stop each hold well short of form failure. Add a slow controlled lower after each hold.
+Measure your max with a check hold on each side (from a max of 10 s on each side; below that, a full test): hold until the first sign your position is slipping, then stop — the time held is your max. A full test stays possible. Hold half of the weaker side (rounded down to whole seconds, 30 s at most) per set, same duration both sides, weaker side first. Stop each hold well short of form failure. Add a slow controlled lower after each hold.

@@ -28,7 +28,7 @@ The full-depth pistol with the heavy counterweight (~5–8 kg) still held forwar
 Inhale on the descent, exhale on the drive up; brief brace at the bottom is fine.
 
 ## Watch for
-- **Heel lifting at the bottom** → the defining test; if it rises, ankle range is the limiter, not strength — keep the block level (6) as your working level and do ankle drills, re-testing this monthly.
+- **Heel lifting at the bottom** → the defining test; if it rises, ankle range is the limiter, not strength — keep the block level (6) as your working level and do ankle drills; come back to this level when the app asks for a max update, with a check set or a test.
 - **Severe forward collapse** → some lean is needed; a collapse can mean the ankle is being compensated for by over-leaning.
 - **Bouncing** → controlled pause.
 - **Free leg dropping** → hip flexor fatigue; set over.
@@ -38,4 +38,4 @@ Inhale on the descent, exhale on the drive up; brief brace at the bottom is fine
 - *Easier:* re-introduce a small heel block (back to level 6); a fingertip for balance.
 
 ## Dose
-Set your max per side with a check set: as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. If this stalls for weeks, the cause is almost always ankle mobility — hold level 6 as the strength level and work the ankle in parallel.
+Set your max per side with a check set (from a max of 3 on each side; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. If this stalls for weeks, the cause is almost always ankle mobility — hold level 6 as the strength level and work the ankle in parallel.

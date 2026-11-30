@@ -12,7 +12,7 @@ unit: "reps"
 
 ## The movement
 
-A slow, controlled press of one kettlebell from the shoulder to a locked-out arm overhead, with no leg drive or backward lean — the pressing muscles move the bell alone. Unlike a dumbbell press, the load hangs around the wrist and on one side only, so the trunk works to stay square. Each press is preceded by a *clean* — bringing the bell from floor to shoulder.
+A slow, controlled press of one kettlebell from the shoulder to a locked-out arm overhead, with no leg drive or backward lean — the pressing muscles move the bell alone. Unlike a dumbbell press, the load hangs around the wrist and on one side only, so the trunk works to stay square. Each set starts with a *clean* — bringing the bell from floor to shoulder; with a heavy bell, every press does (Mode B, below).
 
 ## Equipment and setup
 
@@ -61,12 +61,12 @@ Lower under control along the same spiral, using the lat rather than dropping th
 
 ## Mode A and Mode B (one clean, or re-clean each rep)
 
-The app selects the mode from your dose: Mode A when the daily set is 3 reps or more, Mode B below that. The press is identical in both — only the clean frequency differs.
+The app shows the mode under the reps you enter, per arm: Mode A from 3 reps ("1 clean + 5 presses"), Mode B at 1 or 2 reps ("2 × clean & press"). The press is identical in both — only the clean frequency differs.
 
-- **Mode A — clean once, press for reps.** For lighter bells, where the rack holds across several presses: clean once, then press the whole set without setting the bell down.
-- **Mode B — re-clean before each rep.** For heavy bells: lower and re-clean after each press, so every rep is a full clean and press.
+- **Mode A — clean once, press for reps (3 reps or more).** For lighter bells, where the rack holds across several presses: clean once, then press the whole set without setting the bell down.
+- **Mode B — re-clean before each rep (1 or 2 reps).** For heavy bells: lower and re-clean after each press, so every rep is a full clean and press.
 - **Why.** Under heavy load the rack degrades across reps — the forearm and shoulder fatigue, the elbow drifts, the grip loosens — so each press starts weaker and form decays. Re-cleaning resets a fresh, braced rack every rep — never skip it on heavy bells.
 
 ## Dose
 
-Set your max per arm with a check set, with the bell you practice with: as many clean presses as you can, keeping 2 in reserve. Work in a range: from half of the weaker arm (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both arms, weaker arm first. Stop each set well short of failure.
+Set your max per arm with a check set (from a max of 3 on each arm; with a bell too heavy for that, a full test), with the bell you practice with: as many clean presses as you can, keeping 2 in reserve. Work in a range: from half of the weaker arm (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both arms, weaker arm first. Stop each set well short of failure.
