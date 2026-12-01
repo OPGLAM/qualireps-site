@@ -9,11 +9,11 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada australiana — ángulo bajo (~15°)
-**Tirón horizontal · reps · bilateral**
-*Casi horizontal en la posición baja, cerca de un tirón con todo el peso del cuerpo: mantener la tabla es lo esencial.*
+**Tracción horizontal · reps · bilateral**
+*Casi horizontal en la posición baja, cerca de una tracción con todo el peso del cuerpo: mantener la tabla es lo esencial.*
 
 ## El movimiento
-La dominada australiana con el cuerpo casi horizontal en la posición baja (~15°, brazos estirados). Pecho a la barra y baja hasta estirar los brazos. La carga sobre la espalda se acerca a la de un tirón vertical, en un patrón horizontal y con los talones todavía apoyados.
+La dominada australiana con el cuerpo casi horizontal en la posición baja (~15°, brazos estirados). Pecho a la barra y baja hasta estirar los brazos. La carga sobre la espalda se acerca a la de una tracción vertical, en un patrón horizontal y con los talones todavía apoyados.
 
 ## Colocación — y para qué sirve cada punto
 - **Barra** un poco por encima de la altura de la cadera, o mantén la barra del nivel 3 (a la altura del pecho) y apoya los talones en un cajón o un banco bajo de unos 35 cm; **agarre** prono, pulgares rodeando la barra.
@@ -21,7 +21,7 @@ La dominada australiana con el cuerpo casi horizontal en la posición baja (~15�
 - Usa calzado; si los pies resbalan, apoya los talones contra una pared o un escalón.
 
 ## La repetición — visualízala antes de hacerla
-- **Coloca** los omóplatos y luego **lleva el pecho a la barra**, codos hacia atrás y hacia abajo. → *siente que los dorsales y la parte media de la espalda cargan con casi todo el peso del tirón.*
+- **Coloca** los omóplatos y luego **lleva el pecho a la barra**, codos hacia atrás y hacia abajo. → *siente que los dorsales y la parte media de la espalda cargan con casi todo el peso del cuerpo.*
 - **Arriba:** contacto del pecho, pausa breve, tabla rígida: la cadera alineada con los hombros y los tobillos.
 - **Baja** en 2 s hasta estirar los brazos; sin rebote abajo.
 

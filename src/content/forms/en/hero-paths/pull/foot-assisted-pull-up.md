@@ -35,7 +35,7 @@ Exhale on the pull, inhale on the lower. No holding.
 
 ## Within the level
 - *Harder:* lighter foot pressure (your convention reduced); slower lower; top pause.
-- *Easier:* more foot pressure; or a band over the bar for a hand to share load.
+- *Easier:* more foot pressure; or a band looped over the bar, held in one hand to take part of the load.
 
 ## Dose
 Set your foot-pressure convention on the first session and keep it for daily sets and whenever you set your max. Set your max with a check set (from a max of 3; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of it (rounded down) to your max minus 3, always leaving at least 2 reps in reserve.

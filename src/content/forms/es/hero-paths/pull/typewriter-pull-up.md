@@ -9,11 +9,11 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada typewriter
-**Tirón vertical · reps por lado · unilateral**
-*La entrada más suave al tirón a una mano: quédate arriba y pasa la carga de un lado a otro.*
+**Tracción vertical · reps por lado · unilateral**
+*El paso más suave hacia la dominada a una mano: quédate arriba y pasa la carga de un lado a otro.*
 
 ## El movimiento
-Con agarre ancho, sube a la posición alta y, sin bajar, desliza la barbilla hacia una mano mientras ese brazo se dobla y el otro se estira hacia el lado. Vuelve por el centro hasta la otra mano. El brazo doblado carga con la mayor parte del peso; el brazo estirado solo sostiene. Trabajas la parte alta del recorrido, con las dos manos en la barra.
+Con agarre ancho, sube a la posición alta y, sin bajar, desliza la barbilla hacia una mano mientras ese brazo se dobla y el otro se estira hacia el lado. Vuelve por el centro hasta la otra mano. El brazo doblado carga con la mayor parte del peso; el brazo estirado solo da apoyo. Trabajas la parte alta del recorrido, con las dos manos en la barra.
 
 ## Colocación — y para qué sirve cada punto
 - **Agarre** ancho, prono, pulgares rodeando la barra.
@@ -30,7 +30,7 @@ Respira de forma regular durante los desplazamientos; no contengas la respiraci�
 
 ## Qué vigilar
 - **Bajar entre un lado y otro** → mantén la barbilla alta; el trabajo es quedarte arriba mientras te desplazas.
-- **Dejar que tire el brazo estirado** → sostiene; trabaja el brazo que se dobla.
+- **Dejar que tire el brazo estirado** → solo da apoyo; trabaja el brazo que se dobla.
 - **Desplazarte con prisa** → muévete despacio y con control, para que el lado que trabaja no deje de hacer fuerza en ningún momento.
 - **Lados desiguales** → las mismas repeticiones en cada lado, primero el lado débil.
 

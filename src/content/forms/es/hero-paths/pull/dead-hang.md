@@ -8,7 +8,7 @@ name_en: "Dead Hang"
 ---
 
 # Dead hang
-**Tirón vertical (preparación) · segundos · bilateral**
+**Tracción vertical (preparación) · segundos · bilateral**
 *La base de la progresión: resistencia del agarre y tolerancia de los tejidos del hombro, trabajadas de forma pasiva.*
 
 ## El movimiento

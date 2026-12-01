@@ -9,11 +9,11 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada arquera
-**Tirón vertical · reps por lado · unilateral**
-*La entrada al tirón a una mano: un brazo tira, el otro se queda estirado y solo guía.*
+**Tracción vertical · reps por lado · unilateral**
+*El primer paso hacia la dominada a una mano: un brazo tira, el otro se queda estirado y solo guía.*
 
 ## El movimiento
-Con agarre ancho, sube hacia una mano mientras el otro brazo se queda estirado a lo largo de la barra y apenas comparte el trabajo. El brazo que trabaja hace la mayor parte del tirón; el brazo estirado solo ayuda a mantener el equilibrio. Haz todas las repeticiones de un lado y luego cambia.
+Con agarre ancho, sube hacia una mano mientras el otro brazo se queda estirado a lo largo de la barra y apenas comparte el trabajo. El brazo que trabaja hace la mayor parte del esfuerzo; el brazo estirado solo ayuda a mantener el equilibrio. Haz todas las repeticiones de un lado y luego cambia.
 
 ## Colocación — y para qué sirve cada punto
 - **Agarre** ancho, prono, pulgares rodeando la barra. Una mano es la que **trabaja**; el otro brazo se estirará.

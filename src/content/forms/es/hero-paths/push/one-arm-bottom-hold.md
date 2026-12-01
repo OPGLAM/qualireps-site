@@ -39,7 +39,7 @@ Respiraciones cortas sin soltar el abdomen; nunca aflojes el tronco para respira
 
 ## Dentro del nivel
 - *Más difícil:* junta un poco los pies; isométricos más largos, dentro del límite de la dosis.
-- *Más fácil:* pies más separados; apoya en el suelo las yemas de los dedos de la mano libre para equilibrarte, y cárgalas cada vez menos con el tiempo.
+- *Más fácil:* pies más separados; apoya en el suelo las yemas de los dedos de la mano libre para equilibrarte, y apóyate cada vez menos en ellas.
 
 ## Dosis
 Mide tu máximo en cada lado con un isométrico de control (posible desde un máximo de 10 s en cada lado; por debajo, haz un test completo): aguanta hasta la primera señal de que pierdes la posición y entonces detente. El tiempo aguantado pasa a ser tu máximo. Siempre puedes hacer un test completo. En cada serie, aguanta la mitad del máximo del lado débil (redondeada hacia abajo a segundos enteros, 30 s como mucho), la misma duración en cada lado, primero el lado débil. Termina cada isométrico mucho antes de que la técnica falle.

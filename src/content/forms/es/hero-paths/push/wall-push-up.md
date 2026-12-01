@@ -16,12 +16,12 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 
 ## El movimiento
 
-De pie, con las manos en una pared justo por debajo de la altura de los hombros, un poco más separadas que los hombros, y el cuerpo inclinado en una sola línea recta. Dobla los codos para llevar el pecho hacia la pared y empuja hasta estirar los brazos. El cuerpo, la cadera y la cabeza se mueven como un solo bloque. No necesitas fuerza de empuje para empezar: si puedes estar de pie e inclinarte, puedes hacer este nivel.
+De pie, con las manos en una pared a la altura del pecho, justo por debajo de los hombros, un poco más separadas que los hombros, y el cuerpo inclinado en una sola línea recta. Dobla los codos para llevar el pecho hacia la pared y empuja hasta estirar los brazos. El cuerpo, la cadera y la cabeza se mueven como un solo bloque. No necesitas fuerza de empuje para empezar: si puedes estar de pie e inclinarte, puedes hacer este nivel.
 
 ## Colocación — y para qué sirve cada punto
 
 - **De frente a la pared**, con los pies más o menos a un brazo de distancia. La inclinación debe ser ligera. **Mide esta distancia entre los pies y la pared y repítela en cada sesión**: unos centímetros cambian la carga.
-- **Manos** apoyadas en la pared justo por debajo de la altura de los hombros, un poco más separadas que los hombros, dedos abiertos y apuntando hacia arriba. Esta posición marca el recorrido de los codos en todos los niveles siguientes.
+- **Manos** apoyadas en la pared a la altura del pecho, justo por debajo de los hombros, un poco más separadas que los hombros, dedos abiertos y apuntando hacia arriba. Esta posición marca el recorrido de los codos en todos los niveles siguientes.
 - **Pies** separados al ancho de la cadera, talones apoyados.
 - **Cuerpo** en una sola línea recta, de la cabeza a los talones. Glúteos y abdomen apretados, costillas hacia la pelvis. → *siente firme toda la parte delantera del cuerpo, del pecho al pubis; la cadera no se hunde hacia la pared.*
 - **Hombros** abajo, lejos de las orejas.

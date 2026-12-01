@@ -13,7 +13,7 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 *Der erste Pistol Squat in voller Tiefe, mit zwei Hilfen: einem Gegengewicht, das du vorn hältst, und einer erhöhten Ferse.*
 
 ## Die Bewegung
-Eine einbeinige Kniebeuge in voller Tiefe – der hintere Oberschenkel liegt auf der Wade – mit zwei Hilfen. Ein Gegengewicht, das du vorn hältst, verlagert deinen Schwerpunkt nach vorn. Die Ferse des Standbeins steht erhöht auf einem kleinen Block und gleicht fehlende Beweglichkeit im Sprunggelenk aus. Der Körper geht ganz nach unten, ohne Box, die ihn auffängt. Beide Hilfen werden auf den folgenden Stufen kleiner.
+Eine einbeinige Kniebeuge in voller Tiefe – die Oberschenkelrückseite liegt auf der Wade – mit zwei Hilfen. Ein Gegengewicht, das du vorn hältst, verlagert deinen Schwerpunkt nach vorn. Die Ferse des Standbeins steht erhöht auf einem kleinen Block und gleicht fehlende Beweglichkeit im Sprunggelenk aus. Der Körper geht ganz nach unten, ohne Box, die ihn auffängt. Beide Hilfen werden auf den folgenden Stufen kleiner.
 
 ## Ausgangsposition — wähle Block und Gegengewicht und bleib dabei
 - **Ferse** auf einem stabilen Block oder Brett, **5–8 cm** hoch (Buch, Brett, Hantelscheibe), der Fußballen am Boden. Der Block gleicht fehlende Beweglichkeit im Sprunggelenk aus, damit die Ferse unten bleiben kann. → *du spürst, dass die Ferse belastet bleibt und nie abhebt.*
@@ -22,7 +22,7 @@ Eine einbeinige Kniebeuge in voller Tiefe – der hintere Oberschenkel liegt auf
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
 - **Senke dich** in 2–3 s ab: Das Knie beugt sich, die Hüfte geht nach hinten, der Oberkörper neigt sich leicht nach vorn, das Gegengewicht bleibt auf Armeslänge vor dir, auf gleicher Höhe, das freie Bein bleibt oben. → *du spürst, wie Quadrizeps (vorderer Oberschenkel) und Gesäßmuskel das ganze Absenken kontrollieren.*
-- **Unten:** der hintere Oberschenkel nah an der Wade oder darauf; halte 1 s, im Gleichgewicht, ohne Federn.
+- **Unten:** die Oberschenkelrückseite nah an der Wade oder darauf; halte 1 s, im Gleichgewicht, ohne Federn.
 - **Drücke dich hoch** über den ganzen Fuß; die Ferse bleibt die ganze Zeit auf dem Block.
 - **Wechsle die Seite**, wenn alle Wiederholungen einer Seite gemacht sind.
 

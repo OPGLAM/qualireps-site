@@ -10,10 +10,10 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 
 # Einarmiger Klimmzug mit Unterstützung
 **Vertikales Ziehen · Wdh. pro Seite · einseitig**
-*Der einarmige Klimmzug, bei dem die freie Hand hilft – eine Hilfe, die du über Monate verringerst. Auf dieser Stufe liegt der größte Teil des Wegs.*
+*Der einarmige Klimmzug, bei dem die freie Hand hilft – eine Hilfe, die du über Monate verringerst. Auf dieser Stufe verbringst du den größten Teil der Progression.*
 
 ## Die Bewegung
-Ein Klimmzug an **einem Arm**; die freie Hand gibt eine feste Menge Hilfe, die du selbst wählst. Derselbe vertikale Zug wie beim klassischen Klimmzug, aber der arbeitende Arm trägt die ganze Last, die die freie Hand nicht übernimmt. Mit der Zeit verringerst du die Hilfe. Mach alle Wiederholungen auf einer Seite, dann wechsle.
+Ein Klimmzug an **einem Arm**; die freie Hand hilft gleichbleibend, so viel, wie du selbst festlegst. Derselbe vertikale Zug wie beim klassischen Klimmzug, aber der arbeitende Arm trägt die ganze Last, die die freie Hand nicht übernimmt. Mit der Zeit verringerst du die Hilfe. Mach alle Wiederholungen auf einer Seite, dann wechsle.
 
 Diese Stufe ist für den einarmigen Klimmzug, was der Klimmzug mit Fußunterstützung (Stufe 6) für den klassischen Klimmzug ist: eine Brücke mit fester Hilfe, die du nach und nach abbaust.
 
@@ -36,7 +36,7 @@ Atme beim Ziehen aus, beim Absenken ein.
 ## Worauf du achten solltest
 - **Mehr Hilfe, wenn du müde wirst** → das verfälscht den Vergleich mit deinem Max; gleiche Hilfe bei der 1. und der 5. Wiederholung.
 - **Oberkörper dreht zum freien Arm** → halte den Oberkörper frontal; hier arbeiten die seitlichen Bauchmuskeln.
-- **Schnelles, unkontrolliertes Absenken** → an einem Arm belastet das den Ellbogen und den Unterarm stark; senke dich langsam ab und nimm genug Hilfe, um es zu kontrollieren. (Deshalb ist hier die *Hilfe* der Einstieg und nicht Negative ohne Hilfe.)
+- **Schnelles, unkontrolliertes Absenken** → an einem Arm belastet das den Ellbogen und den Unterarm stark; senke dich langsam ab und nimm genug Hilfe, um es zu kontrollieren. (Deshalb ist hier die *Hilfe* der Einstieg und nicht Negativwiederholungen ohne Hilfe.)
 - **Ungleiche Seiten** → gleich viele Wiederholungen, die schwächere Seite zuerst.
 
 ## Innerhalb der Stufe

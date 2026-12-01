@@ -36,7 +36,7 @@ Atme während der Verlagerungen gleichmäßig weiter; halte oben nicht die Luft 
 
 ## Innerhalb der Stufe
 - *Schwerer:* den gestreckten Arm weiter ausstrecken / weniger Last darauf; auf jeder Seite pausieren; langsamer verlagern.
-- *Leichter:* Hände etwas enger; kürzer verlagern; mehr Unterstützung durch den gestreckten Arm.
+- *Leichter:* Hände etwas enger; weniger weit verlagern; mehr Unterstützung durch den gestreckten Arm.
 
 ## Dosierung
 Leg dein Max für jede Seite mit einem Kontrollsatz fest (möglich ab einem Max von 3 pro Seite; darunter machst du einen Max-Test): so viele saubere Wiederholungen wie möglich (kontrolliert verlagert, oben gehalten), mit 2 in Reserve. Trainiere dann in einem Bereich: von der Hälfte des Max der schwächeren Seite (abgerundet) bis zu diesem Max minus 3, immer mit mindestens 2 Wiederholungen in Reserve, auf beiden Seiten gleich viele, die schwächere Seite zuerst.

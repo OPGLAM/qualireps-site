@@ -10,7 +10,7 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 
 # Flexión inclinada a una mano — apoyo a ~20 cm
 **Empuje horizontal · reps · unilateral**
-*La penúltima inclinación. El empuje se parece ya mucho a una flexión a una mano de verdad en el suelo. Aquí, la tensión máxima y un recorrido honesto lo son todo.*
+*La penúltima inclinación. El empuje se parece ya mucho a una flexión a una mano de verdad en el suelo. Aquí lo que cuenta es la tensión máxima y un recorrido completo, sin trampas.*
 
 ## El movimiento
 Una mano sobre una superficie estable de unos 20 cm (un step de aeróbic, una caja baja), con el cuerpo casi horizontal abajo. Tensa todo el cuerpo antes de cada repetición, baja con control hasta el borde y estira el brazo con firmeza arriba. La mano libre se queda totalmente pasiva en la espalda.

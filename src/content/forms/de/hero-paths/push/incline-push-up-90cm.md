@@ -12,7 +12,7 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 
 **Horizontales Drücken · Wdh. · beidseitig**
 
-*Die erste echte Neigung. Hände auf einer Arbeitsplatte, Füße auf den Fußballen: Der Körper wird zum Brett, und die Rumpfspannung beginnt, Last zu tragen.*
+*Die erste echte Neigung. Hände auf einer Arbeitsplatte, Füße auf den Fußballen: Der Körper wird zum Brett, und die Rumpfspannung muss jetzt mittragen.*
 
 ## Die Bewegung
 

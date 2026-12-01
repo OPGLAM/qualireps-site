@@ -8,7 +8,7 @@ name_en: "One-Arm Lock-Off"
 ---
 
 # Isométrico de dominada a una mano
-**Tirón vertical (isométrico a una mano) · segundos por lado · unilateral**
+**Tracción vertical (isométrico a una mano) · segundos por lado · unilateral**
 *El isométrico activo arriba, con un brazo, y la forma segura de trabajar la bajada a una mano.*
 
 ## El movimiento
@@ -16,7 +16,7 @@ Aguanta durante el tiempo previsto la posición alta de una dominada a una mano:
 
 ## Colocación — y para qué sirve cada punto
 - **Mano que trabaja** en agarre prono sobre la barra, con el pulgar rodeándola; **mano libre** junto al pecho, sin agarrar nada.
-- **Sube a la posición alta** de cualquier forma segura (subiéndote a un cajón, con un pequeño salto o con una banda elástica) y luego colócate en el isométrico a una mano. → *siente el hombro que trabaja bien abajo, el codo doblado que aguanta, el cuerpo de frente que resiste el giro.*
+- **Sube a la posición alta** de cualquier forma segura (subiéndote a un cajón, con un pequeño salto o con una banda elástica) y luego suelta la otra mano para aguantar con un brazo. → *siente el hombro que trabaja bien abajo, el codo doblado que aguanta, el cuerpo de frente que resiste el giro.*
 
 ## El isométrico
 - **Aguanta** el tiempo previsto, con la barbilla por encima de la barra y el cuerpo de frente.

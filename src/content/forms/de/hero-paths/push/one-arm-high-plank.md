@@ -24,7 +24,7 @@ Halte die Liegestützposition auf einem gestreckten Arm, völlig ruhig. Es gibt 
 - **Nacken** lang, Blick auf den Boden etwas vor dir.
 
 ## Das Halten — geh es im Kopf durch, bevor du es machst
-- **Position einnehmen.** Bau die volle Körperspannung auf, bevor der Timer startet. → *du spürst Widerstand in zwei Richtungen: gegen das Durchbiegen des Oberkörpers nach hinten und gegen das Drehen des Körpers zur freien Seite.*
+- **Position einnehmen.** Bau die volle Körperspannung auf, bevor der Timer startet. → *du spürst Widerstand in zwei Richtungen: gegen ein Durchhängen ins Hohlkreuz und gegen das Drehen des Körpers zur freien Seite.*
 - **Während des Haltens.** Keine Bewegung. Die Hüfte der freien Seite bleibt auf gleicher Höhe wie die der arbeitenden Seite. → *du spürst, wie die seitlichen Bauchmuskeln das Becken ohne Pause frontal halten.*
 - **Ausstieg.** Beende das Halten sauber, bevor die Technik nachlässt. Das Zeichen dafür: ein Zittern, das von verlorener Kontrolle kommt, nicht von der Anstrengung.
 
@@ -35,11 +35,11 @@ Halte die Liegestützposition auf einem gestreckten Arm, völlig ruhig. Es gibt 
 - **Halten, obwohl die Technik schon nachlässt** → beende das Halten, solange die Position noch sauber ist.
 
 ## Atmung
-Atme kurz, ohne die Rumpfspannung zu lösen; lass den Rumpf nie locker, um zu atmen. Denk an das Bild „hinter einem Schild atmen“.
+Atme kurz, ohne die Rumpfspannung zu lösen; lass den Rumpf nie locker, um zu atmen. Stell dir vor, du atmest hinter einem Schild.
 
 ## Innerhalb der Stufe
 - *Schwerer:* Füße näher zusammen, bis auf Schulterbreite; einen Fuß ein paar Zentimeter vom Boden heben.
 - *Leichter:* Füße weiter auseinander; die Fingerspitzen der freien Hand zum Ausbalancieren auf den Boden setzen und mit der Zeit immer weniger Last darauf legen.
 
 ## Dosierung
-Miss dein Max für jede Seite mit einem Kontrollhalten (möglich ab einem Max von 10 s pro Seite; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte pro Satz die Hälfte der Zeit der schwächeren Seite (auf ganze Sekunden abgerundet, höchstens 30 s), auf beiden Seiten gleich lange, die schwächere Seite zuerst. Beende jedes Halten deutlich, bevor die Technik zusammenbricht.
+Miss dein Max für jede Seite mit einem Halte-Check (möglich ab einem Max von 10 s pro Seite; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte pro Satz die Hälfte der Zeit der schwächeren Seite (auf ganze Sekunden abgerundet, höchstens 30 s), auf beiden Seiten gleich lange, die schwächere Seite zuerst. Beende jedes Halten deutlich, bevor die Technik zusammenbricht.

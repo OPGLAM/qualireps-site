@@ -17,7 +17,7 @@ Der australische Klimmzug mit dem Körper unten fast waagerecht (~15°, Arme ges
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stange** etwas über Hüfthöhe – oder du behältst die Stange von Stufe 3 (etwa auf Brusthöhe) und stellst die Fersen auf eine Box oder eine niedrige Bank von etwa 35 cm Höhe; **Obergriff**, Daumen um die Stange.
-- **Körper** eine gerade Linie, unten ~15° zum Boden, Arme gestreckt – fast waagerecht. Volle Körperspannung: Gesäß, Bauch, unterer Rücken. → *du spürst eine durchgehende, harte Linie; die erste Stelle, die weich wird, verrät dich.*
+- **Körper** eine gerade Linie, unten ~15° zum Boden, Arme gestreckt – fast waagerecht. Volle Körperspannung: Gesäß, Bauch, unterer Rücken. → *du spürst eine durchgehende, harte Linie; wo die Spannung zuerst nachlässt, merkst du sofort.*
 - Trag Schuhe; auf rutschigem Boden stemme die Fersen gegen eine Wand oder einen Tritt.
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
@@ -30,7 +30,7 @@ Atme beim Ziehen aus, beim Absenken ein.
 
 ## Worauf du achten solltest
 - **Hüfte hängt durch** → hier braucht es die strengste Rumpfspannung der horizontalen Stufen; die Hüfte bleibt durchgehend auf einer Linie.
-- **Das Kinn streckt sich zum Ausgleich vor** → die Brust führt, auch wenn die Belastung steigt.
+- **Das Kinn reckt sich zum Ausgleich vor** → die Brust führt, auch wenn die Belastung steigt.
 - **Federn unten** → kurz pausieren, um sicherzugehen, dass die Arme ganz gestreckt sind.
 - **Griff wandert nach innen** → setze die Hände etwas breiter als schulterbreit und lass sie dort.
 

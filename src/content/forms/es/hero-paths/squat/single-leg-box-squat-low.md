@@ -29,10 +29,10 @@ La sentadilla a una pierna al cajón, hasta una superficie baja: un escalón de 
 Inhala al bajar, exhala al subir.
 
 ## Qué vigilar
-- **El talón de la pierna que trabaja se levanta abajo** → a esta profundidad se nota el recorrido del tobillo; si se levanta una y otra vez, haz ejercicios de movilidad de tobillo en paralelo y, mientras tanto, sigue entrenando con el cajón a la altura de una silla.
+- **El talón de la pierna que trabaja se levanta abajo** → a esta profundidad se nota el recorrido del tobillo; si se levanta una y otra vez, haz ejercicios de movilidad de tobillo aparte y, mientras tanto, sigue entrenando con el cajón a la altura de una silla.
 - **El torso se desploma hacia delante** → cierta inclinación es necesaria; si se desploma, el core está cansado o todavía bajas más de lo que controlas.
 - **Sentarte del todo** → un roce ligero, sin descansar.
-- **La pierna libre toca el suelo** → los flexores de la cadera se cansan; la serie se terminó.
+- **La pierna libre toca el suelo** → los flexores de la cadera se cansan; la serie termina ahí.
 
 ## Dentro del nivel
 - *Más difícil:* toca más abajo, o pasa al pistol squat con contrapeso; bajada más lenta; pausa.

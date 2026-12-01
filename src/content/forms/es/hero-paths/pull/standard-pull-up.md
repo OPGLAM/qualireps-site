@@ -9,7 +9,7 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada estricta
-**Tirón vertical · reps · bilateral**
+**Tracción vertical · reps · bilateral**
 *La referencia: todo el peso del cuerpo, sin ayuda, la barbilla claramente por encima de la barra, sin balanceo (kipping).*
 
 ## El movimiento

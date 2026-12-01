@@ -33,7 +33,7 @@ Una mano sobre una superficie estable de unos 60 cm (respaldo firme de un sofá
 - **La cadera gira abajo** → pon el cuerpo firme antes de bajar, no como reacción cuando la cadera ya se hunde.
 - **El hombro que trabaja sube hacia la oreja** → mantenlo abajo.
 - **La mano libre presiona el cuerpo** para hacer trampa → se queda pasiva en la espalda.
-- **Bajar con prisa** → una bajada rápida entrena menos de lo que sugiere el reloj.
+- **Bajar con prisa** → una bajada rápida entrena menos de lo que parece.
 
 ## Respiración
 Entre repeticiones, respiraciones cortas sin soltar el abdomen; en cada empuje, exhala con el abdomen firme.

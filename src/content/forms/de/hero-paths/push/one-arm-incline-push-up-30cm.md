@@ -10,15 +10,15 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 
 # Einarmiger erhöhter Liegestütz — Hand auf ~30 cm
 **Horizontales Drücken · Wdh. · einseitig**
-*Der Boden kommt näher. Die Last auf dem arbeitenden Arm ist jetzt hoch; die Disziplin dieser Stufe: den vollen Bewegungsumfang und die Spannung im ganzen Körper halten, wenn es schwer wird.*
+*Der Boden kommt näher. Die Last auf dem arbeitenden Arm ist jetzt hoch; worauf es hier ankommt: den vollen Bewegungsumfang und die Spannung im ganzen Körper halten, wenn es schwer wird.*
 
 ## Die Bewegung
-Eine Hand auf einer stabilen Fläche von etwa 30 cm (niedrige Bank, doppelter Tritt, gestapelte Step-Erhöhungen), der Körper ist unten fast waagerecht. Senke dich kontrolliert über den vollen Bewegungsumfang zur Kante ab und drücke dich wieder hoch, auf einem Arm. Gib nicht nach, wenn du mit zunehmender Ermüdung die Tiefe verkürzen willst.
+Eine Hand auf einer stabilen Fläche von etwa 30 cm (niedrige Bank, doppelter Tritt, gestapelte Step-Erhöhungen), der Körper ist unten fast waagerecht. Senke dich kontrolliert über den vollen Bewegungsumfang zur Kante ab und drücke dich wieder hoch, auf einem Arm. Gib dem Drang nicht nach, mit zunehmender Ermüdung die Tiefe zu verkürzen.
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stelle dich vor eine stabile Fläche** von etwa 30 cm, mit freier Kante. Arbeitende Hand unter der Linie der unteren Brust.
 - **Füße** auf den Fußballen, Fersen angehoben, Zehen nach vorn, weit auseinander, etwa anderthalb Schulterbreiten.
-- **Abstand zur Auflage (relativ).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
+- **Abstand zur Auflage (individuell).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
 - **Freie Hand** auf dem Rücken abgelegt.
 - **Körper** in einer geraden Linie. Gesäß und Bauch fest angespannt. Becken frontal.
 - **Arbeitende Schulter** unten; Hand in die Kante „geschraubt“.
@@ -32,7 +32,7 @@ Eine Hand auf einer stabilen Fläche von etwa 30 cm (niedrige Bank, doppelter T
 ## Worauf du achten solltest
 - **Bewegungsumfang wird kaum merklich kleiner**, um die Anzahl der Wiederholungen zu retten → sei ehrlich zu dir und beende stattdessen den Satz.
 - **Schulter fällt unten nach vorn** → halte sie unten, der Latissimus arbeitet mit.
-- **Ruckartiges, ungleichmäßiges Drücktempo** → eine saubere Wiederholung ist eine gleichmäßige Wiederholung.
+- **Ruckartiges, ungleichmäßiges Drücktempo** → sauber heißt gleichmäßig.
 - **Ellbogen geht nach außen**, wenn du ermüdest → halte ihn nah am Körper.
 
 ## Atmung

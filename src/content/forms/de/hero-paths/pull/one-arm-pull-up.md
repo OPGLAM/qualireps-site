@@ -30,13 +30,13 @@ Zieh dich aus dem einarmigen, ganz ausgehängten Hang hoch, bis das Kinn über d
 Atme vor dem Zug ein und durch den schwersten Teil aus; ein kurzes Luftanhalten mit Rumpfspannung am Start ist bei maximaler Belastung natürlich. Wenn du hohen Blutdruck oder eine Herzerkrankung hast, halte die Luft nicht lange an: Atme während der Anstrengung kontrolliert aus.
 
 ## Worauf du achten solltest
-- **Schwung (Kipping) oder Peitschen mit dem Körper** → strikt heißt ohne Schwung; die Kraft kommt aus Rücken und Arm.
-- **Oberkörper zur Stange drehen** → das verkürzt den Hebel und wird zur Schummelei; bleib frontal.
+- **Schwung (Kipping) oder eine Peitschenbewegung des Körpers** → strikt heißt ohne Schwung; die Kraft kommt aus Rücken und Arm.
+- **Oberkörper zur Stange drehen** → das verkürzt den Hebel, und das ist Schummeln; bleib frontal.
 - **Unten fallen lassen** → kontrolliert absenken; schnelles Fallen an einem Arm belastet den Ellbogen.
 - **Kinn über die Stange durch Kopfkippen** → das Kinn kommt durch Ziehen hoch, der Kopf bleibt neutral.
 
 ## Innerhalb der Stufe
-Die letzte Stufe bleibt aktiv, auch wenn das Kriterium erreicht ist.
+Die letzte Stufe trainierst du weiter, auch wenn das Kriterium erreicht ist.
 
 - *Schwerer:* langsameres Tempo in beiden Phasen; oben pausieren; Zusatzgewicht, wenn du es jedes Mal notieren kannst.
 - *Leichter:* zurück zum einarmigen Blockieren (Stufe 11) für das Halten oben und das kontrollierte Absenken, oder wieder ein wenig Hilfe der freien Hand (die Hilfe, die du auf der Stufe mit Unterstützung gewählt hast).

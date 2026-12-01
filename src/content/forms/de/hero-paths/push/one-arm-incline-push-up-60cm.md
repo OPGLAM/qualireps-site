@@ -18,7 +18,7 @@ Eine Hand auf einer stabilen Fläche von etwa 60 cm (feste Sofalehne, große Ki
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stelle dich vor eine stabile Fläche** von etwa 60 cm, mit freier Kante. Arbeitende Hand unter der Linie der unteren Brust.
 - **Füße** auf den Fußballen, Fersen angehoben, Zehen nach vorn, weit auseinander, etwa anderthalb Schulterbreiten.
-- **Abstand zur Auflage (relativ).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
+- **Abstand zur Auflage (individuell).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
 - **Freie Hand** auf dem Rücken abgelegt.
 - **Körper** in einer geraden Linie. Gesäß und Bauch fest angespannt. Becken frontal.
 - **Arbeitende Schulter** unten; Hand in die Kante „geschraubt“.
@@ -33,7 +33,7 @@ Eine Hand auf einer stabilen Fläche von etwa 60 cm (feste Sofalehne, große Ki
 - **Hüfte dreht sich** unten → spanne den Rumpf vor dem Absenken an, nicht erst als Reaktion, wenn die Hüfte durchhängt.
 - **Arbeitende Schulter kriecht** zum Ohr hoch → halte sie unten.
 - **Freie Hand drückt gegen den Körper**, um zu schummeln → sie bleibt passiv auf dem Rücken.
-- **Zu schnelles Absenken** → wer sich fallen lässt, trainiert weniger, als es nach der Uhr aussieht.
+- **Zu schnelles Absenken** → wer sich fallen lässt, trainiert weniger, als es scheint.
 
 ## Atmung
 Atme zwischen den Wiederholungen kurz, ohne die Spannung zu lösen; bei jedem Hochdrücken atmest du kontrolliert aus und hältst den Bauchdruck.

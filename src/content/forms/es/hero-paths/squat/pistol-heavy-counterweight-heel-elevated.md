@@ -27,13 +27,13 @@ Una sentadilla a una pierna a profundidad completa, con los isquiotibiales contr
 - **Cambia de lado** después de hacer todas las repeticiones de un lado.
 
 ## Respiración
-Inhala al bajar, exhala al subir. Puedes contener el aire un instante abajo, con el cuerpo firme; si la respiración se vuelve ruidosa o entrecortada, la serie se terminó.
+Inhala al bajar, exhala al subir. Puedes contener el aire un instante abajo, con el cuerpo firme; si la respiración se vuelve ruidosa o entrecortada, la serie termina ahí.
 
 ## Qué vigilar
-- **El talón se sale del bloque** → el bloque está para evitarlo; si aun así se levanta, usa un bloque más alto o trabaja antes más el tobillo.
+- **El talón se sale del bloque** → el bloque está para evitarlo; si aun así se levanta, usa un bloque más alto o trabaja primero la movilidad del tobillo.
 - **Rebotar abajo** → una pausa controlada demuestra que dominas la profundidad.
 - **Lanzar el contrapeso para impulsarte hacia arriba** → ayuda al equilibrio, no a subir; se mueve con suavidad, junto con el cuerpo.
-- **La pierna libre cae** → los flexores de la cadera se cansan; la serie se terminó.
+- **La pierna libre cae** → los flexores de la cadera se cansan; la serie termina ahí.
 
 ## Dentro del nivel
 - *Más difícil:* un bloque más bajo o un contrapeso más ligero (hacia el nivel siguiente); bajada más lenta; pausa más larga.

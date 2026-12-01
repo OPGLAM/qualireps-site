@@ -22,7 +22,7 @@ Der Pistol Squat in voller Tiefe, weiter mit dem schweren Gegengewicht (~5–8 
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
 - **Senke dich** in 2–3 s ab: Das Knie beugt sich, die Hüfte geht nach hinten, der Oberkörper neigt sich leicht nach vorn, das Gegengewicht bleibt auf Armeslänge vor dir, auf gleicher Höhe. → *du spürst, wie sich das Sprunggelenk tief beugt, während die Ferse unten bleibt; Quadrizeps und Gesäßmuskel kontrollieren das Absenken.*
-- **Unten:** der hintere Oberschenkel nah an der Wade oder darauf, 1 s halten, die Ferse fest am Boden.
+- **Unten:** die Oberschenkelrückseite nah an der Wade oder darauf, 1 s halten, die Ferse fest am Boden.
 - **Drücke dich hoch** über den ganzen Fuß; der Oberkörper richtet sich wieder senkrecht auf.
 - **Wechsle die Seite**, wenn alle Wiederholungen einer Seite gemacht sind.
 

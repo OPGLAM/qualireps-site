@@ -10,7 +10,7 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 
 # Flexión inclinada a una mano — apoyo a ~30 cm
 **Empuje horizontal · reps · unilateral**
-*Cerca del suelo. La carga sobre el brazo que trabaja ya es alta; la disciplina de este nivel es proteger el recorrido completo y la tensión de todo el cuerpo cuando se pone difícil.*
+*Cerca del suelo. La carga sobre el brazo que trabaja ya es alta; lo que pide este nivel es no perder el recorrido completo ni la tensión de todo el cuerpo cuando empieza a costar.*
 
 ## El movimiento
 Una mano sobre una superficie estable de unos 30 cm (banco bajo, dos escalones, un step con sus elevadores), con el cuerpo casi horizontal abajo. Baja con control y con recorrido completo hasta el borde, y vuelve a subir, con un brazo. Resiste las ganas de acortar la profundidad cuando sube la fatiga.
@@ -25,12 +25,12 @@ Una mano sobre una superficie estable de unos 30 cm (banco bajo, dos escalones,
 - **Cabeza** neutra, pasando más allá del borde.
 
 ## La repetición — visualízala antes de hacerla
-- **Bajada (1–2 s).** Tempo controlado. Codo cerca del costado, antebrazo vertical debajo, pecho hacia el borde. → *siente un esfuerzo pesado en todo un lado: el pecho, el tríceps y la parte delantera del hombro que trabajan, con los dorsales ya claramente en acción.*
+- **Bajada (1–2 s).** Tempo controlado. Codo cerca del costado, antebrazo vertical debajo, pecho hacia el borde. → *siente un esfuerzo intenso en todo el lado que trabaja: el pecho, el tríceps y la parte delantera del hombro, con los dorsales ya claramente en acción.*
 - **Abajo.** El pecho en el borde, pausa breve sin moverte. → *siente el tronco firme contra el giro, con fuerza y sin interrupción; es todo el cuerpo el que empuja, no solo el brazo.*
 - **Subida.** Empuja hasta estirar del todo el brazo; la pelvis se mantiene nivelada y de frente, sin inclinarse ni girar.
 
 ## Qué vigilar
-- **Recortar el recorrido poco a poco** para mantener el número de repeticiones → reconócelo con honestidad y termina la serie.
+- **Recortar el recorrido poco a poco** para mantener el número de repeticiones → admítelo y termina la serie.
 - **El hombro se hunde hacia delante** en la posición baja → mantenlo bajo y fijo, con el dorsal trabajando.
 - **Empuje a tirones, con un tempo irregular** → una repetición limpia es una repetición regular.
 - **El codo se abre** con la fatiga → mantenlo cerca del costado.

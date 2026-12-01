@@ -12,7 +12,7 @@ name_en: "One-Arm Bottom Hold"
 *Beherrsche den schwersten Punkt der Bewegung beim einarmigen Liegestütz – die tiefe Position am Boden, strukturell die schwächste Stelle. Diese Halteübung schlägt die Brücke von den erhöhten Stufen zum vollen Drücken am Boden.*
 
 ## Die Bewegung
-Halte die tiefe Position eines einarmigen Liegestützes ohne Bewegung: Brust nah am Boden, Ellbogen nah am Körper, Körper fest, Becken frontal. Während des Haltens bewegst du dich nicht – Einstieg und Ausstieg sind nicht die Arbeit. Trainiere beide Seiten; die schwächere Seite bestimmt, wann du weiterkommst.
+Halte die tiefe Position eines einarmigen Liegestützes ohne Bewegung: Brust nah am Boden, Ellbogen nah am Körper, Körper fest, Becken frontal. Während des Haltens bewegst du dich nicht – Einstieg und Ausstieg zählen nicht zur Übung. Trainiere beide Seiten; die schwächere Seite bestimmt, wann du weiterkommst.
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Füße** auf den Fußballen, Fersen angehoben, **weit auseinander**, etwa doppelte Schulterbreite – eine Basis gegen die Drehung, solange du die Position lernst.
@@ -25,7 +25,7 @@ Halte die tiefe Position eines einarmigen Liegestützes ohne Bewegung: Brust nah
 
 ## Das Halten — geh es im Kopf durch, bevor du es machst
 - **Position einnehmen.** Bau die volle Körperspannung auf, bevor der Timer startet. Die Absicht: „den Boden wegdrücken“, auch ohne Bewegung. → *du spürst eine starke Spannung in Brust, vorderer Schulter und Trizeps der arbeitenden Seite, in gedehnter Position.*
-- **Während des Haltens.** Keine Bewegung. Der Ellbogen bleibt nah am Körper, das Becken frontal. → *du spürst, wie der Rumpf hart gegen die Drehung hält; die Schulter sinkt nicht ab, der untere Rücken übernimmt nicht.*
+- **Während des Haltens.** Keine Bewegung. Der Ellbogen bleibt nah am Körper, das Becken frontal. → *du spürst, wie der Rumpf hart gegen die Drehung hält; die Schulter sinkt nicht ab, der untere Rücken springt nicht ein.*
 - **Ausstieg.** Drücke dich mit beiden Händen hoch. Beende das Halten sauber, bevor die Technik nachlässt.
 
 ## Worauf du achten solltest
@@ -42,4 +42,4 @@ Atme kurz unter Bauchdruck, ohne die Rumpfspannung zu lösen; lass den Rumpf nie
 - *Leichter:* Füße weiter auseinander; die Fingerspitzen der freien Hand zum Ausbalancieren auf den Boden setzen und mit der Zeit immer weniger Last darauf legen.
 
 ## Dosierung
-Miss dein Max für jede Seite mit einem Kontrollhalten (möglich ab einem Max von 10 s pro Seite; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte pro Satz die Hälfte der Zeit der schwächeren Seite (auf ganze Sekunden abgerundet, höchstens 30 s), auf beiden Seiten gleich lange, die schwächere Seite zuerst. Beende jedes Halten deutlich, bevor die Technik zusammenbricht.
+Miss dein Max für jede Seite mit einem Halte-Check (möglich ab einem Max von 10 s pro Seite; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte pro Satz die Hälfte der Zeit der schwächeren Seite (auf ganze Sekunden abgerundet, höchstens 30 s), auf beiden Seiten gleich lange, die schwächere Seite zuerst. Beende jedes Halten deutlich, bevor die Technik zusammenbricht.

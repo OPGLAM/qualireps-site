@@ -31,13 +31,13 @@ Ein Split Squat, bei dem der hintere Fuß auf einer Bank oder einem Stuhl hinter
 Atme beim Absenken ein, beim Hochdrücken aus.
 
 ## Worauf du achten solltest
-- **Auflage zu hoch (über ~50 cm)** → das überdehnt die Vorderseite der hinteren Hüfte und verlangt dir zu viel ab; die Höhe einer Bank oder eines Stuhls ist der Standard.
+- **Auflage zu hoch (über ~50 cm)** → das überdehnt die Vorderseite der hinteren Hüfte und verlangt dir zu viel ab; Bank- oder Stuhlhöhe ist das übliche Maß.
 - **Oberkörper neigt sich nach vorn** → das nimmt Last vom vorderen Bein; bleib aufrecht oder nur leicht nach vorn geneigt.
 - **Vorderes Knie über die Zehen hinaus** → setze den vorderen Fuß weiter nach vorn.
 - **Hinterer Fuß rutscht weg** → stelle die Auflage an eine Wand oder nimm eine schwerere Bank.
 
 ## Innerhalb der Stufe
-- *Schwerer:* langsamer absenken; unten pausieren; Arme verschränkt (weniger Gegengewicht) – der Weg zum einbeinigen Box Squat.
+- *Schwerer:* langsamer absenken; unten pausieren; Arme verschränkt (weniger Gegengewicht) – so bereitest du den einbeinigen Box Squat vor.
 - *Leichter:* die hintere Auflage niedriger, bis auf Bodenhöhe (zurück zum Split Squat); eine Fingerspitze an der Wand.
 
 ## Dosierung

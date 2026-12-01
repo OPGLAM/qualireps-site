@@ -28,7 +28,7 @@ Hänge mit gestreckten Armen (Dead Hang) und zieh die Schultern nach unten, weg 
 - **Senke dich** kontrolliert ab, zurück in den lockeren Hang.
 
 ## Atmung
-Atme aus, während du die Schultern nach unten ziehst, und ein, wenn du löst. Halte die Luft nicht an.
+Atme aus, während du die Schultern nach unten ziehst, und ein, wenn du locker lässt. Halte die Luft nicht an.
 
 ## Worauf du achten solltest
 - **Ellbogen beugen** → dann wird es ein halber Klimmzug; gestreckte Arme sind die Regel, die diese Übung ausmacht.

@@ -19,7 +19,7 @@ Du stehst und lehnst dich mit einer Hand an die Wand. Beuge den Ellbogen und bri
 - **Stelle dich vor die Wand**, die Füße ein kurzes Stück entfernt (fang mit den Zehen etwa zwei Fußlängen vor der Wand an). Die Neigung soll sich leicht anfühlen. **Miss diesen Abstand zwischen Füßen und Wand und nimm ihn in jeder Trainingseinheit wieder ein.**
 - **Füße** **flach, Fersen am Boden** – wie beim Wandliegestütz und auf keiner anderen Stufe. Hüftbreit. Wenn sich deine Fersen heben, stelle die Füße näher heran.
 - **Arbeitende Hand** flach an der Wand, knapp unter Schulterhöhe.
-- **Freie Hand** auf dem unteren Rücken abgelegt. Kein Kontakt.
+- **Freie Hand** auf dem unteren Rücken abgelegt. Sie berührt nichts.
 - **Körper** in einer geraden Linie. Gesäß und Bauch fest angespannt, Becken frontal zur Wand. → *du spürst eine leichte Spannung gegen die Drehung im Rumpf; die Hüfte der freien Seite öffnet sich nicht.*
 - **Arbeitende Schulter** unten; Hand in die Wand „geschraubt“.
 - **Kopf leicht zur Seite des freien Arms gedreht**, damit die Wange unten an der Hand vorbeigeht. Der Kopf berührt nie die Wand.
@@ -30,7 +30,7 @@ Du stehst und lehnst dich mit einer Hand an die Wand. Beuge den Ellbogen und bri
 - **Hochdrücken.** Drücke dich zurück, bis der Arm ganz gestreckt ist, ohne Drehung. Die Linie bleibt schräg und frontal.
 
 ## Worauf du achten solltest
-- **Kopf wandert zur Wand** (genau der Fehler, gegen den diese Stufe da ist) → dreh den Kopf, die Schulter führt.
+- **Kopf wandert zur Wand** (genau diesen Fehler soll diese Stufe abgewöhnen) → dreh den Kopf, die Schulter führt.
 - **Fersen heben sich** → Füße zu weit hinten; stelle sie näher heran.
 - **Oberkörper dreht sich**, um die Last zu verteilen → halte die Brust frontal.
 - **Freie Hand löst sich** heimlich vom Rücken, um zu helfen → sie bleibt abgelegt.

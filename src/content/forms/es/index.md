@@ -1,6 +1,6 @@
 # Guías técnicas — Índice
 
-Registro de referencia de todo el contenido de ejercicios de QualiReps V2. 40 guías únicas: 39 niveles de movimiento de las progresiones (17 de flexiones + 12 de dominadas + 10 de sentadillas), más 1 guía para el press con kettlebell (un solo ejercicio, con cualquier carga). Los ejercicios personalizados no tienen guía.
+Lista de referencia de todas las guías de ejercicios de QualiReps V2. 40 guías únicas: 39 niveles de movimiento de las progresiones (17 de flexiones + 12 de dominadas + 10 de sentadillas), más 1 guía para el press con kettlebell (un solo ejercicio, con cualquier carga). Los ejercicios personalizados no tienen guía.
 
 > El concepto de Open Path se retiró (31/05/2026). Se eliminaron las 11 guías exclusivas de Open y la tabla de correspondencias (`_OVERLAPS.md`); los 3 antiguos ejercicios comunes (`standard-push-up`, `standard-pull-up`, `dead-hang`) quedan solo como las guías de nivel de las progresiones que siempre fueron.
 

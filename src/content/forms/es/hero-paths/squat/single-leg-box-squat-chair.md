@@ -31,8 +31,8 @@ Inhala al bajar, exhala al subir.
 
 ## Qué vigilar
 - **Sentarte del todo y rebotar** → un roce ligero, sin dejar peso en la silla.
-- **La pierna libre cae** → los flexores de la cadera se cansan; si pasa a mitad de serie, la serie se terminó.
-- **El talón de la pierna que trabaja se levanta** → la movilidad del tobillo empieza a limitarte; haz ejercicios de tobillo en paralelo y, mientras tanto, quédate en el cajón alto.
+- **La pierna libre cae** → los flexores de la cadera se cansan; si pasa a mitad de serie, la serie termina ahí.
+- **El talón de la pierna que trabaja se levanta** → la movilidad del tobillo empieza a limitarte; haz ejercicios de tobillo aparte y, mientras tanto, quédate en el cajón alto.
 - **Caer hacia atrás** → inclina más el torso hacia delante.
 
 ## Dentro del nivel

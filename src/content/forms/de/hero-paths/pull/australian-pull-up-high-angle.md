@@ -13,7 +13,7 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 *Der erste Zug unter Belastung: Brust zur Stange, Körper schräg – der Winkel bestimmt die Belastung.*
 
 ## Die Bewegung
-Hänge dich unter eine Stange etwa auf Brusthöhe, Körper gestreckt und schräg, Fersen am Boden. Zieh die Brust zur Stange, indem du die Ellbogen nach hinten unten führst, dann senke dich ab, bis die Arme gestreckt sind. Je steiler der Körper, desto leichter die Belastung.
+Hänge dich unter eine Stange etwa auf Brusthöhe, Körper gestreckt und schräg, Fersen am Boden. Zieh die Brust zur Stange, indem du die Ellbogen nach hinten unten führst, dann senke dich ab, bis die Arme gestreckt sind. Je steiler der Körper, desto geringer die Belastung.
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stange** etwa auf Brusthöhe; **Obergriff**, Daumen um die Stange, etwas breiter als schulterbreit.

@@ -38,10 +38,10 @@ En el suelo, la mano que trabaja a la altura de la parte baja del pecho, la otra
 Arriba, inhala y aprieta el abdomen; exhala con fuerza y decisión al salir de la parte baja del empuje.
 
 ## Dentro del nivel
-Este último nivel sigue activo una vez alcanzado el criterio.
+Este nivel no tiene siguiente: una vez alcanzado el criterio, sigues practicándolo aquí.
 
 - *Más difícil:* bajada en 3 s; arranque desde parado en el suelo (pon el cuerpo firme y empuja desde la posición baja, inmóvil); pausa isométrica abajo.
-- *Más fácil:* separa un poco más los pies, para una base más ancha contra el giro. Las negativas lentas también construyen la repetición, sin subir el número de repeticiones.
+- *Más fácil:* separa un poco más los pies, para una base más ancha contra el giro. Las negativas lentas también ayudan a conseguir la repetición, sin aumentar el número de repeticiones.
 
 ## Dosis
 Establece tu máximo en cada lado con una serie de control (posible desde un máximo de 3 en cada lado; por debajo, haz un test completo): tantas repeticiones limpias como puedas, dejando 2 en reserva. Trabaja dentro de un rango: de la mitad del máximo del lado débil (redondeada hacia abajo) a ese máximo menos 3, dejando siempre al menos 2 repeticiones en reserva, el mismo número en cada lado, primero el lado débil. Termina cada serie bien antes del fallo.

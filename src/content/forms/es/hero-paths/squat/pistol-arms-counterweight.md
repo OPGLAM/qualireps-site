@@ -31,7 +31,7 @@ Inhala al bajar, exhala al subir; puedes contener el aire un instante abajo, con
 
 ## Qué vigilar
 - **Recoger los brazos durante la bajada** → así desaparece el contrapeso; mantenlos estirados hacia delante de principio a fin.
-- **Agitar los brazos para no perder el equilibrio** → el nivel todavía no está estable; apoyar ligeramente la yema de un dedo en un apoyo vertical (para el equilibrio, no para cargar peso) es una regresión válida dentro del nivel mientras mejoras el equilibrio.
+- **Agitar los brazos para no perder el equilibrio** → todavía no dominas el nivel; apoyar ligeramente la yema de un dedo en un apoyo vertical (para el equilibrio, no para cargar peso) es una regresión válida dentro del nivel mientras mejoras el equilibrio.
 - **Caer hacia atrás** → inclínate más hacia delante; practica con el peso ligero (nivel 8) y vuelve.
 - **El talón se levanta** → este nivel es el que más recorrido de tobillo pide hasta ahora; si el talón se levanta, al tobillo todavía le falta movilidad.
 

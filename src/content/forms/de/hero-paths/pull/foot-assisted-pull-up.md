@@ -18,7 +18,7 @@ Hänge dich an die Stange, ein Fuß ruht auf einem Stuhl oder einer Bank darunte
 ## Ausgangsposition — leg fest, wie stark der Fuß hilft, und bleib dabei
 - **Stange** über dir; **Obergriff**, Daumen um die Stange, etwas breiter als schulterbreit.
 - **Stuhl oder Bank** unter der Stange, so hoch, dass der Oberschenkel des aufgestellten Beins etwa parallel zum Boden ist, wenn der Fuß darauf ruht.
-- **Vorfuß** auf der Kante, **Quadrizeps passiv**: ein Punkt, der Last abnimmt, kein Motor. → *du merkst, dass du nicht hochsteigst; der Fuß nimmt nur gleichmäßig einen Teil der Last.*
+- **Vorfuß** auf der Kante, **Quadrizeps passiv**: Der Fuß entlastet nur, er treibt nicht an. → *du merkst, dass du nicht hochsteigst; der Fuß nimmt nur gleichmäßig einen Teil der Last.*
 - Das andere Bein hinten überkreuzt oder hängend.
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
@@ -35,8 +35,8 @@ Atme beim Ziehen aus, beim Absenken ein. Halte die Luft nicht an.
 - **Kinn kommt nicht über die Stange** → Augenhöhe reicht nicht; das Kinn deutlich darüber.
 
 ## Innerhalb der Stufe
-- *Schwerer:* weniger Fußdruck (deine Einstellung verringert); langsamer absenken; oben pausieren.
-- *Leichter:* mehr Fußdruck; oder ein Band über der Stange, damit eine Hand einen Teil der Last abgibt.
+- *Schwerer:* weniger Fußdruck (du legst die Fußhilfe neu und geringer fest); langsamer absenken; oben pausieren.
+- *Leichter:* mehr Fußdruck; oder ein Band, das über die Stange gelegt ist und das du mit einer Hand hältst, damit es einen Teil der Last übernimmt.
 
 ## Dosierung
 Leg in der ersten Trainingseinheit fest, wie stark dein Fuß hilft, und behalte das für die täglichen Sätze und jedes Mal, wenn du dein Max festlegst. Leg dein Max mit einem Kontrollsatz fest (möglich ab einem Max von 3; darunter machst du einen Max-Test): so viele saubere Wiederholungen wie möglich, mit 2 in Reserve. Trainiere dann in einem Bereich: von der Hälfte davon (abgerundet) bis zu deinem Max minus 3, immer mit mindestens 2 Wiederholungen in Reserve.

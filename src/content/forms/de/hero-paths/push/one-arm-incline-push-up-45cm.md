@@ -18,7 +18,7 @@ Eine Hand auf einer stabilen Fläche von etwa 45 cm (stabile Sitzfläche eines 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stelle dich vor eine stabile Fläche** von etwa 45 cm, mit freier Kante – stelle sie gegen eine Wand, wenn sie rutschen kann. Arbeitende Hand unter der Linie der unteren Brust.
 - **Füße** auf den Fußballen, Fersen angehoben, Zehen nach vorn, weit auseinander, etwa anderthalb Schulterbreiten.
-- **Abstand zur Auflage (relativ).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
+- **Abstand zur Auflage (individuell).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
 - **Freie Hand** auf dem Rücken abgelegt.
 - **Körper** in einer geraden Linie. Gesäß und Bauch sehr fest angespannt – die Rumpfspannung trägt jetzt im wörtlichen Sinn Last. Becken frontal.
 - **Arbeitende Schulter** unten; Hand in die Kante „geschraubt“.
@@ -26,13 +26,13 @@ Eine Hand auf einer stabilen Fläche von etwa 45 cm (stabile Sitzfläche eines 
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
 - **Absenken (1–2 s).** Spanne den Rumpf fest an, *bevor* du das Absenken beginnst – bei dieser Last ist es zu spät, erst als Reaktion anzuspannen. Ellbogen nah am Körper, Unterarm aufrecht darunter, die Brust sinkt zur Kante. → *du spürst, wie das Drücken in Brust und Trizeps und die Arbeit gegen die Drehung in den seitlichen Bauchmuskeln und im Serratus gleich stark ankommen.*
-- **Unten.** Brust an der Kante, kurze Pause ohne Bewegung. → *du spürst zuerst den harten Rumpf; die Wiederholung passiert um ihn herum.*
+- **Unten.** Brust an der Kante, kurze Pause ohne Bewegung. → *du spürst zuerst den harten Rumpf; die Wiederholung baut auf ihm auf.*
 - **Hochdrücken.** Drücke, bis der Arm ganz gestreckt ist, ohne Drehung; Hüfte und Schultern bleiben frontal.
 
 ## Worauf du achten solltest
 - **Hüfte dreht sich** unten → spanne den Rumpf vor dem Absenken voll an.
 - **Schulter rutscht nach vorn** Richtung Ohr → halte sie unten.
-- **Tiefe wird unbemerkt kleiner**, um die Wiederholungen zu halten → voller Bewegungsumfang oder Satz beenden.
+- **Tiefe wird unbemerkt kleiner**, damit die Wiederholungszahl stimmt → voller Bewegungsumfang oder Satz beenden.
 - **Auflage rutscht** → stelle sie gegen eine Wand.
 
 ## Atmung

@@ -17,12 +17,12 @@ Der volle Pistol Squat ganz ohne Gegengewicht in der Hand: Die nach vorn gestrec
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Fuß** flach; **freies Bein** vorn, über dem Boden. Das freie Bein braucht etwas Beweglichkeit in der hinteren Oberschenkelmuskulatur; das Knie des freien Beins darf leicht gebeugt sein.
-- **Arme** nach vorn gestreckt, ohne Gegenstand in den Händen. → *du spürst die nach vorn gestreckten Arme als Gegengewicht – lässt du sie einknicken, kippst du nach hinten.*
+- **Arme** nach vorn gestreckt, ohne Gegenstand in den Händen. → *du spürst die nach vorn gestreckten Arme als Gegengewicht – ziehst du sie an, kippst du nach hinten.*
 - **Oberkörper** zu Beginn aufrecht; Blick nach vorn.
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
 - **Senke dich** in 2–3 s ab: Das Knie beugt sich, die Hüfte geht nach hinten, der Oberkörper neigt sich nach vorn, **die Arme bleiben die ganze Zeit nach vorn gestreckt**. → *du spürst, wie Quadrizeps und Gesäßmuskel ein Absenken in voller Tiefe ohne Hilfe von außen kontrollieren; die Arme halten das Gleichgewicht.*
-- **Unten:** der hintere Oberschenkel nah an der Wade oder darauf, 1 s, die Ferse fest am Boden.
+- **Unten:** die Oberschenkelrückseite nah an der Wade oder darauf, 1 s, die Ferse fest am Boden.
 - **Drücke dich hoch** über den ganzen Fuß, die Arme weiter vorn.
 - **Wechsle die Seite**, wenn alle Wiederholungen einer Seite gemacht sind.
 
@@ -30,7 +30,7 @@ Der volle Pistol Squat ganz ohne Gegengewicht in der Hand: Die nach vorn gestrec
 Atme beim Absenken ein, beim Hochdrücken aus; ein kurzes Luftanhalten mit Rumpfspannung unten ist in Ordnung.
 
 ## Worauf du achten solltest
-- **Arme klappen beim Absenken ein** → damit fällt das Gegengewicht weg; halte sie die ganze Zeit nach vorn gestreckt.
+- **Arme werden beim Absenken angezogen** → damit fällt das Gegengewicht weg; halte sie die ganze Zeit nach vorn gestreckt.
 - **Arme rudern fürs Gleichgewicht** → die Stufe ist noch nicht stabil; eine Fingerspitze leicht an einer senkrechten Stütze (fürs Gleichgewicht, nicht um Last abzugeben) ist eine zulässige Erleichterung innerhalb der Stufe, bis das Gleichgewicht nachkommt.
 - **Nach hinten kippen** → mehr Vorneigung; übe mit dem leichten Gegengewicht (Stufe 8) und komm zurück.
 - **Ferse hebt ab** → diese Stufe verlangt bisher am meisten Beweglichkeit im Sprunggelenk; hebt die Ferse ab, ist das Sprunggelenk noch nicht beweglich genug.

@@ -16,7 +16,7 @@ Halte die obere Position eines einarmigen Klimmzugs für die vorgesehene Zeit: K
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Arbeitende Hand** im Obergriff an der Stange, Daumen um die Stange; **freie Hand** an der Brust, sie greift nichts.
-- **Komm nach oben**, wie es sicher geht – über einen Tritt, mit einem kleinen Sprung oder mit einem Band –, dann geh ins einarmige Halten. → *du spürst die arbeitende Schulter unten, den Ellbogen gebeugt und haltend, den Körper frontal gegen die Drehung.*
+- **Komm nach oben**, wie es sicher geht – über einen Tritt, mit einem kleinen Sprung oder mit einem Band –, dann geh ins einarmige Halten. → *du spürst die arbeitende Schulter unten, den gebeugten Ellbogen, der die Position hält, den Körper frontal gegen die Drehung.*
 
 ## Das Halten
 - **Halte** das Kinn über der Stange, Oberkörper frontal, für die vorgesehene Zeit.
@@ -27,7 +27,7 @@ Gleichmäßig während des Haltens; atme beim Absenken aus. Halte die Luft nicht
 
 ## Worauf du achten solltest
 - **Körper dreht zur freien Seite** → halte den Oberkörper frontal; die seitlichen Bauchmuskeln arbeiten.
-- **Schnelles oder fallendes Absenken** → genau darum geht es: ein kontrolliertes Absenken; wenn du es nicht kontrollieren kannst, fang höher an oder nimm ein wenig Hilfe dazu. (Das ersetzt riskante einarmige Negative.)
+- **Schnelles oder fallendes Absenken** → genau darum geht es hier: um das kontrollierte Absenken; wenn du es nicht kontrollieren kannst, fang höher an oder nimm ein wenig Hilfe dazu. (Das ersetzt riskante einarmige Negativwiederholungen.)
 - **Schulter zieht zum Ohr hoch** → halte sie unten.
 - **Ungleiche Seiten** → auf jeder Seite gleich lange, die schwächere Seite zuerst.
 
@@ -36,4 +36,4 @@ Gleichmäßig während des Haltens; atme beim Absenken aus. Halte die Luft nicht
 - *Leichter:* höher halten (Kinn deutlich über der Stange); kürzer halten; ein leichtes Band oder ein Fingerkontakt zum Stabilisieren, mit der Zeit weglassen.
 
 ## Dosierung
-Miss dein Max für jede Seite mit einem Kontrollhalten (möglich ab einem Max von 10 s pro Seite; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte pro Satz die Hälfte der Zeit der schwächeren Seite (auf ganze Sekunden abgerundet, höchstens 30 s), auf beiden Seiten gleich lange, die schwächere Seite zuerst. Beende jedes Halten deutlich, bevor die Technik zusammenbricht. Hänge an jedes Halten ein langsames, kontrolliertes Absenken an.
+Miss dein Max für jede Seite mit einem Halte-Check (möglich ab einem Max von 10 s pro Seite; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte pro Satz die Hälfte der Zeit der schwächeren Seite (auf ganze Sekunden abgerundet, höchstens 30 s), auf beiden Seiten gleich lange, die schwächere Seite zuerst. Beende jedes Halten deutlich, bevor die Technik zusammenbricht. Hänge an jedes Halten ein langsames, kontrolliertes Absenken an.

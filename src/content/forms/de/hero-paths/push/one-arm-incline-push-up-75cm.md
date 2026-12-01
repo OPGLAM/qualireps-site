@@ -18,7 +18,7 @@ Eine Hand auf einer stabilen Fläche etwa in Tisch- oder Schreibtischhöhe (~75�
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stelle dich vor eine stabile Fläche** von etwa 75 cm, mit freier Kante. Arbeitende Hand unter der Linie der unteren Brust.
 - **Füße** auf den Fußballen, Fersen angehoben, Zehen nach vorn, weit auseinander, etwa anderthalb Schulterbreiten.
-- **Abstand zur Auflage (relativ).** Gerade Linie: Geh mit den Füßen so weit zurück, bis der Körper vom Scheitel bis zu den Fersen eine Linie bildet. **Miss den Abstand für diese Höhe neu und notiere ihn.**
+- **Abstand zur Auflage (individuell).** Gerade Linie: Geh mit den Füßen so weit zurück, bis der Körper vom Scheitel bis zu den Fersen eine Linie bildet. **Miss den Abstand für diese Höhe neu und notiere ihn.**
 - **Freie Hand** auf dem Rücken abgelegt.
 - **Körper** in einer geraden Linie. Gesäß und Bauch fest angespannt. Becken frontal.
 - **Arbeitende Schulter** unten; Hand in die Kante „geschraubt“.
@@ -33,7 +33,7 @@ Eine Hand auf einer stabilen Fläche etwa in Tisch- oder Schreibtischhöhe (~75�
 - **Eine kleine Drehung bei den letzten Wiederholungen** – ein Zeichen, dass du nah an deinem Limit bist; mach weniger Wiederholungen pro Satz.
 - **Last wandert zur freien Seite** → die freie Hand bleibt passiv auf dem Rücken.
 - **Bewegungsumfang wird unbemerkt kleiner**, wenn du ermüdest → voller Bewegungsumfang oder Satz beenden.
-- **Ellbogen geht spät nach außen** → halte ihn nah am Körper.
+- **Ellbogen geht gegen Ende des Satzes nach außen** → halte ihn nah am Körper.
 
 ## Atmung
 Spanne oben den Rumpf an, halte die Spannung beim Absenken, atme beim Hochdrücken kräftig aus.

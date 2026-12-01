@@ -1,12 +1,12 @@
 # Fiches techniques — Index
 
-Registre de référence de tout le contenu d'exercice de QualiReps V2. 40 fiches uniques : 39 niveaux de mouvement des parcours (17 pompes + 12 tractions + 10 squat), plus 1 fiche pour le développé à la kettlebell (un seul exercice, à n'importe quelle charge). Les exercices personnalisés n'ont pas de fiche.
+La liste de toutes les fiches d'exercice de QualiReps V2. 40 fiches : 39 niveaux répartis sur les trois parcours (17 pompes + 12 tractions + 10 squat), plus 1 fiche pour le développé à la kettlebell (un seul exercice, à n'importe quelle charge). Les exercices personnalisés n'ont pas de fiche.
 
-> Le concept d'Open Path a été retiré (2026-05-31). Les 11 fiches propres à Open et la table de correspondance (`_OVERLAPS.md`) ont été supprimées ; les 3 anciens exercices communs (`standard-push-up`, `standard-pull-up`, `dead-hang`) restent uniquement comme les fiches de niveau des parcours qu'ils ont toujours été.
+> Le concept d'Open Path a été retiré (2026-05-31). Les 11 fiches propres à Open et la table de correspondance (`_OVERLAPS.md`) ont été supprimées ; les 3 anciens exercices communs (`standard-push-up`, `standard-pull-up`, `dead-hang`) restent, mais seulement comme fiches de niveau des parcours, ce qu'elles ont toujours été.
 
-> Les trois parcours au poids du corps ont été restructurés lors de la révision du coach de 2026-06 : tractions → aboutissement à la traction à un bras (12 niveaux) ; pompes → resserrées en une seule progression de 9 niveaux vers la pompe à un bras ; squat → unifié en une seule progression de 10 niveaux vers le pistol squat. Les noms de fichiers des fiches ne contiennent plus que le slug (sans préfixe numérique).
+> Les trois parcours au poids du corps ont été restructurés lors de la révision du coach de 2026-06 : tractions, une progression qui mène à la traction à un bras (12 niveaux) ; pompes, regroupées en une seule progression de 9 niveaux vers la pompe à un bras ; squat, une seule progression de 10 niveaux vers le pistol squat. Les noms de fichiers des fiches ne contiennent plus que le slug (sans préfixe numérique).
 
-> Le parcours pompes a de nouveau été étendu lors d'une seconde revue du coach (2026-06), en une progression à un bras qui suit le rythme réaliste d'un pratiquant sur 2 à 3 ans. Il compte aujourd'hui 17 niveaux : trois niveaux d'entrée à deux bras (pompe au mur, pompes inclinées à ~90 et ~45 cm), la pompe stricte (N4), la pompe diamant (N5), la planche haute à un bras (N6, isométrique), la pompe au mur à un bras (N7), une progression de pompes inclinées à un bras par hauteur absolue d'appui (90 → 10 cm, N8–N14), la tenue basse à un bras (N15, isométrique), la pompe à un bras avec appui des doigts (N16), et le dernier niveau, la pompe à un bras — pieds écartés (N17, pieds écartés ; décision 2026-11-03).
+> Le parcours pompes a de nouveau été étendu lors d'une seconde revue du coach (2026-06), en une progression à un bras qui suit le rythme réaliste d'un pratiquant sur 2 à 3 ans. Il compte aujourd'hui 17 niveaux : trois niveaux d'entrée à deux bras (pompe au mur, pompes inclinées à ~90 et ~45 cm), la pompe stricte (N4), la pompe diamant (N5), la planche haute à un bras (N6, isométrique), la pompe au mur à un bras (N7), une progression de pompes inclinées à un bras par hauteur absolue d'appui (90 → 10 cm, N8–N14), la tenue basse à un bras (N15, isométrique), la pompe à un bras avec appui des doigts (N16), et le dernier niveau, la pompe à un bras — pieds écartés (N17 ; décision 2026-11-03).
 
 > Trois niveaux d'entrée à deux bras ont été ajoutés en tête du parcours pompes le 2026-10-28 (pompe au mur, pompe inclinée à ~90 cm, pompe inclinée à ~45 cm), pour qu'un débutant qui ne fait aucune pompe au sol ait une vraie série à pratiquer. La pompe stricte passe du N1 au N4, et chaque niveau suivant du parcours pompes est décalé de 3 (19 niveaux). Les trois nouvelles fiches attendent la revue du coach.
 
@@ -66,7 +66,7 @@ Registre de référence de tout le contenu d'exercice de QualiReps V2. 40 fiches
 | 9 | `pistol-arms-counterweight` | `hero-paths/squat/pistol-arms-counterweight.md` |
 | 10 | `free-pistol` | `hero-paths/squat/free-pistol.md` |
 
-## Développé à la kettlebell (1 fiche, un seul exercice à une charge de votre choix)
+## Développé à la kettlebell (1 fiche, un seul exercice à une charge au choix)
 
 | exercise_id | Unité | Type | Fichier |
 |---|---|---|---|
@@ -95,4 +95,4 @@ unit: "reps" | "seconds"
 ---
 ```
 
-La valeur `kind: "asymmetric"` ne fait **pas** partie du modèle de données. Là où l'agent coach l'employait de façon pédagogique dans le texte (pour désigner une charge asymétrique sur des mouvements à deux côtés), la valeur a été ramenée à `"unilateral"` au niveau du schéma. La distinction pédagogique entre bilatéral symétrique, bilatéral asymétrique et unilatéral pur reste dans le texte des fiches.
+La valeur `kind: "asymmetric"` ne fait **pas** partie du modèle de données. Là où le texte des fiches l'employait pour expliquer (pour désigner une charge asymétrique sur des mouvements à deux côtés), la valeur a été ramenée à `"unilateral"` au niveau du schéma. La distinction pédagogique entre bilatéral symétrique, bilatéral asymétrique et unilatéral pur reste dans le texte des fiches.

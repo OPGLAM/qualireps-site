@@ -38,10 +38,10 @@ Am Boden, die arbeitende Hand unter der Linie der unteren Brust, die andere auf 
 Atme oben ein und spanne den Rumpf an; atme kräftig aus, während du dich aus der tiefen Position hochdrückst.
 
 ## Innerhalb der Stufe
-Die letzte Stufe bleibt aktiv, auch wenn das Kriterium erreicht ist.
+Die letzte Stufe trainierst du weiter, auch wenn das Kriterium erreicht ist.
 
 - *Schwerer:* 3 s absenken; Start aus dem Stillstand am Boden (Rumpf anspannen, aus einer ruhigen tiefen Position hochdrücken); unten statisch pausieren.
-- *Leichter:* Füße noch ein wenig weiter auseinander, für eine breitere Basis gegen die Drehung. Auch langsame Negative bauen die Wiederholung auf, ohne dass die Anzahl steigen muss.
+- *Leichter:* Füße noch ein wenig weiter auseinander, für eine breitere Basis gegen die Drehung. Auch langsame Negativwiederholungen bauen die Wiederholung auf, ohne dass die Anzahl steigen muss.
 
 ## Dosierung
 Leg dein Max für jede Seite mit einem Kontrollsatz fest (möglich ab einem Max von 3 pro Seite; darunter machst du einen Max-Test): so viele saubere Wiederholungen wie möglich, mit 2 in Reserve. Trainiere in einem Bereich: von der Hälfte des Max der schwächeren Seite (abgerundet) bis zu diesem Max minus 3, immer mit mindestens 2 Wiederholungen in Reserve, auf beiden Seiten gleich viele, die schwächere Seite zuerst. Beende jeden Satz deutlich vor dem Muskelversagen.

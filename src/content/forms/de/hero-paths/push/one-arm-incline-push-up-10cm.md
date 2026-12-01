@@ -18,7 +18,7 @@ Eine Hand auf einer niedrigen, festen Fläche von etwa 10 cm (dünne Step-Erhö
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stelle dich vor eine niedrige, feste Fläche** von etwa 10 cm, mit freier Kante – bei dieser Last muss sie unbedingt fest sein. Arbeitende Hand unter der Linie der unteren Brust.
 - **Füße** auf den Fußballen, Fersen angehoben, Zehen nach vorn, weit auseinander, etwa anderthalb Schulterbreiten.
-- **Abstand zur Auflage (relativ).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
+- **Abstand zur Auflage (individuell).** Wie auf der vorigen Stufe: Der Körper bildet eine gerade Linie. **Miss den Abstand für diese Höhe neu und notiere ihn.**
 - **Freie Hand** auf dem Rücken abgelegt.
 - **Körper** in einer geraden Linie. Gesäß und Bauch fest angespannt. Becken frontal.
 - **Arbeitende Schulter** unten; Hand in die Kante „geschraubt“.

@@ -23,7 +23,7 @@ Aus der Liegestützposition, die Hände zusammen unter dem Brustbein, Zeigefinge
 - **Nacken** neutral, Blick leicht nach vorn.
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
-- **Absenken (1–2 s).** Die Ellbogen streifen die Rippen – sie stehen nicht glockenförmig ab. Die untere Brust sinkt zu den Händen. → *du spürst, wie Trizeps und innere Brust die Last übernehmen und der Latissimus das Absenken seitlich am Oberkörper abfängt.*
+- **Absenken (1–2 s).** Die Ellbogen streifen die Rippen – sie stehen nicht seitlich ab. Die untere Brust sinkt zu den Händen. → *du spürst, wie Trizeps und innere Brust die Last übernehmen und der Latissimus das Absenken seitlich am Oberkörper abfängt.*
 - **Unten.** Untere Brust an den Händen, kurze Pause ohne Bewegung. → *du spürst die Schultern stabil, nicht überlastet; der Oberkörper ist nicht weich geworden.*
 - **Hochdrücken.** Drücke dich zurück, bis die Arme ganz gestreckt sind. Die Schultern bleiben unten, sie ziehen nicht zu den Ohren hoch.
 

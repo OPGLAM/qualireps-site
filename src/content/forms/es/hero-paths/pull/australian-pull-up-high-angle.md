@@ -9,8 +9,8 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada australiana — ángulo alto (~45°)
-**Tirón horizontal · reps · bilateral**
-*El primer tirón en el que los brazos mueven el peso del cuerpo: el pecho a la barra, el cuerpo inclinado. El ángulo marca la carga.*
+**Tracción horizontal · reps · bilateral**
+*La primera tracción en la que los brazos mueven el peso del cuerpo: el pecho a la barra, el cuerpo inclinado. El ángulo marca la carga.*
 
 ## El movimiento
 Colócate bajo una barra más o menos a la altura del pecho, con el cuerpo recto e inclinado y los talones apoyados. Lleva el pecho a la barra tirando de los codos hacia atrás y hacia abajo, y baja hasta estirar los brazos. Cuanto mayor es el ángulo del cuerpo, menor es la carga.

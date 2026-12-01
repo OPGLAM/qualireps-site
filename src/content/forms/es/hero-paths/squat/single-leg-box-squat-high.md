@@ -32,7 +32,7 @@ Inhala al bajar, exhala al subir.
 
 ## Qué vigilar
 - **Sentarte del todo y rebotar para subir** → la superficie es un punto de contacto, no una silla; no te relajes ni le pases el peso.
-- **La pierna libre cae** → los flexores de la cadera (los músculos de la parte delantera de la cadera que sostienen la pierna) se cansan; si cae a mitad de serie, la serie se terminó.
+- **La pierna libre cae** → los flexores de la cadera (los músculos de la parte delantera de la cadera que sostienen la pierna) se cansan; si cae a mitad de serie, la serie termina ahí.
 - **Caer hacia atrás en la posición baja** → inclina más el torso hacia delante; es lo que te mantiene sobre el pie.
 - **La rodilla se va hacia dentro** → mantenla alineada con la punta del pie.
 

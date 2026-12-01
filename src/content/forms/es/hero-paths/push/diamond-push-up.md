@@ -10,7 +10,7 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 
 # Flexión diamante
 **Empuje horizontal · reps · bilateral**
-*El último nivel bilateral. El trabajo de tríceps al estirar los brazos y el empuje compacto, con los codos cerca del cuerpo, que exige la flexión a una mano.*
+*El último nivel bilateral. Prepara lo que exige la flexión a una mano: el tríceps al final del empuje y un empuje compacto, con los codos cerca del cuerpo.*
 
 ## El movimiento
 Desde la plancha alta, con las manos juntas bajo el esternón y los índices y los pulgares tocándose en forma de diamante, baja hasta que la parte baja del pecho llegue a las manos y empuja hasta estirar del todo los brazos. Con las manos tan juntas, los tríceps trabajan más y el empuje se queda pegado a las costillas.
@@ -28,7 +28,7 @@ Desde la plancha alta, con las manos juntas bajo el esternón y los índices y l
 - **Subida.** Empuja hasta estirar del todo los brazos. Los hombros siguen abajo, sin encogerse hacia las orejas.
 
 ## Qué vigilar
-- **Codos que se abren** para hacer trampa con la carga → mantenlos rozando las costillas.
+- **Codos que se abren** para aliviar la carga → mantenlos rozando las costillas.
 - **Zona lumbar que se arquea** cuando el tronco se afloja → vuelve a poner el cuerpo firme antes de cada bajada.
 - **Recorrido cortado abajo** → el pecho tiene que llegar a las manos.
 - **Hombros que se encogen** arriba, con los brazos estirados → mantenlos abajo.

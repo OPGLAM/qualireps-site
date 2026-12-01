@@ -9,11 +9,11 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada a una mano asistida
-**Tirón vertical · reps por lado · unilateral**
+**Tracción vertical · reps por lado · unilateral**
 *La dominada a una mano con ayuda de la mano libre, una ayuda que vas reduciendo durante meses. En este nivel está la mayor parte del camino.*
 
 ## El movimiento
-Una dominada con **un brazo**, con la mano libre dando una ayuda fija que tú eliges. Es el mismo tirón vertical que la dominada estricta, pero el brazo que trabaja carga con todo el peso que no toma la mano libre. Con el tiempo, reduces la ayuda. Haz todas las repeticiones de un lado y luego cambia.
+Una dominada con **un brazo**, con la mano libre dando una ayuda fija que tú eliges. Es la misma tracción vertical que la dominada estricta, pero el brazo que trabaja carga con todo el peso que no toma la mano libre. Con el tiempo, reduces la ayuda. Haz todas las repeticiones de un lado y luego cambia.
 
 Este nivel es a la dominada a una mano lo que la dominada asistida con el pie (nivel 6) es a la dominada estricta: un puente con una ayuda fija que vas aligerando poco a poco.
 
@@ -23,10 +23,10 @@ Este nivel es a la dominada a una mano lo que la dominada asistida con el pie (n
   - *Banda elástica:* pasa una banda por la barra y agárrala con la mano libre; cuanto más arriba la agarras, más ayuda; más abajo, menos.
   - *Toalla o correa:* cuelga una de la barra; la mano libre la agarra más abajo que la mano que trabaja.
   - *Dedos:* la mano libre sujeta el antebrazo que trabaja; menos dedos, menos ayuda.
-- **Inicio** desde la suspensión, omóplatos colocados, cuerpo de frente: no dejes que se abra girando hacia el lado libre.
+- **Inicio** desde la suspensión, omóplatos colocados, cuerpo de frente: no dejes que gire hacia el lado libre.
 
 ## La repetición — visualízala antes de hacerla
-- **Tira** con el brazo que trabaja, el pecho por delante, la barbilla por encima de la barra; la mano libre solo aporta su parte fijada. → *siente que el dorsal y el bíceps del brazo que trabaja hacen la repetición; impide que el tronco gire hacia el lado libre.*
+- **Tira** con el brazo que trabaja, el pecho por delante, la barbilla por encima de la barra; la mano libre solo aporta la ayuda fija que elegiste. → *siente que el dorsal y el bíceps del brazo que trabaja hacen la repetición; impide que el tronco gire hacia el lado libre.*
 - **Baja** en 2 s hasta la suspensión completa, con control, sin dejarte caer nunca.
 - **Cambia de lado** después de hacer todas las repeticiones de un lado.
 

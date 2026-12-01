@@ -9,7 +9,7 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada escapular
-**Tirón vertical (omóplatos activos) · reps · bilateral**
+**Tracción vertical (omóplatos activos) · reps · bilateral**
 *El primer patrón activo: llevar los omóplatos hacia abajo, el inicio de toda dominada.*
 
 ## El movimiento
@@ -37,7 +37,7 @@ Exhala al bajar los hombros, inhala al soltar. No contengas la respiración.
 
 ## Dentro del nivel
 - *Más difícil:* aguanta 2–3 s arriba; bajada más lenta; una mano que carga más peso.
-- *Más fácil:* apoya ligeramente los pies para quitarte peso; recorrido más corto, que recuperas con el tiempo.
+- *Más fácil:* apoya ligeramente los pies para quitarte peso; recorrido más corto, que vas alargando con el tiempo.
 
 ## Dosis
 Establece tu máximo con una serie de control (posible desde un máximo de 3; por debajo, haz un test completo): tantas repeticiones limpias como puedas (brazos estirados de principio a fin), dejando 2 en reserva. Después, trabaja dentro de un rango: de la mitad de ese máximo (redondeada hacia abajo) a tu máximo menos 3, dejando siempre al menos 2 repeticiones en reserva. Detente antes de que los codos quieran doblarse.

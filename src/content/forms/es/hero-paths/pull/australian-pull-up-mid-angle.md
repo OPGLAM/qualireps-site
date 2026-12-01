@@ -9,8 +9,8 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada australiana — ángulo medio (~30°)
-**Tirón horizontal · reps · bilateral**
-*El mismo tirón que en el nivel 3, con un ángulo más bajo: ahora mantener el cuerpo firme forma parte del esfuerzo.*
+**Tracción horizontal · reps · bilateral**
+*La misma tracción que en el nivel 3, con un ángulo más bajo: ahora mantener el cuerpo firme forma parte del esfuerzo.*
 
 ## El movimiento
 La dominada australiana con el cuerpo inclinado a ~30°, más horizontal que en el nivel 3. Pecho a la barra y baja hasta estirar los brazos. La espalda y los brazos cargan con más peso.

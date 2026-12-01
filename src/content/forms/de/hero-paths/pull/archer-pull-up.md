@@ -35,7 +35,7 @@ Atme beim Ziehen aus, beim Absenken ein.
 - **Ungleiche Seiten** → gleich viele Wiederholungen; fang mit der schwächeren Seite an.
 
 ## Innerhalb der Stufe
-- *Schwerer:* den gestreckten Arm gestreckter und weniger belastet halten; breiterer Griff; langsamer absenken.
+- *Schwerer:* den gestreckten Arm ganz gestreckt lassen und weniger belasten; breiterer Griff; langsamer absenken.
 - *Leichter:* den gestreckten Arm etwas beugen und mehr mithelfen lassen; engerer Griff.
 
 ## Dosierung

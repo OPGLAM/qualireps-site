@@ -17,7 +17,7 @@ Der australische Klimmzug mit dem Körper im Winkel von ~30° – flacher als au
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stange** etwa auf Höhe der unteren Brust – oder du behältst die Stange von Stufe 3 (etwa auf Brusthöhe) und stellst die Fersen auf einen etwa 15 cm hohen Tritt; **Obergriff**, Daumen um die Stange.
-- **Körper** eine gerade Linie, unten ~30° zum Boden, Arme gestreckt, Fersen aufgesetzt. Gesäß und Bauch fest angespannt, bevor du ziehst. → *du spürst das Brett stärker als auf Stufe 3; beginnt die Hüfte durchzuhängen, hat die Spannung nachgelassen.*
+- **Körper** eine gerade Linie, unten ~30° zum Boden, Arme gestreckt, Fersen aufgesetzt. Gesäß und Bauch fest angespannt, bevor du ziehst. → *du spürst die Spannung im ganzen Körper stärker als auf Stufe 3; beginnt die Hüfte durchzuhängen, hat die Spannung nachgelassen.*
 - Trag Schuhe; auf rutschigem Boden stemme die Fersen gegen eine Wand oder einen Tritt.
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
@@ -30,7 +30,7 @@ Atme beim Ziehen aus, beim Absenken ein.
 
 ## Worauf du achten solltest
 - **Hüfte hängt unter der höheren Belastung durch** → spanne Gesäß und Bauch vor dem Zug an, nicht erst als Reaktion.
-- **Mit dem Kinn zur Stange strecken** → die Schultern führen, nicht der Kopf.
+- **Das Kinn zur Stange recken** → die Schultern führen, nicht der Kopf.
 - **Zu kurz abgesenkt** → zwischen den Wiederholungen die Arme ganz strecken.
 - **Füße wandern** → ist der Winkel eingestellt, bleiben die Füße stehen.
 

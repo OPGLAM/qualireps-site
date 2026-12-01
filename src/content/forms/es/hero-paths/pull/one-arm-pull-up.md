@@ -9,8 +9,8 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
 # Dominada a una mano
-**Tirón vertical · reps por lado · unilateral**
-*El último nivel: una dominada completa con un brazo, sin ayuda. La versión más exigente del tirón con el peso del cuerpo.*
+**Tracción vertical · reps por lado · unilateral**
+*El último nivel: una dominada completa con un brazo, sin ayuda. La versión más exigente de la tracción con el peso del cuerpo.*
 
 ## El movimiento
 Desde la suspensión completa a una mano, tira hasta que la barbilla pase por encima de la barra y baja con control hasta estirar el brazo. La mano libre no agarra nada. Un solo brazo sube todo el peso del cuerpo mientras el tronco resiste el giro. Haz las repeticiones de un lado y luego cambia.
@@ -21,7 +21,7 @@ Desde la suspensión completa a una mano, tira hasta que la barbilla pase por en
 - **Inicio** desde la suspensión a una mano, omóplato colocado, cuerpo de frente. → *siente todo ese lado firme; el cuerpo quiere girar hacia el brazo libre: mantenlo de frente.*
 
 ## La repetición — visualízala antes de hacerla
-- **Coloca** el omóplato (baja el hombro que trabaja) antes de tirar: protege el hombro y hace que el tirón empiece en la espalda.
+- **Coloca** el omóplato (baja el hombro que trabaja) antes de tirar: protege el hombro y hace que la tracción empiece en la espalda.
 - **Tira:** codo hacia atrás y hacia abajo, pecho hacia la barra, barbilla claramente por encima. El punto más difícil es el arranque desde la suspensión completa: tira con fuerza para superarlo. → *siente el dorsal y el bíceps; el tronco se mantiene de frente contra el giro.*
 - **Baja** en 2–3 s hasta la suspensión completa a una mano, con control.
 - **Cambia de lado** después de las repeticiones de un lado.
@@ -36,7 +36,7 @@ Inhala antes de tirar y exhala durante la parte más difícil; con una carga má
 - **Pasar la barbilla inclinando la cabeza** → la barbilla pasa porque tiras, con la cabeza neutra.
 
 ## Dentro del nivel
-Este último nivel sigue activo una vez alcanzado el criterio.
+Este nivel no tiene siguiente: una vez alcanzado el criterio, sigues practicándolo aquí.
 
 - *Más difícil:* tempo más lento en las dos fases; pausa arriba; lastre, si puedes anotarlo cada vez.
 - *Más fácil:* vuelve al isométrico de dominada a una mano (nivel 11) para trabajar la posición alta y la bajada controlada, o recupera un poco de ayuda de la mano libre (la ayuda elegida en el nivel asistido).

@@ -22,7 +22,7 @@ Der volle Pistol Squat mit nur noch einem leichten Gegengewicht (~1–2 kg). De
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
 - **Senke dich** in 2–3 s ab: Das Knie beugt sich, die Hüfte geht nach hinten, **der Oberkörper neigt sich weiter nach vorn als mit dem schweren Gegengewicht**, damit du über dem Fuß bleibst; die Arme strecken sich nach vorn. → *du spürst, wie Rücken und Oberkörper das Ausbalancieren übernehmen, das vorher das schwere Gegengewicht erledigt hat.*
-- **Unten:** der hintere Oberschenkel nah an der Wade oder darauf, 1 s, die Ferse fest am Boden.
+- **Unten:** die Oberschenkelrückseite nah an der Wade oder darauf, 1 s, die Ferse fest am Boden.
 - **Drücke dich hoch** über den ganzen Fuß.
 - **Wechsle die Seite**, wenn alle Wiederholungen einer Seite gemacht sind.
 

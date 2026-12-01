@@ -18,7 +18,7 @@ Eine Hand auf einer hohen, stabilen Fläche (Arbeitsplatte oder hohe Box mit fre
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stelle dich vor eine stabile Fläche** von etwa 90 cm, mit freier Kante, damit der Kopf vorbeikommt. Arbeitende Hand unter der Linie der unteren Brust, Finger gespreizt.
 - **Füße** auf den Fußballen, Fersen angehoben und nach hinten gedrückt, Zehen zeigen gerade nach vorn. Weit auseinander, etwa anderthalb Schulterbreiten – die Grundstellung der Füße für alle erhöhten Stufen; innerhalb einer Stufe passt du sie an: weiter ist leichter, enger ist schwerer.
-- **Abstand zur Auflage (relativ).** Geh mit den Füßen so weit zurück, bis der Körper vom Scheitel bis zu den Fersen eine gerade Linie bildet und die Brust unten neben der arbeitenden Hand auf die Kante trifft. **Miss den Abstand zwischen Zehen und Fuß der Auflage und nimm ihn in jeder Trainingseinheit wieder ein** – ein paar Zentimeter verändern den Winkel, und die Stufen der Progression schließen nicht mehr sauber aneinander an.
+- **Abstand zur Auflage (individuell).** Geh mit den Füßen so weit zurück, bis der Körper vom Scheitel bis zu den Fersen eine gerade Linie bildet und die Brust unten neben der arbeitenden Hand auf die Kante trifft. **Miss den Abstand zwischen Zehen und dem Fuß der Auflage am Boden und nimm ihn in jeder Trainingseinheit wieder ein** – ein paar Zentimeter verändern den Winkel, und die Stufen der Progression schließen nicht mehr sauber aneinander an.
 - **Freie Hand** auf dem unteren Rücken abgelegt.
 - **Körper** in einer geraden Linie. Gesäß und Bauch fest angespannt, Rippen unten. Becken frontal zum Boden.
 - **Arbeitende Schulter** unten; **Hand** in die Kante „geschraubt“ – als wolltest du sie nach außen drehen.
