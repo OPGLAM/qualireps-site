@@ -15,7 +15,7 @@ export const fr: ScienceContent = {
   title: 'Faut-il s’entraîner jusqu’à l’échec ? Ce que dit la recherche · QualiReps',
   headline: 'Faut-il s’entraîner jusqu’à l’échec ? Ce que dit la recherche',
   description:
-    'Pour la force, s’arrêter environ deux répétitions avant l’échec musculaire marche aussi bien que l’échec, et on récupère plus vite. Ce que disent les méta-analyses et l’ACSM.',
+    'Pour la force, s’arrêter environ deux répétitions avant l’échec musculaire marche à peu près aussi bien que l’échec, et on récupère plus vite. Ce que disent les méta-analyses et l’ACSM.',
   eyebrow: 'Science',
   published: 'Publié en {date}',
   publishedDate: 'novembre 2026',
@@ -48,7 +48,7 @@ export const fr: ScienceContent = {
       heading: 'Fatigue et récupération',
       blocks: [
         {
-          p: 'L’échec a un coût que les tableaux de résultats ne montrent pas : la récupération. Dans une étude de 2017 sur des pratiquants entraînés, les séries menées jusqu’à l’échec ont retardé la récupération, jusqu’à 24 à 48 heures, par rapport à un arrêt avant l’échec, même à travail total égal ([[Morán-Navarro et al. 2017]]). Dans une étude de 2016, trois séries de huit répétitions jusqu’à l’échec réduisaient encore la hauteur de saut 48 heures plus tard, alors qu’après trois séries de quatre avec la même charge, la récupération était faite en six heures ([[González-Badillo et al. 2016]]).',
+          p: 'L’échec a un coût que les tableaux de résultats ne montrent pas : la récupération. Dans une étude de 2017 sur des pratiquants entraînés, les séries menées jusqu’à l’échec ont allongé la récupération de 24 à 48 heures au plus, par rapport à un arrêt avant l’échec, même à travail total égal ([[Morán-Navarro et al. 2017]]). Dans une étude de 2016, trois séries de huit répétitions jusqu’à l’échec réduisaient encore la hauteur de saut 48 heures plus tard, alors qu’après trois séries de quatre avec la même charge, la récupération était complète en six heures ([[González-Badillo et al. 2016]]).',
         },
         { p: 'Récupérer plus vite, c’est ce qui compte si tu veux pratiquer un mouvement souvent.' },
       ],
@@ -57,7 +57,7 @@ export const fr: ScienceContent = {
       heading: 'Estimer tes répétitions en réserve',
       blocks: [
         {
-          p: 'S’arrêter avant l’échec ne marche que si tu sais combien de répétitions il te reste. On y arrive assez bien, avec un biais : en moyenne, on sous-estime d’environ une les répétitions qui restent ([[Halperin et al. 2022]]). Les estimations sont plus justes près de l’échec et sur des séries courtes, moins justes loin de l’échec et sur des séries longues ([[Halperin et al. 2022]] ; [[Zourdos et al. 2021]]). L’échelle des répétitions en réserve a été proposée comme un moyen pratique de régler la charge d’entraînement au jour le jour ([[Zourdos et al. 2016]]).',
+          p: 'S’arrêter avant l’échec ne marche que si tu sais combien de répétitions il te reste. On y arrive assez bien, avec un biais : en moyenne, on sous-estime d’environ une répétition ce qu’il reste ([[Halperin et al. 2022]]). Les estimations sont plus justes près de l’échec et sur des séries courtes, moins justes loin de l’échec et sur des séries longues ([[Halperin et al. 2022]] ; [[Zourdos et al. 2021]]). L’échelle des répétitions en réserve a été proposée comme un moyen pratique de régler la charge d’entraînement au jour le jour ([[Zourdos et al. 2016]]).',
         },
         {
           p: 'Deux conséquences pratiques : garde une marge d’environ deux répétitions plutôt que de viser exactement une, et revérifie ton max de temps en temps, parce que ton estimation dérive.',
@@ -87,12 +87,12 @@ export const fr: ScienceContent = {
           ul: [
             'Chaque série est calculée d’après ton max et reste au moins deux répétitions en dessous.',
             'Après chaque série, tu notes combien de répétitions il te restait : 0, 1, 2 ou 3+. Plus c’était dur, plus le repos est long : 2, 3 ou 5 minutes.',
-            'Pour mettre ton max à jour sans aller à l’échec, une série de contrôle s’arrête avec deux répétitions en réserve, et une tenue de contrôle s’arrête au premier signe que ta position lâche. Ni l’une ni l’autre ne demande 24 heures de repos.',
-            'Un test de max, ou toute série sans plus rien en réserve, est suivi de 24 heures de repos pour cet exercice. Tes autres exercices ne sont pas concernés.',
+            'Pour mettre ton max à jour sans aller à l’échec, une série de contrôle s’arrête avec deux répétitions en réserve, et une tenue de contrôle s’arrête au premier signe que ta position lâche. Ni l’une ni l’autre n’entraîne 24 heures de récupération.',
+            'Un test de max, ou toute série sans plus rien en réserve, est suivi de 24 heures de récupération pour cet exercice. Tes autres exercices ne sont pas concernés.',
             'Si le volume musculaire est ton objectif principal, vise le haut de chaque fourchette : il rapproche les séries de ton max, toujours avec une marge.',
           ],
         },
-        { p: 'QualiReps applique ces résultats. L’application n’est approuvée ni par l’ACSM ni par aucun des auteurs cités.' },
+        { p: 'QualiReps applique ces résultats. L’application n’est approuvée ni par l’ACSM ni par les auteurs cités.' },
       ],
     },
   ],

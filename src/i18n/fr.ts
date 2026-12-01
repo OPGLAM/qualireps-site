@@ -76,7 +76,7 @@ export const fr = {
       'Un exercice sur chaque parcours, en même temps',
       'Autant d’exercices personnalisés que tu veux',
       'Des charges en kg ou en lb sur tes exercices personnalisés',
-      'Une seule clé de licence pour tes autres appareils',
+      'La même clé de licence sur tous tes appareils',
     ],
     lockup: 'Un seul achat, une licence à vie. Pas d’abonnement, pas de publicité.',
   },
@@ -91,7 +91,7 @@ export const fr = {
       steps: [
         'Ouvre {host} dans Chrome.',
         'Touche le menu (⋮), puis « Installer l’application » (ou « Ajouter à l’écran d’accueil »).',
-        'Elle s’installe comme une application native et marche entièrement hors connexion.',
+        'L’app s’installe comme une application native et marche entièrement hors connexion.',
       ],
       qrLabel: 'Scanne-le avec ton téléphone :',
       qrAlt: 'QR code menant à QualiReps sur Google Play',
@@ -104,7 +104,7 @@ export const fr = {
       steps: [
         'Ouvre {host} dans Chrome ou Edge.',
         'Clique sur l’icône d’installation dans la barre d’adresse.',
-        'Elle marche hors connexion, comme une application à part entière.',
+        'L’app marche hors connexion, comme une application à part entière.',
       ],
     },
     ios: {
@@ -134,15 +134,15 @@ export const fr = {
   home: {
     title: 'QualiReps — le carnet de force et de musculation',
     description:
-      'Un carnet de musculation qui ne te demande jamais d’aller à l’échec, pas même pour mesurer ton max. Chaque série est calculée d’après ton max et comptée en répétitions en réserve.',
+      'Un carnet de musculation qui ne te demande jamais d’aller à l’échec, pas même pour mesurer ton max. Chaque série est calculée d’après ton max, et après chacune tu notes les répétitions qu’il te restait.',
     hero: {
       eyebrow: 'Un carnet de force · v1.0',
-      h1: 'Gagne en force, sans deviner.',
-      sub: 'Chaque série, chaque max, chaque niveau, chaque charge : tout reste sur ton téléphone. QualiReps calcule chaque série d’après ton max et compte tout en répétitions en réserve. Il ne te demande jamais d’aller à l’échec, pas même pour mesurer ton max. Un outil, pas un coach.',
+      h1: 'Gagne en force sans tâtonner.',
+      sub: 'Tes séries, tes max, tes niveaux et tes charges restent sur ton téléphone. QualiReps calcule chaque série d’après ton max ; après chacune, tu notes les répétitions qu’il te restait. Il ne te demande jamais d’aller à l’échec, pas même pour mesurer ton max. Un outil, pas un coach.',
       note: 'Pas de programme à suivre, pas de séance à planifier. Tu ouvres l’app, tu vois ce qui est prêt, tu fais ta série.',
       howItWorks: 'Comment ça marche',
-      priceLeadIn: 'Licence à vie —',
-      priceTerms: '· payée une fois, comme un livre. Pas de compte, pas de publicité, pas d’abonnement.',
+      priceLeadIn: 'Licence à vie :',
+      priceTerms: '· payée une fois. Pas de compte, pas de publicité, pas d’abonnement.',
       metaTrainK: 'Exercices',
       metaTrainV: 'Parcours au poids du corps · Kettlebell · Tes propres exercices',
       metaPlatformK: 'Plateforme',
@@ -168,15 +168,15 @@ export const fr = {
       principles: [
         {
           t: 'La prochaine série.',
-          d: 'Une fourchette calculée d’après ton max : de la moitié de ton max pour la force à ton max moins 3 pour le muscle. Toujours au moins deux répétitions sous ton max. Tu choisis où t’arrêter.',
+          d: 'Une fourchette calculée d’après ton max : de sa moitié pour la force à ton max moins 3 pour le muscle. Toujours au moins 2 répétitions en réserve. Tu choisis où t’arrêter.',
         },
         {
           t: 'Le repos.',
-          d: 'Après chaque série, touche le nombre de répétitions qu’il te restait : 0, 1, 2 ou 3+. Le repos en découle : deux, trois ou cinq minutes. Une série sans rien en réserve est un effort maximal : l’exercice récupère alors pendant 24 heures. L’app te demande d’abord de confirmer et, si tu es bien en dessous de ton max, si c’était vraiment ta limite.',
+          d: 'Après chaque série, touche le nombre de répétitions qu’il te restait : 0, 1, 2 ou 3+. Le repos en découle : deux, trois ou cinq minutes. Une série sans rien en réserve est un effort maximal : l’exercice récupère alors pendant 24 heures. L’app te demande d’abord de confirmer et, si la série est bien en dessous de ton max, si c’était vraiment ta limite.',
         },
         {
           t: 'Ton max.',
-          d: 'Fixe-le avec une série de contrôle : le plus de répétitions propres possible, en gardant 2 en réserve. Pour une tenue, c’est la tenue de contrôle : tu t’arrêtes au premier signe que ta position commence à lâcher. Pas de repos de 24 heures. Le test complet reste possible si tu le veux ; l’exercice récupère alors pendant 24 heures.',
+          d: 'Fixe-le avec une série de contrôle : le plus de répétitions propres possible, en gardant 2 en réserve. Pour une tenue, c’est la tenue de contrôle : tu t’arrêtes au premier signe que ta position commence à lâcher. Pas de récupération de 24 heures. Le test complet reste possible si tu le veux ; l’exercice récupère alors pendant 24 heures.',
         },
       ],
       /** HTML: the link to the Science page. */
@@ -184,8 +184,8 @@ export const fr = {
         'Pourquoi s’arrêter avant l’échec ? <a href="/science/training-to-failure" class="inline-link">Voici ce que dit la recherche</a>.',
       /** HTML: the link to How it works. */
       afterGridHtml:
-        'Le bouton de la prochaine série reste inactif jusqu’à la fin du repos. Les règles sont écrites, et ce sont les mêmes chaque jour : <a href="/how-it-works" class="inline-link">Comment ça marche →</a>',
-      closing: 'QualiReps est un outil, pas un coach. Il te dit quand tu peux faire ta prochaine série en sécurité.',
+        'Les boutons de la prochaine série restent inactifs jusqu’à la fin du repos. Les règles sont publiées, et ce sont les mêmes chaque jour : <a href="/how-it-works" class="inline-link">Comment ça marche →</a>',
+      closing: 'QualiReps est un outil, pas un coach. Il te dit quand ta prochaine série est prête.',
     },
     research: {
       eyebrow: '03 / Recherche',
@@ -205,7 +205,7 @@ export const fr = {
         },
         {
           textHtml:
-            '<strong>Des séries arrêtées bien avant l’échec se récupèrent en quelques heures ; des séries menées jusqu’à l’échec demandent un à deux jours.</strong> C’est pourquoi QualiReps mesure ton max avec 2 répétitions en réserve, et pourquoi un test complet entraîne 24 heures de récupération.',
+            '<strong>Après des séries arrêtées bien avant l’échec, on récupère en quelques heures ; après des séries menées jusqu’à l’échec, il faut un à deux jours.</strong> C’est pourquoi QualiReps mesure ton max avec 2 répétitions en réserve, et pourquoi un test complet entraîne 24 heures de récupération.',
           label: 'Morán-Navarro et al., 2017 →',
         },
         {
@@ -224,7 +224,7 @@ export const fr = {
       bodyweightP:
         'Pompes, tractions et squat : pour chacun, une échelle de variantes de plus en plus dures. De la pompe au mur à la pompe à un bras, de la suspension passive à la traction à un bras, de la fente statique au pistol squat libre. Chaque niveau a un critère de passage ; c’est toi qui décides quand changer.',
       kbH: 'Développé à la kettlebell',
-      kbP: 'Un seul mouvement, ta kettlebell. Indique le poids que tu as, et change-le quand tu veux.',
+      kbP: 'Un seul mouvement, ta kettlebell. Indique son poids, et change-le quand tu veux.',
       ownH: 'Tes propres exercices',
       ownP: 'Tout ce qui sort des parcours, avec une charge s’il y en a une : haltères, barre, machine. En kilos ou en livres.',
       lockup: 'Un exercice par parcours à la fois, et autant d’exercices personnalisés que tu veux.',
@@ -232,14 +232,14 @@ export const fr = {
     practice: {
       eyebrow: '05 / Pratique',
       h2: 'Aucune séance à planifier.',
-      p1: 'QualiReps fonctionne comme un carnet d’entraînement, sans séance à construire ni programme à suivre. Chaque exercice a sa propre dose et son propre repos : l’app sait toujours ce qui est prêt. Une série entre deux réunions, une vraie séance le soir, ou les deux : tu choisis quand, et l’app veille à ce que chaque série ait la bonne taille et arrive après assez de repos.',
+      p1: 'QualiReps fonctionne comme un carnet d’entraînement, sans séance à construire ni programme à suivre. Chaque exercice a sa propre dose et son propre repos : l’app sait toujours ce qui est prêt. Une série entre deux réunions, une vraie séance le soir, ou les deux : tu choisis quand, et l’app veille à ce que chaque série soit bien dosée et arrive après assez de repos.',
       /** HTML: <em> around the practice's name. */
       p2Html:
-        'Force et muscle viennent du même exercice : chaque série est une fourchette, et tu choisis où t’arrêter. Des séries courtes réparties dans la journée (une pratique connue sous le nom de <em>Greasing the Groove</em>) ou une séance complète : les deux marchent.',
+        'Tu travailles la force et le muscle avec le même exercice : chaque série est une fourchette, et tu choisis où t’arrêter. Des séries courtes réparties dans la journée (une pratique connue sous le nom de <em>Greasing the Groove</em>) ou une séance complète : les deux marchent.',
     },
     calm: {
       eyebrow: '06 / Principes',
-      h2: 'Pensé pour rester calme.',
+      h2: 'Discret par principe.',
       intro:
         'QualiReps suit les principes de la technologie calme : te demander le moins d’attention possible, t’informer sans te pousser.',
       items: [
@@ -247,7 +247,7 @@ export const fr = {
         'Tes données restent sur ton téléphone, et l’app marche hors connexion.',
         'Pas de publicité, aucun traceur dans l’app.',
         'Pas de badges, pas de jours d’affilée à tenir, pas de messages pour te pousser à en faire plus.',
-        'Ne te demande jamais d’aller à l’échec.',
+        'Jamais d’échec demandé, pas même pour mesurer ton max.',
         'Un seul paiement, comme un livre. Pas d’abonnement.',
       ],
     },
@@ -255,8 +255,8 @@ export const fr = {
       eyebrow: '07 / Origine',
       h2: 'Pourquoi je l’ai créé.',
       paras: [
-        'J’ai créé QualiReps pour suivre mes propres progrès et bien gérer ma récupération. J’aime m’entraîner aussi souvent que je veux, et les courbatures des séries menées jusqu’à l’échec me coûtaient des jours. Alors j’ai arrêté d’aller à l’échec, même pour tester mon max, et j’ai voulu un outil qui rende ça simple : chaque série calculée, chaque repos chronométré, un relevé honnête.',
-        'QualiReps propose quelques parcours au poids du corps, fondés sur ce que font depuis longtemps les pratiquants de calisthénie, et un carnet pour tout le reste : chacun y note ce qu’il pratique et progresse à son rythme.',
+        'J’ai créé QualiReps pour suivre mes propres progrès et bien gérer ma récupération. J’aime m’entraîner aussi souvent que j’en ai envie, et les courbatures des séries menées jusqu’à l’échec me coûtaient des jours. Alors j’ai arrêté d’aller à l’échec, même pour tester mon max, et j’ai voulu un outil qui rende ça simple : chaque série calculée, chaque repos chronométré, un historique fidèle.',
+        'QualiReps propose quelques parcours au poids du corps, fondés sur ce que font depuis longtemps les pratiquants de calisthenics, et un carnet pour tout le reste : chacun y note ce qu’il pratique et progresse à son rythme.',
       ],
       signature: '— Olivier, développeur indépendant près de Paris',
     },
@@ -278,10 +278,10 @@ export const fr = {
         },
         {
           caption: 'Ta charge, ton choix',
-          alt: 'Écran « Fixer le max », passage à 62,5 kg : « Comment veux-tu fixer ton max ? », avec quatre choix : Série de contrôle, marquée Conseillée (le plus de répétitions propres possible, en gardant 2 en réserve ; pas de repos de 24 heures), Utiliser le max estimé (départ suggéré : 8 reps), Test déjà fait, et Test complet',
+          alt: 'Écran « Ton max », passage à 62,5 kg : « Comment veux-tu fixer ton max ? », avec quatre choix : Série de contrôle, marquée Conseillée (le plus de répétitions propres possible, en gardant 2 en réserve ; pas de récupération de 24 heures), Utiliser le max estimé (départ suggéré : 8 reps), Test déjà fait, et Test complet',
         },
         {
-          caption: 'Chaque série, gardée',
+          caption: 'Toutes tes séries, conservées',
           alt: 'Écran Historique : une courbe « Évolution du max » avec un onglet 16 kg et un onglet 12 kg, trois max mesurés en hausse du 29 septembre au 26 octobre 2026, puis les séances par jour (aujourd’hui, hier, il y a 4 jours, il y a 5 jours) avec leurs séries et leurs répétitions',
         },
         {
@@ -330,12 +330,12 @@ export const fr = {
           a: 'En usage normal, aucune. Tes exercices, tes séries et tes max restent dans le stockage du navigateur, sur l’appareil. L’app n’a ni compte, ni publicité, ni mesure d’audience, ni traceur, ni police de caractères externe. Seule exception, l’achat : l’app charge le paiement de Paddle, où tu saisis ton e-mail ; notre serveur reçoit alors l’identifiant de la transaction Paddle, récupère ton e-mail auprès de Paddle et t’envoie la clé de licence par un service d’envoi d’e-mails, Resend. Ce site, lui, n’est pas l’app : il compte les visites avec GoatCounter, et certaines pages chargent le script de Paddle pour afficher le prix dans ta devise. Détails dans la <a href="/privacy">politique de confidentialité</a>.',
         },
         {
-          q: 'Et si je perds ou change de téléphone ?',
+          q: 'Et si je perds mon téléphone, ou que j’en change ?',
           a: 'Tes données n’existent que sur l’appareil : fais des sauvegardes. Réglages → Données → « Exporter la sauvegarde » crée un fichier JSON avec tout, y compris ta clé de licence. Ce fichier n’est pas chiffré : garde-le en lieu sûr. « Importer une sauvegarde » sur un autre appareil remplace ses données par celles du fichier. L’app te le rappelle après 30 jours sans sauvegarde.',
         },
         {
           q: 'Force ou muscle ?',
-          a: 'Les deux, avec le même exercice. Chaque série t’est donnée sous forme de fourchette : le bas, la moitié de ton max, développe la force par des séries courtes et nettes ; le haut, ton max moins 3, te rapproche de ton max, là où le muscle se développe. Après chaque série, tu touches le nombre de répétitions qu’il te restait, et le repos en découle. Chaque série laisse de la marge.',
+          a: 'Les deux, avec le même exercice. Chaque série t’est donnée sous forme de fourchette : le bas, la moitié de ton max, développe la force par des séries courtes et nettes ; le haut, ton max moins 3, rapproche la série de ton max, ce qui fait grossir les fibres. Après chaque série, tu touches le nombre de répétitions qu’il te restait, et le repos en découle. Chaque série laisse de la marge.',
         },
         {
           q: 'C’est du Greasing the Groove ?',
@@ -364,9 +364,9 @@ export const fr = {
       {
         h: 'Comment on gagne en force',
         paras: [
-          'La force se développe d’abord dans ton système nerveux. Pour bouger, ton cerveau recrute des unités motrices, des groupes de fibres musculaires qui se contractent ensemble. L’entraînement lui apprend à les recruter plus vite et mieux : plus de fibres à la fois, à une fréquence plus élevée, qui travaillent ensemble. C’est de cette vitesse et de cette qualité de recrutement que vient l’essentiel de tes premiers progrès, et c’est pourquoi la force est propre au mouvement que tu pratiques. Elle se construit par des séries propres, répétées.',
+          'La force se développe d’abord dans ton système nerveux. Pour bouger, ton cerveau recrute des unités motrices, des groupes de fibres musculaires qui se contractent ensemble. L’entraînement lui apprend à les recruter plus vite et mieux : plus d’unités motrices à la fois, qui déchargent plus vite et travaillent ensemble. C’est de cette vitesse et de cette qualité de recrutement que vient l’essentiel de tes premiers progrès, et c’est pourquoi la force est propre au mouvement que tu pratiques. Elle se construit par des séries propres, répétées.',
           'Puis le muscle suit. Sollicitées encore et encore près de leur limite, ses fibres s’épaississent (leur nombre, lui, change à peine). C’est l’hypertrophie, et elle sert la force : des fibres plus grosses donnent à ton système nerveux plus de force à recruter. Elle vient plus lentement, sur des mois.',
-          'QualiReps entraîne les deux avec le même exercice. Le bas de chaque fourchette garde des séries courtes et nettes, loin de l’échec ; le haut rapproche chaque série de ton max, là où le muscle se développe.',
+          'QualiReps entraîne les deux avec le même exercice. Le bas de chaque fourchette donne des séries courtes et nettes, loin de l’échec ; le haut rapproche chaque série de ton max, ce qui fait grossir les fibres.',
         ],
         items: [],
       },
@@ -375,8 +375,8 @@ export const fr = {
         paras: [],
         items: [
           'Chaque exercice part d’un max : tes meilleures répétitions propres, ou tes meilleures secondes propres pour une tenue.',
-          'Il y a quatre façons de fixer ton max. La série de contrôle, celle que l’app conseille : le plus de répétitions propres possible, en gardant 2 en réserve ; ton max devient ces répétitions plus 2, qu’il monte ou qu’il baisse, sans repos de 24 heures. Le test complet, jusqu’à ta dernière répétition propre, suivi de 24 heures de récupération. Un test que tu as déjà fait. Ou une estimation, signalée comme telle, que l’app te propose de confirmer par une série de contrôle. Quand tu commences un exercice, choisis un niveau ou une charge où tu fais 5 à 10 répétitions propres : c’est là que les séries se calculent le mieux. Une tenue a son propre contrôle, la tenue de contrôle, elle aussi conseillée : tiens jusqu’au premier signe que ta position commence à lâcher (le bassin s’affaisse, la prise glisse, ou des tremblements te font bouger), puis arrête-toi ; le temps tenu devient ton max, marqué estimé, sans repos de 24 heures. Sous 3 répétitions, ou sous 10 secondes pour une tenue, le max se fixe par un test complet : une série de contrôle demande de pouvoir faire au moins une répétition en en gardant 2.',
-          'Ton max monte aussi quand une série montre que tu peux faire plus : les répétitions faites plus celles qu’il te restait, marqué estimé. Entre deux tests complets, il peut monter jusqu’à 2 répétitions au-dessus de ton dernier test complet, ou du max avec lequel tu as commencé le niveau ou la charge ; au-delà, l’app demande un test complet. Une tenue de contrôle peut faire monter le max d’une tenue jusqu’à 15 % au-dessus de ce point (au moins 5 secondes). Seuls une série de contrôle, une tenue de contrôle ou un test peuvent le faire baisser.',
+          'Il y a quatre façons de fixer ton max. La série de contrôle, celle que l’app conseille : le plus de répétitions propres possible, en gardant 2 en réserve. Ton max devient ces répétitions plus 2, qu’il monte ou qu’il baisse, sans récupération de 24 heures. Le test complet, jusqu’à ta dernière répétition propre, suivi de 24 heures de récupération. Un test que tu as déjà fait. Ou une estimation, signalée comme telle, que l’app te propose de confirmer par une série de contrôle. Pour commencer un exercice, choisis un niveau ou une charge où tu fais 5 à 10 répétitions propres : c’est là que les séries se calculent le mieux. Une tenue a son propre contrôle, la tenue de contrôle, elle aussi conseillée. Tiens jusqu’au premier signe que ta position commence à lâcher (le bassin s’affaisse, la prise glisse, ou des tremblements te font bouger), puis arrête-toi. Le temps tenu devient ton max, marqué estimé, sans récupération de 24 heures. Sous 3 répétitions, ou sous 10 secondes pour une tenue, le max se fixe par un test complet : pour une série de contrôle, il faut pouvoir faire au moins une répétition et en garder encore 2.',
+          'Ton max monte aussi quand une série montre que tu peux faire plus : il devient les répétitions faites plus celles qu’il te restait, et il est marqué estimé. Entre deux tests complets, il peut monter jusqu’à 2 répétitions au-dessus de ton dernier test complet, ou du max avec lequel tu as commencé le niveau ou la charge ; au-delà, l’app demande un test complet. Une tenue de contrôle peut faire monter le max d’une tenue jusqu’à 15 % au-dessus de ce point (au moins 5 secondes). Seuls une série de contrôle, une tenue de contrôle ou un test peuvent le faire baisser.',
         ],
       },
       {
@@ -393,8 +393,8 @@ export const fr = {
         h: 'Repos',
         paras: [],
         items: [
-          'Après chaque série, touche le nombre de répétitions qu’il te restait : 0, 1, 2 ou 3+. L’exercice récupère alors 2 minutes avec 4 ou plus en réserve, 3 minutes avec 2 ou 3, 5 minutes avec 1. Avec 3+, l’app regarde à quelle distance de ton max était la série.',
-          '0 signifie un effort maximal : l’exercice récupère pendant 24 heures et, à ton max ou au-dessus, la série compte comme un test de max. Avant d’enregistrer un 0, l’app te demande de confirmer ; si tu es 2 répétitions ou plus sous ton max, elle te demande si c’était vraiment ta limite, ou s’il t’en restait 1.',
+          'Après chaque série, touche le nombre de répétitions qu’il te restait : 0, 1, 2 ou 3+. Le repos est alors de 5 minutes avec 1 en réserve, de 3 minutes avec 2 ou 3, et de 2 minutes quand il t’en restait 4 ou plus : avec 3+, l’app le déduit de l’écart entre la série et ton max.',
+          '0 signifie un effort maximal : l’exercice récupère pendant 24 heures et, à ton max ou au-dessus, la série compte comme un test de max. Avant d’enregistrer un 0, l’app te demande de confirmer ; si la série est 2 répétitions ou plus sous ton max, elle te demande si c’était vraiment ta limite, ou s’il t’en restait 1.',
           'Une tenue qui atteint ton max : l’app te demande si c’était vraiment un effort maximal.',
           'Le repos se compte pour chaque exercice séparément. Les boutons de réserve (ou <em>Noter une série</em> pour une tenue) restent inactifs jusqu’à ce que l’exercice soit de nouveau <em>Prêt</em>.',
         ],
@@ -404,9 +404,9 @@ export const fr = {
         paras: [],
         items: [
           'Avant un test complet, échauffe-toi : quelques minutes de mouvements légers, puis 2 ou 3 séries courtes de plus en plus dures, un court repos, puis le test.',
-          'Un test complet met l’exercice en <em>Récupération après test</em> pendant 24 heures. Une série de contrôle ou une tenue de contrôle, non : après une série de contrôle, l’exercice récupère 3 minutes, comme après une série avec 2 en réserve ; après une tenue de contrôle, 5 minutes, comme avec 1 en réserve. Tes autres exercices ne sont pas concernés.',
+          'Un test complet met l’exercice en <em>Récupération après test</em> pendant 24 heures. Une série de contrôle ou une tenue de contrôle, non : après une série de contrôle, 3 minutes de repos, comme après une série avec 2 en réserve ; après une tenue de contrôle, 5 minutes, comme avec 1 en réserve. Tes autres exercices ne sont pas concernés.',
           'Pour refaire un test complet au même niveau, il faut attendre 48 heures.',
-          'Une série de contrôle, une tenue de contrôle ou un max estimé n’entraîne aucune récupération.',
+          'Une série de contrôle, une tenue de contrôle ou un max estimé n’entraîne pas de récupération après test.',
           'Environ toutes les trois semaines, ou après un bon volume de travail, l’app te propose une série de contrôle pour garder ton max à jour, jamais moins d’une semaine après la précédente (une tenue de contrôle pour une tenue ; un test complet pour les petits max).',
         ],
       },
@@ -423,8 +423,8 @@ export const fr = {
         paras: [],
         items: [
           'Chaque niveau d’un parcours au poids du corps a un critère de passage. Quand ton max l’atteint, l’app te le signale et propose <em>Changer de niveau</em>.',
-          'Tes exercices personnalisés avec charge ont un critère que tu fixes : 10 répétitions par défaut. Le développé à la kettlebell utilise 12, parce que les kettlebells montent par grands écarts. Quand ton max atteint le critère, l’app te propose une charge plus lourde.',
-          'Changer de niveau ou de charge, c’est fixer un nouveau max, par une série de contrôle si tu veux (une tenue de contrôle quand le nouveau niveau est une tenue). Si une charge plus lourde faisait tomber ton max sous 5, l’app te le dit et propose un écart plus petit, sauf pour les kettlebells, qui montent par grands écarts.',
+          'Tes exercices personnalisés avec charge ont un critère que tu fixes : 10 répétitions par défaut. Le développé à la kettlebell a un critère de 12, parce que les kettlebells augmentent par gros paliers. Quand ton max atteint le critère, l’app te propose une charge plus lourde.',
+          'Changer de niveau ou de charge, c’est fixer un nouveau max, par une série de contrôle si tu veux (une tenue de contrôle quand le nouveau niveau est une tenue). Si une charge plus lourde faisait tomber ton max sous 5, l’app te le dit et propose un palier plus petit, sauf pour les kettlebells, qui augmentent par gros paliers.',
         ],
       },
       {
@@ -449,7 +449,7 @@ export const fr = {
         items: [
           'Pas de programme. Pas d’objectif imposé. Pas de passage automatique au niveau ou à la charge suivante.',
           'Elle ne te demande jamais d’aller à l’échec. Pourquoi s’arrêter avant ? <a href="/science/training-to-failure">Voici ce que dit la recherche</a>.',
-          'L’app te montre quand la prochaine série peut se faire en sécurité. Ce que tu travailles reste ta décision.',
+          'L’app te montre quand un exercice est prêt pour la prochaine série. Ce que tu travailles reste ta décision.',
         ],
       },
     ],
@@ -476,7 +476,7 @@ export const fr = {
     paidSub: 'Tous les parcours, tes propres exercices.',
     ctaInstall: 'Installer gratuitement',
     reassure:
-      'Installe gratuitement, puis achète depuis l’app quand tu veux. L’appareil s’active tout seul : aucune clé à recopier.',
+      'Installe gratuitement, puis achète depuis l’app quand tu veux. L’app se débloque toute seule : aucune clé à recopier.',
     /** HTML: the link to /buy. */
     buyNowHtml: 'Tu préfères acheter avant d’installer ? <a href="/buy">Acheter maintenant</a> : on t’envoie ta clé de licence par e-mail.',
     checkoutAtLaunch: 'Paiement disponible au lancement',
@@ -489,11 +489,11 @@ export const fr = {
         a: 'Ouvre QualiReps, touche « Acheter QualiReps » et paie une fois via Paddle. L’app récupère alors ta clé de licence et s’active sur cet appareil. Tu reçois aussi la clé par e-mail, et dans l’app elle s’affiche dans Réglages → Licence. Tu peux aussi <a href="/buy">acheter sur le web</a> d’abord : la clé arrive par e-mail.',
       },
       {
-        q: 'Y a-t-il une limite au nombre d’exercices ?',
+        q: 'Il y a une limite au nombre d’exercices ?',
         a: 'Avec une licence : un exercice sur chaque parcours en même temps, et autant d’exercices personnalisés que tu veux, avec des charges en kg ou en lb. La version gratuite garde un exercice actif ; archive-le pour en lancer un autre.',
       },
       {
-        q: 'Une licence couvre-t-elle tous mes appareils ?',
+        q: 'Une licence suffit pour tous mes appareils ?',
         a: 'Oui. La même clé marche sur Android, iOS et ordinateur : saisis-la partout où tu installes QualiReps. Elle est vérifiée sur l’appareil.',
       },
       {
@@ -566,10 +566,10 @@ export const fr = {
       intro:
         '{total} fiches techniques : une pour chacun des {bodyweight} niveaux des parcours au poids du corps, et une pour le développé à la kettlebell, à la charge de ton choix. Elles sont gratuites, ici et dans l’app.',
       safety:
-        'Entraîne-toi en sécurité. En cas de doute sur un mouvement et sur ta situation, demande l’avis d’un professionnel qualifié.',
+        'Entraîne-toi en sécurité. En cas de doute sur un mouvement ou sur ta situation, demande l’avis d’un professionnel qualifié.',
     },
     /** The level badge on a guide card: `{n}` = level number. */
-    levelBadge: 'N{n}',
+    levelBadge: 'Niv. {n}',
     guide: {
       /** `{name}` = the exercise name. */
       title: '{name} — fiche technique | QualiReps',
@@ -594,22 +594,22 @@ export const fr = {
     terms: {
       title: 'Conditions d’utilisation — QualiReps',
       description:
-        'Les conditions d’utilisation de QualiReps, un carnet d’entraînement de force : un outil, pas un coaching, ni un avis médical, ni une prescription. Achats sur ce site et sur Google Play.',
+        'Les conditions d’utilisation de QualiReps, un carnet d’entraînement de force : un outil, et non un coaching, un avis médical ou une prescription. Achats sur ce site et sur Google Play.',
     },
     privacy: {
       title: 'Politique de confidentialité — QualiReps',
       description:
-        'QualiReps n’a pas de compte et ne collecte aucune donnée te concernant : tes données d’entraînement restent sur ton appareil. Achats sur ce site et sur Google Play, rappels, sauvegarde Android.',
+        'QualiReps n’a pas de compte et ne collecte aucune donnée vous concernant : vos données d’entraînement restent sur votre appareil. Achats sur ce site et sur Google Play, rappels, sauvegarde Android.',
     },
     refund: {
       title: 'Politique de remboursement — QualiReps',
       description:
-        'Les achats sur ce site sont traités par Paddle, vendeur officiel. Tu peux te rétracter dans les 14 jours qui suivent l’achat, sans donner de motif, et obtenir un remboursement intégral.',
+        'Les achats sur ce site sont traités par Paddle, vendeur officiel. Vous pouvez vous rétracter dans les 14 jours qui suivent l’achat, sans motif, et obtenir un remboursement intégral.',
     },
     androidRefund: {
       title: 'Politique de remboursement pour Google Play — QualiReps',
       description:
-        'Les achats dans l’application Android passent par Google Play : fais ta demande à Google Play dans les 48 heures, puis écris-nous. Le droit de rétractation de l’UE pour un contenu numérique, expliqué.',
+        'Les achats dans l’application Android passent par Google Play : adressez votre demande à Google Play dans les 48 heures, puis écrivez-nous. Le droit de rétractation de l’UE pour un contenu numérique, expliqué.',
     },
     notice: {
       title: 'Mentions légales — QualiReps',
