@@ -374,7 +374,7 @@ export const de = {
         items: [
           'Jede Übung beginnt mit einem Max: so vielen sauberen Wiederholungen, wie du am Stück schaffst – bei einer Halteübung der längsten sauberen Haltezeit.',
           'Du legst dein Max auf eine von vier Arten fest. Empfohlen ist der Kontrollsatz: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve; dein Max ist dann diese Zahl plus 2, höher oder niedriger als vorher, ohne 24 Stunden Erholung. Ein Max-Test bis zur letzten sauberen Wiederholung; danach erholt sich die Übung 24 Stunden. Ein Test, den du schon gemacht hast. Oder eine Schätzung, als solche markiert; die App schlägt dir vor, sie mit einem Kontrollsatz zu bestätigen. Wenn du eine Übung beginnst, wähle eine Stufe oder ein Gewicht, bei dem du 5 bis 10 saubere Wiederholungen schaffst: Dort lassen sich die Sätze am besten bemessen. Eine Halteübung hat ihre eigene Kontrolle, den Halte-Check, ebenfalls empfohlen: Halte bis zum ersten Anzeichen, dass deine Position nachgibt (die Hüfte hängt durch, der Griff rutscht oder Zittern bringt dich aus der Position), dann hör auf; die gehaltene Zeit wird dein Max, als geschätzt markiert, ohne 24 Stunden Erholung. Liegt dein Max unter 3 Wiederholungen, bei einer Halteübung unter 10 Sekunden, machst du einen Max-Test: Ein Kontrollsatz braucht Platz für mindestens eine Wiederholung mit 2 in Reserve.',
-          'Dein Max steigt auch, wenn ein Satz zeigt, dass mehr geht: auf die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Zwischen zwei Max-Tests liegt dein Max so höchstens 2 Wiederholungen über deinem letzten Max-Test – oder über dem Max, mit dem du die Stufe oder das Gewicht begonnen hast; für mehr bittet dich die App um einen Max-Test. Bei einer Halteübung kann ein Halte-Check das Max höchstens 15 % über diesen Wert heben (mindestens 5 Sekunden). Senken können es nur ein Kontrollsatz, ein Halte-Check oder ein Test.',
+          'Dein Max steigt auch, wenn ein Satz zeigt, dass mehr geht: auf die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Zwischen zwei Max-Tests liegt dein Max höchstens 2 Wiederholungen über deinem letzten Max-Test – oder über dem Max, mit dem du die Stufe oder das Gewicht begonnen hast; für mehr bittet dich die App um einen Max-Test. Bei einer Halteübung kann ein Halte-Check das Max höchstens 15 % über diesen Wert heben (mindestens 5 Sekunden). Senken können es nur ein Kontrollsatz, ein Halte-Check oder ein Test.',
         ],
       },
       {
@@ -582,7 +582,7 @@ export const de = {
       ctaLead: 'Hol dir QualiReps und setz diese Anleitung in die Praxis um.',
       /** HTML: `{price}` is the price element; the link goes to /pricing. */
       ctaAltHtml:
-        'Installation über den Browser auf Android, iOS und Desktop. Eine Übung kostenlos; <a href="/pricing">{price} einmalig</a> bringt eine Übung in jeder Progression und deine eigenen Übungen, mit Gewicht.',
+        'Installation über den Browser auf Android, iOS und Desktop. Eine Übung kostenlos; <a href="/pricing">{price} einmalig</a> bringt je eine Übung pro Progression und deine eigenen Übungen, mit Gewicht.',
       /** Label before the English name of a translated guide (screen readers). */
       nameEnLabel: 'Englischer Name:',
     },
