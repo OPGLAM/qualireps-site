@@ -53,4 +53,4 @@ Inspire et gaine-toi en haut, garde le gainage pendant la descente, souffle fort
 
 ## Dosage
 
-Fixe ton max avec une série de contrôle (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Arrête chaque série bien avant l'échec.
+Fixe ton max avec une série de calibrage (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Arrête chaque série bien avant l'échec.

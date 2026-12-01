@@ -41,4 +41,4 @@ Inspire en descendant, souffle en remontant.
 - *Plus facile :* plus d'appui sur le pied arrière ; amplitude réduite ; le bout d'un doigt contre un mur pour l'équilibre.
 
 ## Dosage
-Fixe ton max de chaque côté avec une série de contrôle (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier.
+Fixe ton max de chaque côté avec une série de calibrage (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier.

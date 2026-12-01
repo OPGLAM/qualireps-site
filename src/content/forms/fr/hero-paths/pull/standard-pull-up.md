@@ -40,4 +40,4 @@ Souffle en tirant, inspire en descendant. Ne bloque pas la respiration en haut.
 - *Plus facile :* une légère aide du pied ou d'un élastique pour finir des répétitions propres ; amplitude réduite, que tu augmentes peu à peu.
 
 ## Dosage
-Fixe ton max avec une série de contrôle (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions strictes (sans élan) que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Arrête-toi bien avant que la technique se dégrade.
+Fixe ton max avec une série de calibrage (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions strictes (sans élan) que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Arrête-toi bien avant que la technique se dégrade.

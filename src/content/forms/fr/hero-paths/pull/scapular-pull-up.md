@@ -40,4 +40,4 @@ Souffle en abaissant les épaules, inspire en relâchant. Ne bloque pas ta respi
 - *Plus facile :* pieds légèrement posés pour t'alléger ; amplitude réduite, que tu augmentes peu à peu.
 
 ## Dosage
-Fixe ton max avec une série de contrôle (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions propres que possible (bras tendus du début à la fin), en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Arrête-toi dès que les coudes ont tendance à plier.
+Fixe ton max avec une série de calibrage (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions propres que possible (bras tendus du début à la fin), en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Arrête-toi dès que les coudes ont tendance à plier.

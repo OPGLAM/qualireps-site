@@ -30,7 +30,7 @@ Le pistol squat en profondeur complète, le contrepoids lourd (~5–8 kg) toujo
 Inspire en descendant, souffle en remontant ; un bref blocage du souffle en bas est acceptable.
 
 ## À surveiller
-- **Le talon se décolle en bas** → c'est le test qui définit ce niveau ; s'il se lève, c'est la mobilité de la cheville qui te limite, pas la force. Garde le niveau avec cale (6) comme niveau de travail et fais des exercices pour la cheville ; reviens ici quand l'app te propose de mettre à jour ton max, par une série de contrôle ou un test.
+- **Le talon se décolle en bas** → c'est le test qui définit ce niveau ; s'il se lève, c'est la mobilité de la cheville qui te limite, pas la force. Garde le niveau avec cale (6) comme niveau de travail et fais des exercices pour la cheville ; reviens ici quand l'app te propose de mettre à jour ton max, par une série de calibrage ou un test.
 - **Effondrement marqué vers l'avant** → il faut un peu d'inclinaison ; un effondrement peut vouloir dire que tu compenses le manque de mobilité de la cheville en te penchant trop.
 - **Rebond** → pause contrôlée.
 - **La jambe libre retombe** → les fléchisseurs de hanche se fatiguent ; la série est finie.
@@ -40,4 +40,4 @@ Inspire en descendant, souffle en remontant ; un bref blocage du souffle en bas
 - *Plus facile :* remets une petite cale sous le talon (retour au niveau 6) ; le bout d'un doigt pour l'équilibre.
 
 ## Dosage
-Fixe ton max de chaque côté avec une série de contrôle (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier. Si tu stagnes ici pendant des semaines, la cause est presque toujours la mobilité de la cheville : garde le niveau 6 comme niveau de travail pour la force, et travaille la cheville en parallèle.
+Fixe ton max de chaque côté avec une série de calibrage (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier. Si tu stagnes ici pendant des semaines, la cause est presque toujours la mobilité de la cheville : garde le niveau 6 comme niveau de travail pour la force, et travaille la cheville en parallèle.

@@ -39,6 +39,6 @@ Souffle en tirant, inspire en descendant.
 - *Plus facile :* recule les pieds d'un petit pas, ou prends une barre plus haute.
 
 ## Dosage
-Fixe ton max avec une série de contrôle (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve.
+Fixe ton max avec une série de calibrage (possible dès un max de 3 ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve.
 
 *Pas de barre réglable ? Garde la barre du niveau 3 et pose les talons sur une marche d'environ 15 cm pour arriver à ~30°. Avancer les pieds ne marche pas : la poitrine ne peut plus toucher la barre, c'est le cou qui y arrive en premier.*

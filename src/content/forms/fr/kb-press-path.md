@@ -7,7 +7,7 @@ unit: "reps"
 name_en: "One-Arm Kettlebell Strict Press"
 ---
 
-# Développé strict à un bras à la kettlebell
+# Développé kettlebell à un bras
 
 **Mouvement :** développé vertical · **Unité :** reps · **Une kettlebell, un bras, une charge à ton choix**
 
@@ -70,4 +70,4 @@ L'app affiche le mode sous les répétitions que tu notes, pour chaque bras : m
 
 ## Dosage
 
-Avec la kettlebell que tu utilises, fixe ton max de chaque bras par une série de contrôle (à partir d'un max de 3 pour chaque bras ; si la kettlebell est trop lourde pour ça, un test complet) : autant de développés propres que possible, en gardant 2 répétitions en réserve. Travaille dans une fourchette : de la moitié du max du bras faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre pour chaque bras, le bras faible en premier. Arrête chaque série bien avant l'échec.
+Avec la kettlebell que tu utilises, fixe ton max de chaque bras par une série de calibrage (à partir d'un max de 3 pour chaque bras ; si la kettlebell est trop lourde pour ça, un test complet) : autant de développés propres que possible, en gardant 2 répétitions en réserve. Travaille dans une fourchette : de la moitié du max du bras faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre pour chaque bras, le bras faible en premier. Arrête chaque série bien avant l'échec.

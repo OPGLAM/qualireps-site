@@ -39,4 +39,4 @@ Libre et continue, sans apnée. Si tu commences à forcer pour respirer, c'est q
 - *Plus facile :* pieds légèrement posés sur un support pour t'alléger ; tenues plus courtes, plus de séries.
 
 ## Dosage
-Mesure ton max avec une tenue de contrôle (possible dès un max de 10 s ; en dessous, fais un test complet) : tiens jusqu'au premier signe que ta position commence à lâcher, puis arrête. Le temps tenu devient ton max. Un test complet reste possible. Tiens ensuite la moitié de ce temps à chaque série (30 s au plus). Arrête chaque tenue bien avant que la prise cède.
+Mesure ton max avec une tenue de calibrage (possible dès un max de 10 s ; en dessous, fais un test complet) : tiens jusqu'au premier signe que ta position commence à lâcher, puis arrête. Le temps tenu devient ton max. Un test complet reste possible. Tiens ensuite la moitié de ce temps à chaque série (30 s au plus). Arrête chaque tenue bien avant que la prise cède.

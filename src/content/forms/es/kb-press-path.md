@@ -7,7 +7,7 @@ unit: "reps"
 name_en: "One-Arm Kettlebell Strict Press"
 ---
 
-# Press estricto con kettlebell a una mano
+# Press con kettlebell a una mano
 
 **Patrón:** press vertical · **Unidad:** reps · **Una kettlebell, un brazo, la carga que elijas**
 

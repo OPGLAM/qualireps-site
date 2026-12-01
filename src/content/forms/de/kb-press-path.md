@@ -7,7 +7,7 @@ unit: "reps"
 name_en: "One-Arm Kettlebell Strict Press"
 ---
 
-# Einarmiger strikter Kettlebell-Press
+# Einarmiger Kettlebell-Press
 
 **Bewegung:** vertikales Drücken · **Zählweise:** Wdh. · **Eine Kettlebell, ein Arm, ein Gewicht deiner Wahl**
 
