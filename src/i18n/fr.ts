@@ -476,7 +476,7 @@ export const fr = {
     paidSub: 'Tous les parcours, tes propres exercices.',
     ctaInstall: 'Installer gratuitement',
     reassure:
-      'Installe gratuitement, puis achète depuis l’app quand tu veux. L’app se débloque toute seule : aucune clé à recopier.',
+      'Installe gratuitement, puis achète depuis l’app quand tu veux. Sur cet appareil, l’app se débloque toute seule : aucune clé à recopier.',
     /** HTML: the link to /buy. */
     buyNowHtml: 'Tu préfères acheter avant d’installer ? <a href="/buy">Acheter maintenant</a> : on t’envoie ta clé de licence par e-mail.',
     checkoutAtLaunch: 'Paiement disponible au lancement',
@@ -557,7 +557,7 @@ export const fr = {
     otherChain: 'Autres',
     breadcrumb: 'Fiches techniques',
     index: {
-      title: 'Fiches techniques des exercices au poids du corps — QualiReps',
+      title: 'Fiches techniques : poids du corps et kettlebell — QualiReps',
       /** `{bodyweight}` = number of bodyweight levels. */
       description:
         'Fiches techniques gratuites de QualiReps : une pour chacun des {bodyweight} niveaux des parcours au poids du corps (pompes, tractions, squat), et une pour le développé à la kettlebell, à la charge de ton choix.',
