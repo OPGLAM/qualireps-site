@@ -1,48 +1,49 @@
-// TO TRANSLATE — copy of en.ts
-//
-// Already in this language: the browser-language suggestion (`layout.suggest`),
-// to be reviewed by the translator.
 /**
  * German interface texts. Same keys as en.ts (`satisfies Dict`: a missing
  * key or a list of another length is a type error). Conventions: see en.ts.
+ *
+ * Du-Form (wie die App); die Rechtstexte (`legal`) siezen wie die
+ * Rechtsseiten. Wörter der App: qualireps-v2/messages/de.json, Glossar
+ * qualireps-v2/i18n/de/glossary.md (§ 12 und § 13 gehen vor). Geschützte
+ * Leerzeichen (U+00A0) zwischen Zahl und Einheit.
  */
 import type { Dict } from './en';
 
 export const de = {
   site: {
     /** src/lib/site.ts SITE_TAGLINE. */
-    tagline: 'The strength ledger.',
+    tagline: 'Das Trainingstagebuch fürs Krafttraining.',
     /** Alt text of the share image (og:image:alt, twitter:image:alt). */
-    ogImageAlt: 'QualiReps — The strength ledger. Bodyweight, kettlebell, your own exercises.',
+    ogImageAlt: 'QualiReps – Das Trainingstagebuch fürs Krafttraining. Körpergewicht, Kettlebell, eigene Übungen.',
   },
 
   /** Header, footer and navigation (src/layouts/Base.astro). */
   layout: {
-    logoLabel: 'QualiReps home',
-    navPrimaryLabel: 'Primary',
-    navFooterLabel: 'Footer',
+    logoLabel: 'QualiReps-Startseite',
+    navPrimaryLabel: 'Hauptnavigation',
+    navFooterLabel: 'Fußzeile',
     nav: {
-      home: 'Home',
-      howItWorks: 'How it works',
-      forms: 'Forms',
-      science: 'Science',
-      pricing: 'Pricing',
+      home: 'Start',
+      howItWorks: 'So funktioniert’s',
+      forms: 'Anleitungen',
+      science: 'Wissenschaft',
+      pricing: 'Preise',
     },
     footer: {
-      meta: 'A strength ledger · v1.0',
-      howItWorks: 'How it works',
-      forms: 'Forms',
-      science: 'Science',
-      pricing: 'Pricing',
-      privacy: 'Privacy',
-      terms: 'Terms',
-      refund: 'Refund',
-      legal: 'Legal',
-      contact: 'Contact',
+      meta: 'Trainingstagebuch fürs Krafttraining · v1.0',
+      howItWorks: 'So funktioniert’s',
+      forms: 'Anleitungen',
+      science: 'Wissenschaft',
+      pricing: 'Preise',
+      privacy: 'Datenschutz',
+      terms: 'Nutzungsbedingungen',
+      refund: 'Erstattung',
+      legal: 'Impressum',
+      contact: 'Kontakt',
       copyright: '© 2026 {site}',
-      built: 'No tracking in the app · No ads · No subscription',
+      built: 'Kein Tracking in der App · Keine Werbung · Kein Abo',
       /** Label of the language switcher (a nav landmark). */
-      languagesLabel: 'Language',
+      languagesLabel: 'Sprache',
     },
     /**
      * The browser-language suggestion, written in the language it suggests:
@@ -57,25 +58,25 @@ export const de = {
 
   /** Shared bits used by several pages. */
   common: {
-    installFree: 'Install QualiReps — free',
-    breadcrumbHome: 'Home',
+    installFree: 'QualiReps kostenlos installieren',
+    breadcrumbHome: 'Start',
   },
 
   /** The Free / Paid lists (src/lib/offer.ts), shared by home, /pricing and /buy. */
   offer: {
     free: [
-      'One active exercise, on any path, with every level of that path',
-      'Archive it and start another at any time',
-      'Check sets, set sizes, rest, history, export and backup',
-      'All form guides',
+      'Eine aktive Übung, in einer beliebigen Progression, mit allen Stufen dieser Progression',
+      'Archiviere sie und beginne jederzeit eine andere',
+      'Kontrollsätze, berechnete Sätze, Pausen, Verlauf, Export und Backup',
+      'Alle Übungsanleitungen',
     ],
     paid: [
-      'One exercise on every path, at the same time',
-      'Unlimited exercises of your own',
-      'Loads in kg or lb on your own exercises',
-      'One license key for your other devices',
+      'Eine Übung in jeder Progression, gleichzeitig',
+      'Unbegrenzt viele eigene Übungen',
+      'Gewicht in kg oder lb bei deinen eigenen Übungen',
+      'Ein Lizenzschlüssel für deine anderen Geräte',
     ],
-    lockup: 'One purchase, lifetime license. No subscription, no ads.',
+    lockup: 'Ein Kauf, unbefristete Lizenz. Kein Abo, keine Werbung.',
   },
 
   /** The install block (src/components/PlatformInstall.astro). `{host}` = app.qualireps.app. */
@@ -83,15 +84,15 @@ export const de = {
     android: {
       label: 'Android',
       badge: 'Android',
-      platform: 'Chrome · install from browser',
+      platform: 'Chrome · Installation über den Browser',
       title: 'Android',
       steps: [
-        'Open {host} in Chrome.',
-        'Tap the menu (⋮), then "Install app" (or "Add to Home Screen").',
-        'It installs like a native app and runs fully offline.',
+        'Öffne {host} in Chrome.',
+        'Tippe auf das Menü (⋮) und dann auf „App installieren“ (oder „Zum Startbildschirm hinzufügen“).',
+        'Sie wird wie eine native App installiert und läuft komplett offline.',
       ],
-      qrLabel: 'Scan with your phone:',
-      qrAlt: 'QR code linking to QualiReps on Google Play',
+      qrLabel: 'Mit dem Handy scannen:',
+      qrAlt: 'QR-Code zu QualiReps bei Google Play',
     },
     desktop: {
       label: 'Desktop',
@@ -99,9 +100,9 @@ export const de = {
       platform: 'Chrome · Edge',
       title: 'Desktop',
       steps: [
-        'Open {host} in Chrome or Edge.',
-        'Click the install icon in the address bar.',
-        'It runs offline as a standalone app.',
+        'Öffne {host} in Chrome oder Edge.',
+        'Klicke auf das Installationssymbol in der Adressleiste.',
+        'Sie läuft offline als eigenständige App.',
       ],
     },
     ios: {
@@ -110,104 +111,104 @@ export const de = {
       platform: 'Safari',
       title: 'iOS',
       steps: [
-        'Open {host} in Safari. (If the page opened inside another app — Reddit, Instagram, email — tap ⋯ or the Safari icon, then "Open in Safari".)',
-        'Tap the Share button — the square with an upward arrow. (At the bottom of the screen on iPhone, at the top on iPad.)',
-        'Scroll down and tap "Add to Home Screen".',
-        'Tap "Add" in the top-right corner.',
+        'Öffne {host} in Safari. (Hat sich die Seite in einer anderen App geöffnet – Reddit, Instagram, E-Mail –, tippe auf ⋯ oder auf das Safari-Symbol und dann auf „In Safari öffnen“.)',
+        'Tippe auf „Teilen“ – das Quadrat mit dem Pfeil nach oben. (Auf dem iPhone unten am Bildschirm, auf dem iPad oben.)',
+        'Scrolle nach unten und tippe auf „Zum Home-Bildschirm“.',
+        'Tippe oben rechts auf „Hinzufügen“.',
       ],
-      note: 'QualiReps now lives on your home screen — opens full-screen, no browser bar.',
+      note: 'QualiReps liegt jetzt auf deinem Home-Bildschirm und öffnet sich im Vollbild, ohne Browserleiste.',
     },
-    open: 'Open {host}',
+    open: '{host} öffnen',
   },
 
   /** src/components/PlayBadge.astro (gated out while PLAY_TWA_ENABLED is false). */
   playBadge: {
-    label: 'Get it on Google Play',
-    small: 'GET IT ON',
+    label: 'Jetzt bei Google Play',
+    small: 'JETZT BEI',
     strong: 'Google Play',
   },
 
   /** Home page (src/views/HomePage.astro). */
   home: {
-    title: 'QualiReps — the strength ledger',
+    title: 'QualiReps – das Trainingstagebuch fürs Krafttraining',
     description:
-      'A strength ledger that never asks you to fail — not even to measure your max. Every set sized from your max, counted in reps left.',
+      'Trainingstagebuch fürs Krafttraining: Jeder Satz wird aus deinem Max berechnet, mit Wiederholungen in Reserve (RIR). Kein Muskelversagen, auch nicht für dein Max. Calisthenics, Kettlebell, eigene Übungen.',
     hero: {
-      eyebrow: 'A strength ledger · v1.0',
-      h1: 'Get stronger without guessing.',
-      sub: 'Every set, every max, every level, every load — kept on your phone. QualiReps sizes each set from your max and counts everything in reps left: it never asks you to train to failure, not even to measure your max. A tool, not a coach.',
-      note: "No program to follow, no sessions to plan. Open it, see what's ready, do your set.",
-      howItWorks: 'How it works',
-      priceLeadIn: 'Lifetime license —',
-      priceTerms: '· pay once, like a book. No account, no ads, no subscription.',
-      metaTrainK: 'Train',
-      metaTrainV: 'Bodyweight paths · Kettlebell · Your own exercises',
-      metaPlatformK: 'Platform',
-      metaPlatformV: 'Web app · Android, iOS, desktop',
-      metaPricingK: 'Pricing',
+      eyebrow: 'Trainingstagebuch · v1.0',
+      h1: 'Stärker werden, ohne zu raten.',
+      sub: 'Jeder Satz, jedes Max, jede Stufe, jedes Gewicht – gespeichert auf deinem Handy. QualiReps berechnet jeden Satz aus deinem Max und zählt alles in Wiederholungen in Reserve: Die App verlangt nie Training bis zum Muskelversagen, nicht einmal, um dein Max zu messen. Ein Werkzeug, kein Coach.',
+      note: 'Kein Programm, dem du folgen musst, keine Einheiten zu planen. App öffnen, sehen, was bereit ist, Satz machen.',
+      howItWorks: 'So funktioniert’s',
+      priceLeadIn: 'Unbefristete Lizenz –',
+      priceTerms: '· einmal zahlen, wie für ein Buch. Kein Konto, keine Werbung, kein Abo.',
+      metaTrainK: 'Training',
+      metaTrainV: 'Körpergewichts-Progressionen · Kettlebell · Eigene Übungen',
+      metaPlatformK: 'Plattform',
+      metaPlatformV: 'Web-App · Android, iOS, Desktop',
+      metaPricingK: 'Preis',
       /** HTML: `{price}` is the price element. */
-      metaPricingVHtml: 'One exercise free · {price} once',
+      metaPricingVHtml: 'Eine Übung kostenlos · {price} einmalig',
       shotAlt:
-        'QualiReps home screen: six exercises listed by availability, each with its max and its sets today. Ready first, with their next set as a range: a custom Dumbbell Row at 22 kg (max 12, 6–9 reps per side), the One-Arm Kettlebell Strict Press at 16 kg (max 7, 3–4 reps per side), a Split Squat at level 1 (max 8, 4–5 reps per side) and a Strict Standard Push-Up at level 4 (max 10, 5–7 reps). Then a Hollow Body Hold resting (Wait 2 min) and a Standard Pull-Up in 24-hour recovery.',
+        'Startseite von QualiReps: sechs Übungen, nach Verfügbarkeit sortiert, jede mit ihrem Max und ihren Sätzen von heute. Zuerst die bereiten Übungen, ihr nächster Satz als Bereich: eine eigene Übung „Dumbbell Row“ mit 22 kg (Max 12, 6–9 Wdh. pro Seite), der Einarmige strikte Kettlebell-Press mit 16 kg (Max 7, 3–4 Wdh. pro Seite), ein Split Squat auf Stufe 1 (Max 8, 4–5 Wdh. pro Seite) und ein Klassischer Liegestütz auf Stufe 4 (Max 10, 5–7 Wdh.). Dann ein Hollow Body Hold in der Satzpause (noch 2 min) und ein Klassischer Klimmzug in der 24-Stunden-Erholung.',
     },
     ledger: {
-      eyebrow: '01 / The ledger',
-      h2: 'What it keeps.',
+      eyebrow: '01 / Das Tagebuch',
+      h2: 'Was es festhält.',
       paras: [
-        'Your max for each exercise, and the date you set it. Every set you log, with its reps or seconds, its load and its time — including the sets you forgot to log and add later. Every max you set, at each level and each load. History by exercise and by day, a curve of your maxes, CSV export and a full backup file.',
-        'It is a notebook that does the arithmetic. Nothing leaves your phone.',
-        'The scale and the mirror move slowly, and not always in the right direction. When everything seems stuck, your ledger shows what has moved: a higher max, a harder level, a heavier load.',
+        'Dein Max für jede Übung und das Datum, an dem du es festgelegt hast. Jeden Satz, den du einträgst, mit Wiederholungen oder Sekunden, Gewicht und Uhrzeit – auch die Sätze, die du vergessen und später nachgetragen hast. Jedes Max, das du festlegst, auf jeder Stufe und mit jedem Gewicht. Verlauf nach Übung und nach Tag, eine Kurve deiner Maxwerte, CSV-Export und eine vollständige Backup-Datei.',
+        'Ein Notizbuch, das für dich rechnet. Nichts verlässt dein Handy.',
+        'Waage und Spiegel bewegen sich langsam, und nicht immer in die richtige Richtung. Wenn alles festzustecken scheint, zeigt dein Trainingstagebuch, was sich bewegt hat: ein höheres Max, eine schwerere Stufe, mehr Gewicht.',
       ],
     },
     method: {
-      eyebrow: '02 / The arithmetic',
-      h2: 'What it works out.',
+      eyebrow: '02 / Die Rechnung',
+      h2: 'Was es ausrechnet.',
       principles: [
         {
-          t: 'The next set.',
-          d: 'Given as a range, sized from your max: from half your max for strength to your max minus 3 for muscle. Always at least two reps short of your max. You choose where to land.',
+          t: 'Der nächste Satz.',
+          d: 'Als Bereich angegeben, aus deinem Max berechnet: von der Hälfte deines Max für Kraft bis zu deinem Max minus 3 für Muskeln. Immer mindestens zwei Wiederholungen unter deinem Max. Wo du landest, entscheidest du.',
         },
         {
-          t: 'The rest.',
-          d: 'After each set, tap how many reps you had left: 0, 1, 2 or 3+. The rest follows: two, three or five minutes. A set with nothing left is a maximal effort, and that exercise rests for 24 hours; the app asks you to confirm first, and well below your max, whether it really was your limit.',
+          t: 'Die Pause.',
+          d: 'Tippe nach jedem Satz an, wie viele Wiederholungen du noch geschafft hättest: 0, 1, 2 oder 3+. Daraus ergibt sich die Pause: zwei, drei oder fünf Minuten. Ein Satz ohne jede Reserve ist ein Maximalversuch, und die Übung braucht dann 24 Stunden Erholung; die App lässt dich das vorher bestätigen und fragt, wenn du deutlich unter deinem Max liegst, ob das wirklich dein Limit war.',
         },
         {
-          t: 'Your max.',
-          d: 'Set it with a check set: as many clean reps as you can while keeping 2 in reserve. For a hold, a check hold: stop at the first sign your position slips. No 24-hour rest. A full test is there if you want it; it rests that exercise for 24 hours.',
+          t: 'Dein Max.',
+          d: 'Leg es mit einem Kontrollsatz fest: so viele saubere Wiederholungen wie möglich, mit 2 in Reserve. Bei einer Halteübung mit dem Kontrollhalten: Hör beim ersten Anzeichen auf, dass deine Position nachgibt. Keine 24-Stunden-Erholung. Ein Max-Test bleibt möglich, wenn du willst; danach braucht die Übung 24 Stunden Erholung.',
         },
       ],
       /** HTML: the link to the Science page. */
       researchLineHtml:
-        'Why stop short of failure? See <a href="/science/training-to-failure" class="inline-link">what the research says</a>.',
+        'Warum vor dem Muskelversagen aufhören? Lies, <a href="/science/training-to-failure" class="inline-link">was die Forschung sagt</a>.',
       /** HTML: the link to How it works. */
       afterGridHtml:
-        'The next set button stays off until the rest is over. The rules are written down, the same every day: <a href="/how-it-works" class="inline-link">How it works →</a>',
-      closing: 'QualiReps is a tool, not a coach. It tells you when the next set is safe.',
+        'Die Eingabe für den nächsten Satz bleibt gesperrt, bis die Pause vorbei ist. Die Regeln sind aufgeschrieben und gelten jeden Tag gleich: <a href="/how-it-works" class="inline-link">So funktioniert’s →</a>',
+      closing: 'QualiReps ist ein Werkzeug, kein Coach. Die App zeigt dir, wann der nächste Satz sicher ist.',
     },
     research: {
-      eyebrow: '03 / Research',
-      h2: 'Built on research.',
-      intro: 'The rules come from published studies, not from habit. Four of them:',
+      eyebrow: '03 / Forschung',
+      h2: 'Auf Forschung gebaut.',
+      intro: 'Die Regeln stammen aus veröffentlichten Studien, nicht aus Gewohnheit. Vier davon:',
       /** `textHtml` is HTML; the links (href) stay in the page. */
       studies: [
         {
           textHtml:
-            '<strong>Early strength comes mostly from your nervous system</strong>: after four weeks of training, motor units fired faster, by about 3 impulses per second.',
+            '<strong>Die ersten Kraftzuwächse kommen vor allem aus deinem Nervensystem</strong>: Nach vier Wochen Training feuerten die motorischen Einheiten schneller, um etwa 3 Impulse pro Sekunde.',
           label: 'Del Vecchio et al., 2019 →',
         },
         {
           textHtml:
-            '<strong>Stopping short of failure builds strength about as well as going all the way</strong>.',
+            '<strong>Vor dem Muskelversagen aufzuhören baut etwa genauso gut Kraft auf, wie bis zum Ende zu gehen</strong>.',
           label: 'Robinson et al., 2024 →',
         },
         {
           textHtml:
-            '<strong>Sets kept well short of failure are recovered from within hours; sets taken to failure take one to two days.</strong> That is why QualiReps measures your max with 2 reps in reserve, and why a full test starts a 24-hour recovery.',
+            '<strong>Von Sätzen deutlich vor dem Muskelversagen erholst du dich innerhalb von Stunden, von Sätzen bis zum Versagen in ein bis zwei Tagen.</strong> Darum misst QualiReps dein Max mit 2 Wiederholungen in Reserve, und darum beginnt nach einem Max-Test eine 24-Stunden-Erholung.',
           label: 'Morán-Navarro et al., 2017 →',
         },
         {
           textHtml:
-            '<strong>Adding reps or adding load: both make you stronger.</strong> You choose when to move up.',
+            '<strong>Mehr Wiederholungen oder mehr Gewicht: Beides macht dich stärker.</strong> Wann du aufsteigst, entscheidest du.',
           label: 'Plotkin et al., 2022 →',
         },
       ],
@@ -215,128 +216,128 @@ export const de = {
       moreLabel: 'González-Badillo et al., 2016 →',
     },
     train: {
-      eyebrow: '04 / Exercises',
-      h2: 'What you train.',
-      bodyweightH: 'Bodyweight paths',
+      eyebrow: '04 / Übungen',
+      h2: 'Was du trainierst.',
+      bodyweightH: 'Körpergewichts-Progressionen',
       bodyweightP:
-        'Push-up, pull-up and squat, each a ladder of harder variations — from a push-up against the wall to the one-arm push-up, from a dead hang to the one-arm pull-up, from a split squat to the free pistol. Each level has a passage criterion; you decide when to move.',
-      kbH: 'Kettlebell press',
-      kbP: 'One movement, your bell. Set the weight you own; change it when you choose.',
-      ownH: 'Your own exercises',
-      ownP: 'Anything outside the paths, with a load if it has one — dumbbells, a barbell, a machine. Kilograms or pounds.',
-      lockup: 'One exercise per path at a time, and as many of your own as you like.',
+        'Liegestütze, Klimmzüge und Kniebeugen, jeweils eine Leiter aus immer schwereren Varianten – vom Wandliegestütz bis zum einarmigen Liegestütz, vom Dead Hang bis zum einarmigen Klimmzug, vom Split Squat bis zum freien Pistol Squat. Jede Stufe hat ein Kriterium für den Aufstieg; wann du wechselst, entscheidest du.',
+      kbH: 'Kettlebell-Press',
+      kbP: 'Eine Bewegung, deine Kettlebell. Trag das Gewicht ein, das du hast; wechsle es, wann du willst.',
+      ownH: 'Deine eigenen Übungen',
+      ownP: 'Alles außerhalb der Progressionen, mit Gewicht, wenn es eins gibt – Kurzhanteln, Langhantel, Maschine. In kg oder lb.',
+      lockup: 'Eine Übung pro Progression zur gleichen Zeit, und so viele eigene, wie du willst.',
     },
     practice: {
-      eyebrow: '05 / Practice',
-      h2: 'No sessions to plan.',
-      p1: 'QualiReps works like a training log, without workouts to build or programs to follow. Every exercise keeps its own dose and its own rest, so the app always knows what is ready. Do a set between two meetings, a full evening of training, or both: you decide when, the app makes sure each set is the right size and comes after enough rest.',
+      eyebrow: '05 / Training',
+      h2: 'Keine Einheiten zu planen.',
+      p1: 'QualiReps funktioniert wie ein Trainingstagebuch, ohne Trainingspläne zum Zusammenstellen und ohne Programme zum Abarbeiten. Jede Übung hat ihre eigene Dosierung und ihre eigene Pause, also weiß die App immer, was bereit ist. Ein Satz zwischen zwei Meetings, ein ganzer Trainingsabend oder beides: Wann, entscheidest du; die App sorgt dafür, dass jeder Satz richtig bemessen ist und nach genug Pause kommt.',
       /** HTML: <em> around the practice's name. */
       p2Html:
-        'Strength and muscle come from the same exercise: each set is a range, and you choose where to land. Short sets spread through the day, a practice known as <em>Greasing the Groove</em>, or a full session: both work.',
+        'Kraft und Muskeln entstehen aus derselben Übung: Jeder Satz ist ein Bereich, und du wählst, wo du landest. Kurze Sätze über den Tag verteilt, bekannt als <em>Greasing the Groove</em>, oder ein ganzes Training am Stück: Beides funktioniert.',
     },
     calm: {
-      eyebrow: '06 / Principles',
-      h2: 'Calm by design.',
+      eyebrow: '06 / Prinzipien',
+      h2: 'Bewusst ruhig.',
       intro:
-        'QualiReps follows the principles of calm technology: ask for as little attention as possible, inform without pushing.',
+        'QualiReps folgt den Prinzipien der Calm Technology: so wenig Aufmerksamkeit wie möglich beanspruchen, informieren, ohne zu drängen.',
       items: [
-        'No account, no email, no password.',
-        'Your data stays on your phone, and the app works offline.',
-        'No ads, no tracking in the app.',
-        'No badges, no streaks, no messages telling you to do more.',
-        'Never asks you to train to failure.',
-        'Pay once, like a book. No subscription.',
+        'Kein Konto, keine E-Mail, kein Passwort.',
+        'Deine Daten bleiben auf deinem Handy, und die App funktioniert offline.',
+        'Keine Werbung, kein Tracking in der App.',
+        'Keine Abzeichen, keine Streaks, keine Nachrichten, die dich zu mehr antreiben.',
+        'Verlangt nie Training bis zum Muskelversagen.',
+        'Einmal zahlen, wie für ein Buch. Kein Abo.',
       ],
     },
     why: {
-      eyebrow: '07 / Origin',
-      h2: 'Why I built it.',
+      eyebrow: '07 / Ursprung',
+      h2: 'Warum ich die App gebaut habe.',
       paras: [
-        'I built QualiReps to track my own progress and manage my recovery properly. I like to train as often as I want, and the soreness from sets taken to failure kept costing me days. So I stopped going to failure, even to test my max, and wanted a tool that made it simple: every set sized, every rest timed, an honest record.',
-        'QualiReps has a few bodyweight paths, built on what calisthenics practitioners have long done, and a notebook for everything else — so anyone can log what they practice and progress at their own pace.',
+        'Ich habe QualiReps gebaut, um meine eigenen Fortschritte festzuhalten und meine Erholung richtig zu steuern. Ich trainiere gern, so oft ich will, und der Muskelkater nach Sätzen bis zum Muskelversagen hat mich immer wieder Tage gekostet. Also bin ich nicht mehr bis zum Versagen gegangen, auch nicht, um mein Max zu testen, und wollte ein Werkzeug, das das einfach macht: jeder Satz bemessen, jede Pause gestoppt, ein ehrliches Protokoll.',
+        'QualiReps hat einige Körpergewichts-Progressionen, aufgebaut auf dem, was man im Calisthenics seit Langem macht, und ein Notizbuch für alles andere – damit du eintragen kannst, was du übst, und in deinem eigenen Tempo vorankommst.',
       ],
-      signature: '— Olivier, independent developer near Paris',
+      signature: '– Olivier, unabhängiger Entwickler aus der Nähe von Paris',
     },
     pricing: {
-      eyebrow: '08 / Pricing',
-      h2: 'Free and paid.',
-      freeH: 'Free',
+      eyebrow: '08 / Preis',
+      h2: 'Kostenlos und Vollversion.',
+      freeH: 'Kostenlos',
       /** HTML: `{price}` is the price element. */
-      paidHHtml: 'Paid · {price} once',
+      paidHHtml: 'Vollversion · {price} einmalig',
     },
     screenshots: {
       eyebrow: '09 / Screenshots',
-      h2: 'See it.',
+      h2: 'So sieht es aus.',
       /** In the order of the gallery (screens 03, 08, 09, 06). */
       shots: [
         {
-          caption: 'Rest set by what you had left',
-          alt: 'Split Squat, Squat path Level 1 of 10, max 9 left and 8 right: one set logged today (4 left, 4 right). Next set 4–5 reps per side, with a counter for each side; Resting · 02:50, the reserve buttons 0, 1, 2 and 3+ greyed out, Log a past set still available',
+          caption: 'Pause nach dem, was noch ging',
+          alt: 'Split Squat, Kniebeugen-Progression Stufe 1 von 10, Max 9 links und 8 rechts: heute ein Satz eingetragen (4 links, 4 rechts). Nächster Satz 4–5 Wdh. pro Seite, mit einem Zähler für jede Seite; Pause · 02:50, die Reserve-Buttons 0, 1, 2 und 3+ ausgegraut, „Satz nachtragen“ weiter verfügbar',
         },
         {
-          caption: 'Your load, your call',
-          alt: 'Set max screen, moving to 62.5 kg: “How will you set your max?” with four choices — Check set, marked Recommended (as many clean reps as you can, keeping 2 in reserve; no 24-hour rest), Use estimated max (suggested start: 8 reps), Already performed, and Full test',
+          caption: 'Dein Gewicht, deine Entscheidung',
+          alt: 'Bildschirm „Max festlegen“ beim Wechsel zu 62,5 kg: „Wie willst du dein Max festlegen?“ mit vier Möglichkeiten – Kontrollsatz, als empfohlen markiert (so viele saubere Wiederholungen wie möglich, mit 2 in Reserve; keine 24-Stunden-Erholung), Geschätztes Max übernehmen (Vorschlag zum Start: 8 Wdh.), Bereits gemacht und Max-Test',
         },
         {
-          caption: 'Every set, kept',
-          alt: 'History screen: a Max evolution curve with a 16 kg and a 12 kg tab, three measured maxes rising from 29 September to 26 October 2026, then sessions by day — Today, Yesterday, 4 days ago, 5 days ago — with their sets and reps',
+          caption: 'Jeder Satz, festgehalten',
+          alt: 'Verlauf: eine Kurve der Max-Entwicklung mit je einem Reiter für 16 kg und 12 kg, drei gemessene Maxwerte, steigend vom 29. September bis 26. Oktober 2026, darunter die Einheiten nach Tag – Heute, Gestern, vor 4 Tagen, vor 5 Tagen – mit ihren Sätzen und Wiederholungen',
         },
         {
-          caption: 'Your own exercises, with loads',
-          alt: 'Custom exercise form: reps or seconds, bilateral or unilateral, With load set to 10 kg (kg or lb) — “Pick a load you can lift 5 to 10 times in clean form. Your max is tied to it.” — and a criterion of 10 reps: “When your max reaches it, the app suggests a heavier load.”',
+          caption: 'Eigene Übungen, mit Gewicht',
+          alt: 'Formular für eine eigene Übung: Wiederholungen oder Sekunden, beidseitig oder einseitig, „Mit Gewicht“ auf 10 kg (kg oder lb) – „Wähle ein Gewicht, das du 5- bis 10-mal mit sauberer Technik bewegen kannst. Dein Max gilt für dieses Gewicht.“ – und ein Kriterium von 10 Wdh.: „Erreicht dein Max diesen Wert, schlägt die App mehr Gewicht vor.“',
         },
       ],
     },
     install: {
-      eyebrow: '10 / Get QualiReps',
-      h2: 'Install.',
-      lead: 'Install free from your browser. Android, desktop and iOS run the same web app; after the first load it works offline, except for purchasing.',
+      eyebrow: '10 / QualiReps holen',
+      h2: 'Installieren.',
+      lead: 'Kostenlos aus dem Browser installieren. Android, Desktop und iOS nutzen dieselbe Web-App; nach dem ersten Laden funktioniert sie offline, nur der Kauf braucht eine Verbindung.',
     },
     forms: {
-      eyebrow: '11 / Form guides',
-      h2: 'Form guides.',
-      lead: 'One guide for every level of the bodyweight paths, and one for the kettlebell press: set-up, the rep, what to watch for. Free to read, here and in the app.',
+      eyebrow: '11 / Übungsanleitungen',
+      h2: 'Übungsanleitungen.',
+      lead: 'Eine Anleitung für jede Stufe der Körpergewichts-Progressionen und eine für den Kettlebell-Press: Ausgangsposition, die Wiederholung, worauf du achten solltest. Kostenlos lesbar, hier und in der App.',
       /** The count on each path card: " guide" after 1, " guides" otherwise. */
-      guideOne: ' guide',
-      guideMany: ' guides',
-      browseAll: 'Browse all form guides →',
+      guideOne: ' Anleitung',
+      guideMany: ' Anleitungen',
+      browseAll: 'Alle Übungsanleitungen ansehen →',
     },
     faq: {
-      eyebrow: '12 / Frequently asked',
-      h2: 'Questions.',
+      eyebrow: '12 / Häufige Fragen',
+      h2: 'Fragen.',
       /** `a` is HTML; `{price}` is the price element. */
       items: [
         {
-          q: 'Can I try it before paying?',
-          a: 'Yes. The free version runs on one active exercise, on any path, with every level of that path. Everything works on it: check sets, set sizes, rest, history, export and backup. To practice something else, archive it and start another.',
+          q: 'Kann ich die App vor dem Kauf ausprobieren?',
+          a: 'Ja. Die kostenlose Version umfasst eine aktive Übung, in einer beliebigen Progression, mit allen Stufen dieser Progression. Alles funktioniert damit: Kontrollsätze, berechnete Sätze, Pausen, Verlauf, Export und Backup. Willst du etwas anderes trainieren, archiviere sie und beginne eine andere.',
         },
         {
-          q: 'What does the purchase add?',
-          a: 'One exercise on every path at the same time, and as many exercises of your own as you want, with loads. {price} once: a lifetime license, no subscription, no ads.',
+          q: 'Was bringt der Kauf?',
+          a: 'Eine Übung in jeder Progression gleichzeitig und so viele eigene Übungen, wie du willst, mit Gewicht. {price} einmalig: eine unbefristete Lizenz, kein Abo, keine Werbung.',
         },
         {
-          q: 'How do I pay, and use my other devices?',
-          a: 'You pay once through Paddle, either from inside the app or <a href="/buy">on the web</a>. The license key is emailed to you, and in the app it is shown under Settings → License. On another device, tap “I have a license” or “Enter key →” and type the key. It is checked on the device; there is no account.',
+          q: 'Wie bezahle ich, und wie nutze ich meine anderen Geräte?',
+          a: 'Du zahlst einmal über Paddle, entweder in der App oder <a href="/buy">im Web</a>. Der Lizenzschlüssel kommt per E-Mail, und in der App steht er unter Einstellungen → Lizenz. Tippe auf einem anderen Gerät auf „Ich habe eine Lizenz“ oder „Schlüssel eingeben →“ und gib den Schlüssel ein. Er wird auf dem Gerät geprüft; ein Konto gibt es nicht.',
         },
         {
-          q: 'Does it work offline?',
-          a: 'Yes, after the first load. The app’s files are cached on your device, and your data is stored there too. Purchasing is the exception: it needs a connection.',
+          q: 'Funktioniert die App offline?',
+          a: 'Ja, nach dem ersten Laden. Die Dateien der App werden auf deinem Gerät zwischengespeichert, und deine Daten liegen ebenfalls dort. Nur der Kauf braucht eine Verbindung.',
         },
         {
-          q: 'What data leaves my device?',
-          a: 'In normal use, none. Your exercises, sets and maxes stay in your browser’s storage on the device. The app has no account, no ads, no analytics, no trackers and no third-party fonts. Buying is the one exception: the app loads Paddle’s checkout, where you type your email; our server then receives the Paddle transaction id, fetches your email from Paddle and sends you the license key through an email provider, Resend. This website is different from the app: it counts visits with GoatCounter, and some pages load Paddle’s script to show the price in your currency. See the <a href="/privacy">privacy policy</a>.',
+          q: 'Welche Daten verlassen mein Gerät?',
+          a: 'Bei normaler Nutzung keine. Deine Übungen, Sätze und Maxwerte bleiben im Speicher deines Browsers auf dem Gerät. Die App hat kein Konto, keine Werbung, keine Analyse, keine Tracker und keine Schriften von Dritten. Der Kauf ist die einzige Ausnahme: Die App lädt den Bezahlvorgang von Paddle, wo du deine E-Mail-Adresse eingibst; unser Server erhält dann die Transaktions-ID von Paddle, ruft deine E-Mail-Adresse bei Paddle ab und schickt dir den Lizenzschlüssel über einen E-Mail-Dienst, Resend. Diese Website ist etwas anderes als die App: Sie zählt Besuche mit GoatCounter, und einige Seiten laden das Skript von Paddle, um den Preis in deiner Währung anzuzeigen. Mehr dazu in der <a href="/privacy">Datenschutzerklärung</a>.',
         },
         {
-          q: 'What if I lose or replace my phone?',
-          a: 'Your data lives only on the device, so keep a backup. Settings → Data → “Export backup” writes a JSON file with everything, including your license key; the file is not encrypted, so keep it somewhere safe. “Import backup” on another device replaces that device’s data with the file’s. The app reminds you after 30 days without a backup.',
+          q: 'Was ist, wenn ich mein Handy verliere oder wechsle?',
+          a: 'Deine Daten liegen nur auf dem Gerät, also mach ein Backup. Einstellungen → Daten → „Backup exportieren“ schreibt eine JSON-Datei mit allem, auch mit deinem Lizenzschlüssel; die Datei ist nicht verschlüsselt, bewahre sie also sicher auf. „Backup importieren“ auf einem anderen Gerät ersetzt dessen Daten durch die aus der Datei. Nach 30 Tagen ohne Backup erinnert dich die App daran.',
         },
         {
-          q: 'Strength or muscle?',
-          a: 'Both, from the same exercise. Each set is given as a range: the low end, half your max, builds strength with short, crisp sets; the high end, your max minus 3, brings you closer to your max, where muscle grows. After each set you tap how many reps you had left, and the rest follows from it. Every set leaves a margin.',
+          q: 'Kraft oder Muskeln?',
+          a: 'Beides, aus derselben Übung. Jeder Satz wird als Bereich angegeben: Das untere Ende, die Hälfte deines Max, baut mit kurzen, sauberen Sätzen Kraft auf; das obere Ende, dein Max minus 3, bringt dich näher an dein Max, wo Muskeln wachsen. Nach jedem Satz tippst du an, wie viele Wiederholungen du noch geschafft hättest, und daraus ergibt sich die Pause. Jeder Satz lässt Reserve.',
         },
         {
-          q: 'Is this Greasing the Groove?',
-          a: 'It can be. Greasing the Groove means short sets spread through the day, well short of failure. QualiReps keeps the ledger for that: stay at the low end of the range, or below. It works just as well for sets done back to back in a session.',
+          q: 'Ist das Greasing the Groove?',
+          a: 'Das kann es sein. Greasing the Groove heißt: kurze Sätze, über den Tag verteilt, deutlich vor dem Muskelversagen. QualiReps führt das Tagebuch dafür: Bleib am unteren Ende des Bereichs oder darunter. Für Sätze direkt hintereinander in einer Trainingseinheit funktioniert es genauso gut.',
         },
       ],
     },
@@ -344,14 +345,14 @@ export const de = {
 
   /** How it works (src/views/HowItWorksPage.astro). */
   howItWorks: {
-    title: 'How it works — QualiReps',
+    title: 'So funktioniert’s: Sätze, Pausen, Max – QualiReps',
     description:
-      'How strength grows — nervous system first, then muscle — and the exact rules QualiReps uses: set size, reps left and rest, check sets and check holds, max tests, breaks.',
-    breadcrumb: 'How it works',
-    eyebrow: 'How it works',
-    h1: 'The rules, written down.',
-    lead: 'QualiReps follows the same rules every day, for every exercise. Here they are, in plain words.',
-    pricing: 'Pricing',
+      'Wie Kraft entsteht – erst im Nervensystem, dann im Muskel – und die genauen Regeln von QualiReps: Satzgröße, Wiederholungen in Reserve und Pause, Kontrollsatz und Kontrollhalten, Max-Tests, Trainingspausen.',
+    breadcrumb: 'So funktioniert’s',
+    eyebrow: 'So funktioniert’s',
+    h1: 'Die Regeln, schwarz auf weiß.',
+    lead: 'QualiReps folgt jeden Tag und bei jeder Übung denselben Regeln. Hier sind sie, in einfachen Worten.',
+    pricing: 'Preise',
     /**
      * Each rule: a heading and either explanatory prose (`paras`) or a list
      * (`items`). The texts are HTML, limited to <em> for the app's on-screen
@@ -359,94 +360,94 @@ export const de = {
      */
     rules: [
       {
-        h: 'How you get stronger',
+        h: 'Wie du stärker wirst',
         paras: [
-          'Strength grows first in your nervous system. To move, your brain recruits motor units — groups of muscle fibers that fire together. Training teaches it to recruit them faster and better: more fibers at once, firing at a higher rate, working together. That speed and quality of recruitment is where most of your early progress comes from, and it is why strength belongs to the movement you practice. It builds through clean, repeated sets.',
-          'Then the muscle follows. Asked again and again to work close to its limit, its fibers grow thicker — their number barely changes. This is hypertrophy, and it serves strength: bigger fibers give your nervous system more force to recruit. It comes more slowly, over months.',
-          'QualiReps trains both from the same exercise. The low end of each range keeps sets short and crisp, far from failure; the high end brings each set closer to your max, where muscle grows.',
+          'Kraft wächst zuerst in deinem Nervensystem. Damit du dich bewegst, rekrutiert dein Gehirn motorische Einheiten – Gruppen von Muskelfasern, die gemeinsam feuern. Training bringt ihm bei, sie schneller und besser zu rekrutieren: mehr Fasern auf einmal, mit höherer Frequenz, besser aufeinander abgestimmt. Aus dieser Geschwindigkeit und Qualität der Rekrutierung kommt der größte Teil deiner ersten Fortschritte, und darum gehört Kraft zu der Bewegung, die du übst. Sie entsteht durch saubere, wiederholte Sätze.',
+          'Dann zieht der Muskel nach. Wird er immer wieder nah an seiner Grenze gefordert, werden seine Fasern dicker – ihre Zahl ändert sich kaum. Das ist Hypertrophie, und sie dient der Kraft: Dickere Fasern geben deinem Nervensystem mehr Kraft, die es abrufen kann. Sie kommt langsamer, über Monate.',
+          'QualiReps trainiert beides mit derselben Übung. Das untere Ende jedes Bereichs hält die Sätze kurz und sauber, weit vom Muskelversagen entfernt; das obere Ende bringt jeden Satz näher an dein Max, wo Muskeln wachsen.',
         ],
         items: [],
       },
       {
-        h: 'Your max',
+        h: 'Dein Max',
         paras: [],
         items: [
-          'Every exercise starts from a max: your best clean reps, or your best clean seconds for a hold.',
-          'You set your max in one of four ways. A check set, the recommended one: as many clean reps as you can while keeping 2 in reserve; your max becomes those reps plus 2, higher or lower than before, with no 24-hour rest. A full test, to your last clean rep, followed by 24 hours of recovery. A test you have already done. Or an estimate, marked as such, which the app suggests confirming with a check set. When you start an exercise, pick a level or load where you can do 5 to 10 clean reps: that is where sets size best. A hold has its own check, the check hold, also recommended: hold until the first sign your position is slipping (hips sag, grip slips, or shaking changes your position), then stop; the time held becomes your max, marked estimated, with no 24-hour rest. Maxes under 3 reps, or under 10 seconds for a hold, use a full test: a check set needs room for at least one rep with 2 left.',
-          'Your max also rises when a set shows you can do more: the reps you did plus the reps you had left, marked estimated. Between full tests, your max can rise by up to 2 reps above your last full test, or above the max you started the level or load with; beyond that, the app asks for a full test. A check hold can raise the max of a hold by up to 15 % above that point (at least 5 seconds). Only a check set, a check hold or a test can lower it.',
+          'Jede Übung startet mit einem Max: deinen besten sauberen Wiederholungen, bei einer Halteübung deinen besten sauberen Sekunden.',
+          'Du legst dein Max auf eine von vier Arten fest. Ein Kontrollsatz, die empfohlene: so viele saubere Wiederholungen wie möglich, mit 2 in Reserve; dein Max ist dann diese Zahl plus 2, höher oder niedriger als vorher, ohne 24-Stunden-Erholung. Ein Max-Test bis zur letzten sauberen Wiederholung, danach 24 Stunden Erholung. Ein Test, den du schon gemacht hast. Oder eine Schätzung, als solche markiert; die App schlägt vor, sie mit einem Kontrollsatz zu bestätigen. Wenn du eine Übung beginnst, wähle eine Stufe oder ein Gewicht, bei dem du 5 bis 10 saubere Wiederholungen schaffst: Dort lassen sich die Sätze am besten bemessen. Eine Halteübung hat ihre eigene Kontrolle, das Kontrollhalten, ebenfalls empfohlen: Halte bis zum ersten Anzeichen, dass deine Position nachgibt (die Hüfte hängt durch, der Griff rutscht oder Zittern verändert deine Haltung), dann hör auf; die gehaltene Zeit wird dein Max, als geschätzt markiert, ohne 24-Stunden-Erholung. Unter 3 Wiederholungen, bei einer Halteübung unter 10 Sekunden, gilt ein Max-Test: Ein Kontrollsatz braucht Platz für mindestens eine Wiederholung mit 2 in Reserve.',
+          'Dein Max steigt auch, wenn ein Satz zeigt, dass du mehr schaffst: die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Zwischen zwei Max-Tests kann dein Max um höchstens 2 Wiederholungen über deinen letzten Max-Test steigen oder über das Max, mit dem du die Stufe oder das Gewicht begonnen hast; für mehr bittet die App um einen Max-Test. Ein Kontrollhalten kann das Max einer Halteübung um höchstens 15 % über diesen Wert anheben (mindestens 5 Sekunden). Senken können es nur ein Kontrollsatz, ein Kontrollhalten oder ein Test.',
         ],
       },
       {
-        h: 'The size of each set',
+        h: 'Die Größe jedes Satzes',
         paras: [],
         items: [
-          'Each next set is given as a range. Low end: half your max, rounded down. High end: your max minus 3, never below the low end. Every set leaves at least 2 reps in reserve.',
-          'With a max of 1 or 2, no full set is proposed: the app suggests an easier variation (or a lighter load), slow negatives, or holding the hardest position. Single reps, well spaced, remain possible.',
-          'Holds: half your max time, 30 seconds at most.',
-          'One-sided exercises are sized from your weaker side.',
+          'Jeder nächste Satz wird als Bereich angegeben. Unteres Ende: die Hälfte deines Max, abgerundet. Oberes Ende: dein Max minus 3, nie unter dem unteren Ende. Jeder Satz lässt mindestens 2 Wiederholungen in Reserve.',
+          'Bei einem Max von 1 oder 2 wird kein voller Satz vorgeschlagen: Die App schlägt eine leichtere Variante (oder weniger Gewicht) vor, langsame Negative oder das Halten der schwersten Position. Einzelne Wiederholungen mit viel Abstand bleiben möglich.',
+          'Halteübungen: die Hälfte deiner Max-Zeit, höchstens 30 Sekunden.',
+          'Einseitige Übungen werden aus deiner schwächeren Seite berechnet.',
         ],
       },
       {
-        h: 'Rest',
+        h: 'Pause',
         paras: [],
         items: [
-          'After each set, tap how many reps you had left: 0, 1, 2 or 3+. The exercise then rests 2 minutes with 4 or more left, 3 minutes with 2 or 3, 5 minutes with 1. With 3+, the app uses how far the set was below your max.',
-          '0 means a maximal effort: the exercise rests for 24 hours, and at or above your max it counts as a max test. Before saving a 0, the app asks you to confirm; 2 reps or more below your max, it asks whether it really was your limit, or whether you had 1 left.',
-          'A hold that reaches your max: the app asks whether it was a true max effort.',
-          'Rest is counted for each exercise on its own. The reserve buttons (or <em>Log set</em> for a hold) stay off until the exercise is <em>Fresh</em> again.',
+          'Tippe nach jedem Satz an, wie viele Wiederholungen du noch geschafft hättest: 0, 1, 2 oder 3+. Die Übung hat dann 2 Minuten Pause bei 4 oder mehr in Reserve, 3 Minuten bei 2 oder 3, 5 Minuten bei 1. Bei 3+ rechnet die App damit, wie weit der Satz unter deinem Max lag.',
+          '0 heißt Maximalversuch: Die Übung braucht 24 Stunden Erholung, und bei deinem Max oder darüber zählt der Satz als Max-Test. Bevor eine 0 gespeichert wird, lässt die App sie dich bestätigen; liegst du 2 Wiederholungen oder mehr unter deinem Max, fragt sie, ob das wirklich dein Limit war oder ob noch 1 gegangen wäre.',
+          'Eine Halteübung, die dein Max erreicht: Die App fragt, ob es wirklich ein Maximalversuch war.',
+          'Die Pause zählt für jede Übung einzeln. Die Reserve-Buttons (bei einer Halteübung <em>Satz eintragen</em>) bleiben gesperrt, bis die Übung wieder <em>Bereit</em> ist.',
         ],
       },
       {
-        h: 'Checks and tests',
+        h: 'Kontrollen und Tests',
         paras: [],
         items: [
-          'Before a full test, warm up: a few minutes of light movement, then 2 or 3 short sets building up, a short rest, then test.',
-          'A full test puts that exercise in <em>Recovery</em> for 24 hours. A check set does not, nor does a check hold: it rests 5 minutes, like a set with 1 left. Your other exercises are not affected.',
-          'A new full test at the same level waits 48 hours.',
-          'A check set, a check hold or an estimated max starts no recovery.',
-          'About every three weeks, or after a solid volume of work, the app suggests a check set to keep your max current, never sooner than a week after the last one (a check hold for a hold; a full test for small maxes).',
+          'Wärm dich vor einem Max-Test auf: ein paar Minuten leichte Bewegung, dann 2 oder 3 kurze, ansteigende Sätze, eine kurze Pause, dann der Test.',
+          'Ein Max-Test setzt die Übung für 24 Stunden in die <em>Test-Erholung</em>. Ein Kontrollsatz tut das nicht, ein Kontrollhalten auch nicht: Danach kommen 5 Minuten Pause, wie nach einem Satz mit 1 in Reserve. Deine anderen Übungen sind nicht betroffen.',
+          'Ein neuer Max-Test auf derselben Stufe ist erst nach 48 Stunden möglich.',
+          'Ein Kontrollsatz, ein Kontrollhalten oder ein geschätztes Max löst keine Erholung aus.',
+          'Etwa alle drei Wochen oder nach einer ordentlichen Trainingsmenge schlägt die App einen Kontrollsatz vor, damit dein Max aktuell bleibt, nie früher als eine Woche nach dem letzten (bei einer Halteübung ein Kontrollhalten, bei kleinem Max einen Max-Test).',
         ],
       },
       {
-        h: 'After a break',
+        h: 'Nach einer Trainingspause',
         paras: [],
         items: [
-          'After 2 weeks without a set on an exercise, its sets are sized from 90% of your max, and from 80% after 4 weeks, until you record a new max.',
-          'After 4 weeks, a check set is recommended (a check hold for a hold; a full test for small maxes). Nothing is blocked.',
+          'Nach 2 Wochen ohne Satz bei einer Übung werden ihre Sätze aus 90 % deines Max berechnet, nach 4 Wochen aus 80 %, bis du ein neues Max einträgst.',
+          'Nach 4 Wochen wird ein Kontrollsatz empfohlen (bei einer Halteübung ein Kontrollhalten, bei kleinem Max ein Max-Test). Nichts wird gesperrt.',
         ],
       },
       {
-        h: 'Levels and loads',
+        h: 'Stufen und Gewichte',
         paras: [],
         items: [
-          'Each level of a bodyweight path has a passage criterion. When your max reaches it, the app says so and offers <em>Change level</em>.',
-          'Your own exercises with a load have a criterion you set: 10 reps by default. The kettlebell press uses 12, because bells go up in large steps. When your max reaches the criterion, the app suggests a heavier load.',
-          'Changing level or load means setting a new max, with a check set if you like (a check hold when the new level is a hold). If a heavier load would bring your max below 5, the app says so and suggests a smaller step, except for kettlebells, which go up in large steps.',
+          'Jede Stufe einer Körpergewichts-Progression hat ein Kriterium für den Aufstieg. Erreicht dein Max es, sagt die App das und bietet <em>Stufe wechseln</em> an.',
+          'Deine eigenen Übungen mit Gewicht haben ein Kriterium, das du festlegst: standardmäßig 10 Wiederholungen. Der Kettlebell-Press nutzt 12, weil Kettlebells in großen Schritten schwerer werden. Erreicht dein Max das Kriterium, schlägt die App mehr Gewicht vor.',
+          'Wechselst du Stufe oder Gewicht, legst du ein neues Max fest, auf Wunsch mit einem Kontrollsatz (mit einem Kontrollhalten, wenn die neue Stufe eine Halteübung ist). Würde dein Max mit einem schwereren Gewicht unter 5 fallen, sagt die App das und schlägt einen kleineren Schritt vor, außer bei Kettlebells, die in großen Schritten schwerer werden.',
         ],
       },
       {
-        h: 'Sets logged later',
+        h: 'Später eingetragene Sätze',
         paras: [],
         items: [
-          '<em>Log a past set</em> records a set you forgot. It counts in your volume and is never refused: not during rest, not during recovery, not on a rest day.',
-          'A past set cannot be dated in the future, or before your last check set, check hold or max test.',
+          'Mit <em>Satz nachtragen</em> speicherst du einen Satz, den du vergessen hast. Er zählt zu deiner Trainingsmenge und wird nie abgelehnt: nicht in der Pause, nicht in der Erholung, nicht an einem Ruhetag.',
+          'Ein nachgetragener Satz kann nicht in der Zukunft liegen und nicht vor deinem letzten Kontrollsatz, Kontrollhalten oder Max-Test.',
         ],
       },
       {
-        h: 'Rest days',
+        h: 'Ruhetage',
         paras: [],
         items: [
-          'Under Settings → <em>Active days</em>, you choose the days you train. Sunday is off by default.',
-          'On a rest day, no set can be logged live. Past sets can still be added.',
+          'Unter Einstellungen → <em>Trainingstage</em> wählst du die Tage, an denen du trainierst. Sonntag ist standardmäßig frei.',
+          'An einem Ruhetag lässt sich kein Satz live eintragen. Nachtragen geht weiterhin.',
         ],
       },
       {
-        h: 'What the app does not do',
+        h: 'Was die App nicht tut',
         paras: [],
         items: [
-          'No program. No imposed goal. No automatic move to the next level or the next load.',
-          'It never asks you to go to failure. Why stop short of failure? See <a href="/science/training-to-failure">what the research says</a>.',
-          'The app shows when the next set is safe. What you train stays your decision.',
+          'Kein Programm. Kein vorgegebenes Ziel. Kein automatischer Wechsel zur nächsten Stufe oder zum nächsten Gewicht.',
+          'Sie verlangt nie Training bis zum Muskelversagen. Warum vorher aufhören? Lies, <a href="/science/training-to-failure">was die Forschung sagt</a>.',
+          'Die App zeigt, wann der nächste Satz sicher ist. Was du trainierst, entscheidest du.',
         ],
       },
     ],
@@ -454,186 +455,187 @@ export const de = {
 
   /** Pricing (src/views/PricingPage.astro). */
   pricing: {
-    title: 'Pricing — QualiReps',
+    title: 'Preise – QualiReps',
     description:
-      'One exercise free, with every level of its path. 9,99 € once adds one exercise on every path at the same time, unlimited exercises of your own and loads in kg or lb. Paid through Paddle; no subscription, no ads.',
-    eyebrow: 'Pricing',
+      'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für 9,99 € einmalig kommen dazu: eine Übung in jeder Progression gleichzeitig, unbegrenzt viele eigene Übungen und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
+    eyebrow: 'Preise',
     /** HTML: `{price}` is the price element. */
-    h1Html: 'One exercise free. Every path for {price}.',
-    lead: 'Install free from your browser and use the whole ledger on one exercise, for as long as you like. Pay once for one exercise on every path and as many exercises of your own as you want, with loads. No subscription.',
-    freeLabel: 'Free',
-    freeH: 'Free',
+    h1Html: 'Eine Übung kostenlos. Alle Progressionen für {price}.',
+    lead: 'Installiere die App kostenlos aus dem Browser und nutze das ganze Trainingstagebuch mit einer Übung, so lange du willst. Zahl einmal für eine Übung in jeder Progression und so viele eigene Übungen, wie du willst, mit Gewicht. Kein Abo.',
+    freeLabel: 'Kostenlos',
+    freeH: 'Kostenlos',
     freeAmount: '0 €',
-    freeSub: 'The ledger, on one exercise.',
+    freeSub: 'Das Trainingstagebuch, für eine Übung.',
     /** HTML: `{app}` is the link to the web app. */
-    freeFootHtml: 'Install from {app} on any platform.',
-    paidLabel: 'Lifetime',
-    paidH: 'Lifetime',
-    paidPeriod: 'one-time',
-    paidSub: 'Every path, your own exercises.',
-    ctaInstall: 'Install free — unlock in the app',
+    freeFootHtml: 'Installiere sie über {app}, auf jeder Plattform.',
+    paidLabel: 'Unbefristet',
+    paidH: 'Unbefristet',
+    paidPeriod: 'einmalig',
+    paidSub: 'Alle Progressionen, eigene Übungen.',
+    ctaInstall: 'Kostenlos installieren',
     reassure:
-      "Install free, then buy from inside the app when you're ready. That device activates on its own; there is no key to copy there.",
+      'Installiere kostenlos und kaufe in der App, wenn du so weit bist. Das Gerät wird dann von selbst freigeschaltet; dort musst du keinen Schlüssel kopieren.',
     /** HTML: the link to /buy. */
-    buyNowHtml: 'Buying before you install? <a href="/buy">Buy now</a> — we\'ll email your license key.',
-    checkoutAtLaunch: 'Checkout opens at launch',
-    faqLabel: 'Pricing questions',
-    faqTitle: 'Questions',
+    buyNowHtml: 'Kaufen, bevor du installierst? <a href="/buy">Jetzt kaufen</a> – wir schicken dir den Lizenzschlüssel per E-Mail.',
+    checkoutAtLaunch: 'Kauf ab dem Start möglich',
+    faqLabel: 'Fragen zum Preis',
+    faqTitle: 'Fragen',
     /** `a` is HTML. */
     faq: [
       {
-        q: 'How does the purchase work?',
-        a: 'Open QualiReps, tap “Get QualiReps” and pay once through Paddle. The app then fetches your license key and activates on that device. The key is also emailed to you, and in the app it is shown under Settings → License. You can also <a href="/buy">buy on the web</a> first; the key arrives by email.',
+        q: 'Wie läuft der Kauf ab?',
+        a: 'Öffne QualiReps, tippe auf „QualiReps kaufen“ und zahle einmal über Paddle. Die App holt dann deinen Lizenzschlüssel und schaltet sich auf diesem Gerät frei. Den Schlüssel bekommst du auch per E-Mail, und in der App steht er unter Einstellungen → Lizenz. Du kannst auch zuerst <a href="/buy">im Web kaufen</a>; der Schlüssel kommt dann per E-Mail.',
       },
       {
-        q: 'Is there a limit on the number of exercises?',
-        a: 'With a license: one exercise on every path at the same time, and as many exercises of your own as you want, with loads in kg or lb. The free version keeps one active exercise; archive it to start another.',
+        q: 'Ist die Zahl der Übungen begrenzt?',
+        a: 'Mit Lizenz: eine Übung in jeder Progression gleichzeitig und so viele eigene Übungen, wie du willst, mit Gewicht in kg oder lb. Die kostenlose Version hat eine aktive Übung; archiviere sie, um eine andere zu beginnen.',
       },
       {
-        q: 'Does one license cover all my devices?',
-        a: 'Yes. The same key works on Android, iOS and desktop: enter it wherever you install QualiReps. It is checked on the device.',
+        q: 'Gilt eine Lizenz für alle meine Geräte?',
+        a: 'Ja. Derselbe Schlüssel funktioniert auf Android, iOS und Desktop: Gib ihn überall ein, wo du QualiReps installierst. Er wird auf dem Gerät geprüft.',
       },
       {
-        q: 'Do I need an account?',
-        a: 'No. No sign-up, no email, no password. The license key is the only credential: keep it, and enter it again if you reinstall.',
+        q: 'Brauche ich ein Konto?',
+        a: 'Nein. Keine Registrierung, keine E-Mail, kein Passwort. Der Lizenzschlüssel ist der einzige Nachweis: Bewahre ihn auf und gib ihn nach einer Neuinstallation wieder ein.',
       },
       {
-        q: "What's your refund policy?",
-        a: 'It is set out in the <a href="/refund">Refund Policy</a>.',
+        q: 'Wie ist die Erstattung geregelt?',
+        a: 'Das steht in der <a href="/refund">Erstattungsrichtlinie</a>.',
       },
     ],
   },
 
   /** Buy (src/views/BuyPage.astro). */
   buy: {
-    title: 'Buy QualiReps — lifetime license',
+    title: 'QualiReps kaufen – unbefristete Lizenz',
     description:
-      'One-time 9,99 € purchase: a lifetime license, no subscription, no ads. Delivered as a license key by email and on the success page.',
-    eyebrow: 'Checkout',
-    h1: 'QualiReps — lifetime license',
+      'Einmalkauf für 9,99 €: eine unbefristete Lizenz, kein Abo, keine Werbung. Du bekommst einen Lizenzschlüssel per E-Mail und auf der Bestätigungsseite.',
+    eyebrow: 'Bezahlen',
+    h1: 'QualiReps – unbefristete Lizenz',
     /** HTML: `{price}` is the price element. */
     leadHtml:
-      'One purchase, {price}. Lifetime access, no subscription, no ads. After payment you receive a license key — by email and on the next screen. Enter it in the app to unlock the paid version.',
+      'Ein Kauf, {price}. Unbefristeter Zugang, kein Abo, keine Werbung. Nach der Zahlung bekommst du einen Lizenzschlüssel – per E-Mail und auf der nächsten Seite. Gib ihn in der App ein, um die Vollversion freizuschalten.',
     /** HTML: `{price}` is the price element. */
-    buttonHtml: 'Buy QualiReps — {price}',
-    error: 'Checkout could not start. Reload the page, or contact support@qualireps.app.',
+    buttonHtml: 'QualiReps kaufen – {price}',
+    error: 'Der Bezahlvorgang konnte nicht starten. Lade die Seite neu oder schreib an support@qualireps.app.',
     /** HTML: links to the legal pages. */
     fineHtml:
-      'Payment is processed by Paddle, our merchant of record. By purchasing you agree to the <a href="/terms">Terms</a>. See also <a href="/privacy">Privacy</a> and <a href="/refund">Refund Policy</a>.',
+      'Die Zahlung wickelt Paddle ab, als Verkäufer im eigenen Namen (Merchant of Record). Mit dem Kauf stimmst du den <a href="/terms">Nutzungsbedingungen</a> zu. Siehe auch <a href="/privacy">Datenschutzerklärung</a> und <a href="/refund">Erstattungsrichtlinie</a>.',
   },
 
   /** Thanks (src/views/ThanksPage.astro). */
   thanks: {
-    title: 'Thank you — QualiReps',
-    description: 'Your QualiReps purchase is complete. Your license key.',
-    eyebrow: 'Purchase complete',
-    h1: 'Thank you.',
-    lead: 'Your license key is below. It has also been sent to your email.',
-    loading: 'Retrieving your license key…',
-    keyLabel: 'License key',
-    copy: 'Copy',
-    copied: 'Copied',
+    title: 'Danke – QualiReps',
+    description: 'Dein Kauf von QualiReps ist abgeschlossen. Dein Lizenzschlüssel.',
+    eyebrow: 'Kauf abgeschlossen',
+    h1: 'Danke.',
+    lead: 'Dein Lizenzschlüssel steht unten. Wir haben ihn dir auch per E-Mail geschickt.',
+    loading: 'Dein Lizenzschlüssel wird abgerufen …',
+    keyLabel: 'Lizenzschlüssel',
+    copy: 'Kopieren',
+    copied: 'Kopiert',
     /** HTML: `{app}` is the link to the web app. */
-    keyNoteHtml: 'Open {app} and enter it: Settings → License. One license covers Android, iOS, and desktop.',
+    keyNoteHtml: 'Öffne {app} und gib ihn ein: Einstellungen → Lizenz. Eine Lizenz gilt für Android, iOS und Desktop.',
     error:
-      "We couldn't retrieve your key automatically. It has been emailed to you. If it doesn't arrive within a few minutes, contact support@qualireps.app.",
+      'Wir konnten deinen Schlüssel nicht automatisch abrufen. Er wurde dir per E-Mail geschickt. Kommt er nicht innerhalb weniger Minuten an, schreib an support@qualireps.app.',
     /** HTML: the link to the refund policy. */
-    fineHtml: 'Payment processed by Paddle. See the <a href="/refund">Refund Policy</a>.',
+    fineHtml: 'Die Zahlung wickelt Paddle ab. Siehe die <a href="/refund">Erstattungsrichtlinie</a>.',
   },
 
   /** The form guides: index, guide pages, cards (src/lib/content.ts names). */
   forms: {
     /** Path names, in the order of coach-content/index.md. */
     chains: {
-      push: 'Push-up path',
-      pull: 'Pull-up path',
-      squat: 'Squat path',
-      kb_press_path: 'Kettlebell press',
+      push: 'Liegestütz-Progression',
+      pull: 'Klimmzug-Progression',
+      squat: 'Kniebeugen-Progression',
+      kb_press_path: 'Kettlebell-Press',
     },
     /** Name of the group of a guide with no path (none today). */
-    otherChain: 'Other',
-    breadcrumb: 'Forms',
+    otherChain: 'Sonstige',
+    breadcrumb: 'Übungsanleitungen',
     index: {
-      title: 'Perfect form guides — QualiReps',
+      title: 'Übungsanleitungen für Calisthenics und Kettlebell – QualiReps',
       /** `{bodyweight}` = number of bodyweight levels. */
       description:
-        'Free perfect form guides for QualiReps: one for each of the {bodyweight} levels of the bodyweight paths, and one for the kettlebell press, at the load you choose.',
-      h1: 'Perfect form guides',
+        'Kostenlose Übungsanleitungen von QualiReps: eine für jede der {bodyweight} Stufen der Körpergewichts-Progressionen und eine für den Kettlebell-Press, mit dem Gewicht deiner Wahl.',
+      /** Soft hyphen (U+00AD): the word is wider than a 360 px screen at h1 size. */
+      h1: 'Übungs­anleitungen',
       /** `{total}` = number of guides, `{bodyweight}` = number of bodyweight levels. */
       intro:
-        '{total} perfect form guides: one for each of the {bodyweight} levels of the bodyweight paths, and one for the kettlebell press, at the load you choose. They are free to read, here and in the app.',
+        '{total} Übungsanleitungen: eine für jede der {bodyweight} Stufen der Körpergewichts-Progressionen und eine für den Kettlebell-Press, mit dem Gewicht deiner Wahl. Du kannst sie kostenlos lesen, hier und in der App.',
       safety:
-        'Practice safely. Consult a qualified professional if you have any doubt about whether a movement is appropriate for you.',
+        'Trainiere sicher. Frag eine qualifizierte Fachperson, wenn du unsicher bist, ob eine Bewegung für dich geeignet ist.',
     },
     /** The level badge on a guide card: `{n}` = level number. */
-    levelBadge: 'L{n}',
+    levelBadge: 'Stufe {n}',
     guide: {
       /** `{name}` = the exercise name. */
-      title: '{name} — perfect form guide | QualiReps',
+      title: '{name} – Übungsanleitung | QualiReps',
       /** Fallback meta description: `{name}`, `{chain}`. */
       descriptionFallback:
-        '{name} — a perfect form guide from the QualiReps {chain}: the movement, the setup, the sensations, the common errors.',
-      breadcrumbLabel: 'Breadcrumb',
-      levelNavLabel: 'Level navigation',
-      previous: '← Previous level',
-      next: 'Next level →',
-      ctaLead: 'Get QualiReps and put this guide to work.',
+        '{name} – Übungsanleitung von QualiReps ({chain}): die Bewegung, die Ausgangsposition, was du spürst, häufige Fehler.',
+      breadcrumbLabel: 'Navigationspfad',
+      levelNavLabel: 'Navigation zwischen den Stufen',
+      previous: '← Vorherige Stufe',
+      next: 'Nächste Stufe →',
+      ctaLead: 'Hol dir QualiReps und setz diese Anleitung in die Praxis um.',
       /** HTML: `{price}` is the price element; the link goes to /pricing. */
       ctaAltHtml:
-        'Installs from your browser on Android, iOS, and desktop. One exercise free; <a href="/pricing">{price} once</a> adds one exercise on every path and your own exercises, with loads.',
+        'Installation über den Browser auf Android, iOS und Desktop. Eine Übung kostenlos; <a href="/pricing">{price} einmalig</a> bringt eine Übung in jeder Progression und deine eigenen Übungen, mit Gewicht.',
       /** Label before the English name of a translated guide (screen readers). */
-      nameEnLabel: 'English name:',
+      nameEnLabel: 'Englischer Name:',
     },
   },
 
-  /** Legal pages: titles and descriptions (the texts are the repo-root .md files). */
+  /** Legal pages: titles and descriptions (the texts are the repo-root .md files). Sie-Form, like the legal texts. */
   legal: {
     terms: {
-      title: 'Terms of Service — QualiReps',
+      title: 'Nutzungsbedingungen – QualiReps',
       description:
-        'The terms governing use of QualiReps: a strength training ledger. It is a tool, not coaching, medical advice, or a prescription. Purchases on this website and on Google Play.',
+        'Die Bedingungen für die Nutzung von QualiReps, einem Trainingstagebuch fürs Krafttraining. Ein Werkzeug – kein Coaching, keine medizinische Beratung, keine Verordnung. Käufe auf dieser Website und bei Google Play.',
     },
     privacy: {
-      title: 'Privacy Policy — QualiReps',
+      title: 'Datenschutzerklärung – QualiReps',
       description:
-        'QualiReps has no account and collects no data about you: your practice data stays on your device. Purchases on this website and on Google Play, reminders, Android backup.',
+        'QualiReps hat kein Konto und erhebt keine Daten über Sie: Ihre Trainingsdaten bleiben auf Ihrem Gerät. Käufe auf dieser Website und bei Google Play, Erinnerungen, Android-Backup.',
     },
     refund: {
-      title: 'Refund Policy — QualiReps',
+      title: 'Erstattungsrichtlinie – QualiReps',
       description:
-        'Purchases on this website are processed by Paddle as merchant of record. You can withdraw within 14 days of purchase, without giving a reason, for a full refund.',
+        'Käufe auf dieser Website wickelt Paddle als Verkäufer im eigenen Namen (Merchant of Record) ab. Sie können innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen widerrufen und erhalten den vollen Betrag zurück.',
     },
     androidRefund: {
-      title: 'Refund Policy for Google Play — QualiReps',
+      title: 'Erstattungsrichtlinie für Google Play – QualiReps',
       description:
-        'Purchases in the Android app go through Google Play: ask Google Play within 48 hours, then write to us. The EU right of withdrawal for digital content, explained.',
+        'Käufe in der Android-App laufen über Google Play: Wenden Sie sich innerhalb von 48 Stunden an Google Play, danach an uns. Das EU-Widerrufsrecht für digitale Inhalte, erklärt.',
     },
     notice: {
-      title: 'Legal Notice — QualiReps',
+      title: 'Impressum – QualiReps',
       description:
-        'Publisher, publication director and hosting provider of qualireps.app and the QualiReps application.',
+        'Herausgeber, Verantwortlicher für die Veröffentlichung und Hosting-Anbieter von qualireps.app und der Anwendung QualiReps.',
     },
     /** Label of the list of the other language versions. */
-    otherVersionsLabel: 'Other languages',
+    otherVersionsLabel: 'Andere Sprachen',
   },
 
   /** The license e-mail (src/server/email.ts). Plain text. */
   email: {
-    subject: 'Your QualiReps license key',
+    subject: 'Dein Lizenzschlüssel für QualiReps',
     /** The lines of the body; `{key}` is the license key, `{refundUrl}` the refund page. */
     lines: [
-      'Thank you for purchasing QualiReps.',
+      'Danke, dass du QualiReps gekauft hast.',
       '',
-      'Your license key:',
+      'Dein Lizenzschlüssel:',
       '',
       '{key}',
       '',
-      'Enter it in the app: Settings → License.',
+      'Gib ihn in der App ein: Einstellungen → Lizenz.',
       '',
-      'One license covers every platform — Android, iOS, and desktop. Keep this',
-      'email; re-enter the key if you reinstall.',
+      'Eine Lizenz gilt für alle Plattformen – Android, iOS und Desktop. Bewahre',
+      'diese E-Mail auf; gib den Schlüssel nach einer Neuinstallation wieder ein.',
       '',
-      'Refund policy: {refundUrl}',
+      'Erstattungsrichtlinie: {refundUrl}',
     ],
   },
 } satisfies Dict;
