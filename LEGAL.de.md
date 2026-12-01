@@ -4,7 +4,7 @@ Zuletzt aktualisiert: 16. November 2026
 
 ## Sprache dieses Impressums
 
-<!-- PROPOSED CLAUSE — to be validated by a lawyer before publication (lot i18n 2, 2026-11-30) -->
+<!-- Language clause validated by Olivier on 2026-12-01; lawyer review may follow -->
 Dieses Impressum wird auf Englisch und auf Französisch veröffentlicht. Beide Fassungen sind gleichwertig. Diese deutsche Fassung ist eine Übersetzung, die Ihnen zur Erleichterung bereitgestellt wird. Weicht sie von diesen Fassungen ab oder ist eine Stelle unklar, gilt die für Sie als Verbraucher günstigste Auslegung.
 
 ## Herausgeber

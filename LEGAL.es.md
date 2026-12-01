@@ -4,7 +4,7 @@
 
 ## Idioma de este aviso
 
-<!-- PROPOSED CLAUSE — to be validated by a lawyer before publication (lot i18n 2, 2026-11-30) -->
+<!-- Language clause validated by Olivier on 2026-12-01; lawyer review may follow -->
 Este aviso se publica en inglés y en francés. Ambas versiones tienen el mismo valor. Esta versión en español es una traducción que se le ofrece por comodidad. Si difiere de dichas versiones, o si un pasaje no está claro, prevalece la interpretación más favorable para usted como consumidor.
 
 ## Editor
