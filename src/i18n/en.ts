@@ -412,7 +412,7 @@ export const en = {
         paras: [],
         items: [
           'Before a full test, warm up: a few minutes of light movement, then 2 or 3 short sets building up, a short rest, then test.',
-          'A full test puts that exercise in <em>Recovery</em> for 24 hours. A check set does not, nor does a check hold: it rests 5 minutes, like a set with 1 left. Your other exercises are not affected.',
+          'A full test puts that exercise in <em>Recovery</em> for 24 hours. A check set and a check hold do not: after a check set the exercise rests 3 minutes, like a set with 2 left; after a check hold, 5 minutes, like a set with 1 left. Your other exercises are not affected.',
           'A new full test at the same level waits 48 hours.',
           'A check set, a check hold or an estimated max starts no recovery.',
           'About every three weeks, or after a solid volume of work, the app suggests a check set to keep your max current, never sooner than a week after the last one (a check hold for a hold; a full test for small maxes).',

@@ -404,7 +404,7 @@ export const es = {
         paras: [],
         items: [
           'Antes de un test completo, calienta: unos minutos de movimiento suave, luego 2 o 3 series cortas de dificultad creciente, un descanso corto y el test.',
-          'Un test completo pone ese ejercicio en <em>Recuperación del test</em> durante 24 horas. Una serie de control no, ni tampoco un isométrico de control: descansa 5 minutos, como una serie con 1 en reserva. Tus otros ejercicios no se ven afectados.',
+          'Un test completo pone ese ejercicio en <em>Recuperación del test</em> durante 24 horas. Una serie de control o un isométrico de control no: tras una serie de control, el ejercicio descansa 3 minutos, como tras una serie con 2 en reserva; tras un isométrico de control, 5 minutos, como con 1 en reserva. Tus otros ejercicios no se ven afectados.',
           'Un nuevo test completo en el mismo nivel espera 48 horas.',
           'Una serie de control, un isométrico de control o un máximo estimado no inician ninguna recuperación.',
           'Más o menos cada tres semanas, o tras un buen volumen de trabajo, la app te sugiere una serie de control para mantener tu máximo al día, nunca antes de una semana después de la anterior (un isométrico de control en un isométrico; un test completo con un máximo pequeño).',

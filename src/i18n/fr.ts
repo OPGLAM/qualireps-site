@@ -404,7 +404,7 @@ export const fr = {
         paras: [],
         items: [
           'Avant un test complet, échauffe-toi : quelques minutes de mouvements légers, puis 2 ou 3 séries courtes de plus en plus dures, un court repos, puis le test.',
-          'Un test complet met l’exercice en <em>Récupération après test</em> pendant 24 heures. Une série de contrôle, non. Une tenue de contrôle non plus : elle est suivie de 5 minutes de repos, comme une série avec 1 en réserve. Tes autres exercices ne sont pas concernés.',
+          'Un test complet met l’exercice en <em>Récupération après test</em> pendant 24 heures. Une série de contrôle ou une tenue de contrôle, non : après une série de contrôle, l’exercice récupère 3 minutes, comme après une série avec 2 en réserve ; après une tenue de contrôle, 5 minutes, comme avec 1 en réserve. Tes autres exercices ne sont pas concernés.',
           'Pour refaire un test complet au même niveau, il faut attendre 48 heures.',
           'Une série de contrôle, une tenue de contrôle ou un max estimé n’entraîne aucune récupération.',
           'Environ toutes les trois semaines, ou après un bon volume de travail, l’app te propose une série de contrôle pour garder ton max à jour, jamais moins d’une semaine après la précédente (une tenue de contrôle pour une tenue ; un test complet pour les petits max).',
