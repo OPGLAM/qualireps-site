@@ -44,7 +44,7 @@ export const es: ScienceContent = {
       heading: 'Fatiga y recuperación',
       blocks: [
         {
-          p: 'El fallo tiene un precio que las tablas de resultados no muestran: la recuperación. En un estudio de 2017 con personas entrenadas, las series al fallo retrasaron la recuperación hasta 24 a 48 horas en comparación con detenerse antes, incluso con el mismo trabajo total ([[Morán-Navarro et al. 2017]]). En un estudio de 2016, tres series de ocho repeticiones al fallo seguían reduciendo la altura de salto 48 horas después, mientras que tras tres series de cuatro con la misma carga la recuperación se completó en seis horas ([[González-Badillo et al. 2016]]).',
+          p: 'El fallo tiene un precio que las tablas de resultados no muestran: la recuperación. En un estudio de 2017 con personas entrenadas, las series al fallo retrasaron la recuperación hasta 24–48 horas más que detenerse antes, incluso con el mismo trabajo total ([[Morán-Navarro et al. 2017]]). En un estudio de 2016, tres series de ocho repeticiones al fallo seguían reduciendo la altura de salto 48 horas después, mientras que tras tres series de cuatro con la misma carga la recuperación se completó en seis horas ([[González-Badillo et al. 2016]]).',
         },
         { p: 'Recuperarte más rápido importa si quieres practicar un movimiento a menudo.' },
       ],
@@ -83,7 +83,7 @@ export const es: ScienceContent = {
           ul: [
             'Cada serie se calcula a partir de tu máximo y se queda al menos dos repeticiones por debajo.',
             'Después de cada serie, anotas cuántas repeticiones te quedaban: 0, 1, 2 o 3+. Cuanto más dura fue, más largo el descanso: 2, 3 o 5 minutos.',
-            'Para actualizar tu máximo sin llegar al fallo, una serie de control se detiene con dos repeticiones en reserva, y un isométrico de control se detiene a la primera señal de que tu posición cede. En ninguno de los dos casos hace falta descansar 24 horas.',
+            'Para actualizar tu máximo sin llegar al fallo, una serie de control se detiene con dos repeticiones en reserva, y un isométrico de control se detiene a la primera señal de que pierdes la posición. En ninguno de los dos casos hace falta descansar 24 horas.',
             'Un test de máximo, o cualquier serie sin nada en reserva, va seguido de 24 horas de descanso para ese ejercicio. Tus otros ejercicios no se ven afectados.',
             'Si tu objetivo principal es la masa muscular, apunta a la parte alta de cada rango: acerca las series a tu máximo, siempre con margen.',
           ],

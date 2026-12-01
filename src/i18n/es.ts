@@ -38,7 +38,7 @@ export const es = {
       science: 'Ciencia',
       pricing: 'Precios',
       privacy: 'Privacidad',
-      terms: 'Términos',
+      terms: 'Términos de uso',
       refund: 'Reembolso',
       legal: 'Aviso legal',
       contact: 'Contacto',
@@ -69,7 +69,7 @@ export const es = {
     free: [
       'Un ejercicio activo, en cualquier progresión, con todos los niveles de esa progresión',
       'Archívalo y empieza otro cuando quieras',
-      'Series de control, tamaño de las series, descanso, historial, exportación y copia de seguridad',
+      'Series de control, cálculo de las series, descanso, historial, exportación y copia de seguridad',
       'Todas las guías técnicas',
     ],
     paid: [
@@ -114,7 +114,7 @@ export const es = {
       title: 'iOS',
       steps: [
         'Abre {host} en Safari. (Si la página se abrió dentro de otra app, como Reddit, Instagram o el correo, toca ⋯ o el icono de Safari y luego «Abrir en Safari».)',
-        'Toca el botón Compartir, el cuadrado con una flecha hacia arriba. (Abajo de la pantalla en el iPhone, arriba en el iPad.)',
+        'Toca el botón Compartir, el cuadrado con una flecha hacia arriba. (En la parte inferior de la pantalla en el iPhone; en la superior, en el iPad.)',
         'Desplázate hacia abajo y toca «Añadir a pantalla de inicio».',
         'Toca «Añadir» en la esquina superior derecha.',
       ],
@@ -142,7 +142,7 @@ export const es = {
       note: 'Sin programa que seguir ni sesiones que planificar. Ábrela, mira qué está disponible y haz tu serie.',
       howItWorks: 'Cómo funciona',
       priceLeadIn: 'Licencia de por vida —',
-      priceTerms: '· pagas una vez, como un libro. Sin cuenta, sin anuncios, sin suscripción.',
+      priceTerms: '· pagas una vez, como cuando compras un libro. Sin cuenta, sin anuncios, sin suscripción.',
       metaTrainK: 'Entrena',
       metaTrainV: 'Progresiones con peso corporal · Kettlebell · Tus propios ejercicios',
       metaPlatformK: 'Plataforma',
@@ -151,7 +151,7 @@ export const es = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Un ejercicio gratis · {price}, pago único',
       shotAlt:
-        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press estricto con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), una zancada estática en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow en descanso (Espera 2 min) y una dominada estricta en recuperación de 24 h.',
+        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press estricto con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), una zancada estática en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow que está descansando («Descanso 2 min») y una dominada estricta en recuperación del test («Recup. 24 h»).',
     },
     ledger: {
       eyebrow: '01 / El diario',
@@ -159,7 +159,7 @@ export const es = {
       paras: [
         'Tu máximo en cada ejercicio y la fecha en que lo estableciste. Cada serie que registras, con sus repeticiones o segundos, su carga y su hora, incluidas las que olvidaste registrar y añades después. Cada máximo que estableces, en cada nivel y con cada carga. Historial por ejercicio y por día, una curva de tus máximos, exportación CSV y un archivo de copia de seguridad completo.',
         'Es un cuaderno que hace las cuentas. Nada sale de tu teléfono.',
-        'La báscula y el espejo cambian despacio, y no siempre en la buena dirección. Cuando todo parece estancado, tu diario muestra lo que sí ha avanzado: un máximo más alto, un nivel más difícil, más carga.',
+        'La báscula y el espejo cambian despacio, y no siempre en el sentido que quieres. Cuando todo parece estancado, tu diario muestra lo que sí ha avanzado: un máximo más alto, un nivel más difícil, más carga.',
       ],
     },
     method: {
@@ -195,7 +195,7 @@ export const es = {
       studies: [
         {
           textHtml:
-            '<strong>La fuerza de las primeras semanas viene sobre todo del sistema nervioso</strong>: tras cuatro semanas de entrenamiento, las unidades motoras se activaban más rápido, unos 3 impulsos por segundo más.',
+            '<strong>La fuerza de las primeras semanas viene sobre todo del sistema nervioso</strong>: tras cuatro semanas de entrenamiento, las unidades motoras se activaban con más frecuencia: unos 3 impulsos más por segundo.',
           label: 'Del Vecchio et al., 2019 →',
         },
         {
@@ -226,20 +226,20 @@ export const es = {
       kbH: 'Press con kettlebell',
       kbP: 'Un solo movimiento, con tu kettlebell. Indica el peso de la que tienes; cámbialo cuando quieras.',
       ownH: 'Tus propios ejercicios',
-      ownP: 'Todo lo que queda fuera de las progresiones, con carga si la tiene: mancuernas, una barra, una máquina. En kilos o en libras.',
+      ownP: 'Todo lo que no está en las progresiones, con su carga si la lleva: mancuernas, una barra, una máquina. En kilos o en libras.',
       lockup: 'Un ejercicio por progresión a la vez, y tantos ejercicios propios como quieras.',
     },
     practice: {
       eyebrow: '05 / Práctica',
       h2: 'Sin sesiones que planificar.',
-      p1: 'QualiReps funciona como un diario de entrenamiento, sin rutinas que montar ni programas que seguir. Cada ejercicio tiene su propia dosis y su propio descanso, así que la app siempre sabe qué está disponible. Haz una serie entre dos reuniones, una sesión completa por la tarde, o las dos cosas: tú decides cuándo, y la app se asegura de que cada serie tenga el tamaño justo y llegue tras el descanso suficiente.',
+      p1: 'QualiReps funciona como un diario de entrenamiento, sin rutinas que montar ni programas que seguir. Cada ejercicio tiene su propia dosis y su propio descanso, así que la app siempre sabe qué está disponible. Haz una serie entre dos reuniones, una sesión completa por la tarde, o las dos cosas: tú decides cuándo, y la app se encarga de que cada serie sea la adecuada y llegue después del descanso necesario.',
       /** HTML: <em> around the practice's name. */
       p2Html:
         'La fuerza y el músculo salen del mismo ejercicio: cada serie es un rango y tú eliges dónde quedarte. Series cortas repartidas a lo largo del día, una práctica conocida como <em>Greasing the Groove</em>, o una sesión completa: las dos funcionan.',
     },
     calm: {
       eyebrow: '06 / Principios',
-      h2: 'Calma por diseño.',
+      h2: 'Pensada para no molestar.',
       intro:
         'QualiReps sigue los principios de la tecnología calmada: pedir la menor atención posible, informar sin presionar.',
       items: [
@@ -248,7 +248,7 @@ export const es = {
         'Sin anuncios ni rastreadores en la app.',
         'Sin insignias, sin rachas, sin mensajes que te pidan hacer más.',
         'Nunca te pide entrenar al fallo.',
-        'Pagas una vez, como un libro. Sin suscripción.',
+        'Pagas una vez, como cuando compras un libro. Sin suscripción.',
       ],
     },
     why: {
@@ -274,11 +274,11 @@ export const es = {
       shots: [
         {
           caption: 'El descanso, según lo que te quedaba',
-          alt: 'Zancada estática, progresión de sentadillas, nivel 1 de 10, máx. 9 izquierda y 8 derecha: una serie registrada hoy (4 izquierda, 4 derecha). Siguiente serie: 4–5 reps por lado, con un contador para cada lado; Descanso · 02:50, los botones de reserva 0, 1, 2 y 3+ en gris, «Registrar una serie anterior» todavía disponible',
+          alt: 'Zancada estática, progresión de sentadillas, nivel 1 de 10, máx. 9 izquierda y 8 derecha: una serie registrada hoy (4 izquierda, 4 derecha). Siguiente serie: 4–5 reps por lado, con un contador para cada lado; En descanso · 02:50, los botones de reserva 0, 1, 2 y 3+ en gris, «Registrar una serie ya hecha» todavía disponible',
         },
         {
           caption: 'Tu carga, tu decisión',
-          alt: 'Pantalla Establecer el máximo, al pasar a 62,5 kg: «¿Cómo quieres establecer tu máximo?» con cuatro opciones: Serie de control, marcada como Recomendado (tantas repeticiones limpias como puedas, dejando 2 en reserva; no hace falta descansar 24 h), Usar el máximo estimado (inicio sugerido: 8 reps), Ya lo hice y Test completo',
+          alt: 'Pantalla «Tu máximo», al pasar a 62,5 kg: «¿Cómo quieres establecer tu máximo?» con cuatro opciones: Serie de control, marcada como Recomendado (tantas repeticiones limpias como puedas, dejando 2 en reserva; no hace falta descansar 24 h), Usar el máximo estimado (inicio sugerido: 8 reps), Ya hice el test y Test completo',
         },
         {
           caption: 'Cada serie, guardada',
@@ -286,7 +286,7 @@ export const es = {
         },
         {
           caption: 'Tus propios ejercicios, con carga',
-          alt: 'Formulario de ejercicio personalizado: reps o segundos, bilateral o unilateral, Con carga en 10 kg (kg o lb) («Elige una carga que puedas levantar de 5 a 10 veces con buena técnica. Tu máximo va ligado a ella.») y un criterio de 10 reps: «Cuando tu máximo lo alcance, la app te sugerirá más carga.»',
+          alt: 'Formulario de ejercicio personalizado: reps o segundos, bilateral o unilateral, Con carga en 10 kg (kg o lb) («Elige una carga que puedas levantar de 5 a 10 veces con buena técnica. Tu máximo va ligado a ella.») y un criterio de 10 reps: «Cuando tu máximo llegue a este valor, la app te propondrá más carga.»',
         },
       ],
     },
@@ -311,14 +311,14 @@ export const es = {
       items: [
         {
           q: '¿Puedo probarla antes de pagar?',
-          a: 'Sí. La versión gratuita funciona con un ejercicio activo, en cualquier progresión, con todos los niveles de esa progresión. Todo funciona con él: series de control, tamaño de las series, descanso, historial, exportación y copia de seguridad. Para practicar otra cosa, archívalo y empieza otro.',
+          a: 'Sí. La versión gratuita funciona con un ejercicio activo, en cualquier progresión, con todos los niveles de esa progresión. Todo funciona con él: series de control, cálculo de las series, descanso, historial, exportación y copia de seguridad. Para practicar otra cosa, archívalo y empieza otro.',
         },
         {
           q: '¿Qué añade la compra?',
           a: 'Un ejercicio en cada progresión a la vez, y tantos ejercicios propios como quieras, con carga. {price}, una sola vez: una licencia de por vida, sin suscripción ni anuncios.',
         },
         {
-          q: '¿Cómo pago, y cómo la uso en mis otros dispositivos?',
+          q: '¿Cómo pago y cómo la uso en mis otros dispositivos?',
           a: 'Pagas una vez a través de Paddle, desde la app o <a href="/buy">en la web</a>. Recibes la clave de licencia por correo, y en la app aparece en Ajustes → Licencia. En otro dispositivo, toca «Tengo una licencia» o «Usar clave →» y escribe la clave. Se comprueba en el propio dispositivo; no hay cuenta.',
         },
         {
@@ -335,11 +335,11 @@ export const es = {
         },
         {
           q: '¿Fuerza o músculo?',
-          a: 'Las dos cosas, con el mismo ejercicio. Cada serie se da como un rango: el extremo bajo, la mitad de tu máximo, desarrolla la fuerza con series cortas y limpias; el extremo alto, tu máximo menos 3, te acerca a tu máximo, donde crece el músculo. Después de cada serie tocas cuántas repeticiones te quedaban, y el descanso depende de eso. Cada serie deja un margen.',
+          a: 'Las dos cosas, con el mismo ejercicio. Cada serie se propone como un rango: la parte baja, la mitad de tu máximo, desarrolla la fuerza con series cortas y limpias; la parte alta, tu máximo menos 3, te acerca a tu máximo, donde crece el músculo. Después de cada serie tocas cuántas repeticiones te quedaban, y el descanso depende de eso. Cada serie deja un margen.',
         },
         {
           q: '¿Esto es Greasing the Groove?',
-          a: 'Puede serlo. Greasing the Groove consiste en series cortas repartidas a lo largo del día, bien lejos del fallo. QualiReps lleva el registro para eso: quédate en el extremo bajo del rango, o por debajo. Funciona igual de bien con series seguidas en una sesión.',
+          a: 'Puede serlo. Greasing the Groove consiste en series cortas repartidas a lo largo del día, bien lejos del fallo. QualiReps lleva la cuenta: quédate en la parte baja del rango, o por debajo. Funciona igual de bien con series seguidas en una sesión.',
         },
       ],
     },
@@ -349,7 +349,7 @@ export const es = {
   howItWorks: {
     title: 'Cómo funciona — QualiReps',
     description:
-      'Cómo se gana fuerza (primero el sistema nervioso, después el músculo) y las reglas exactas de QualiReps: tamaño de la serie, repeticiones en reserva y descanso, series e isométricos de control, tests de máximo, pausas.',
+      'Cómo se gana fuerza (primero el sistema nervioso, después el músculo) y las reglas exactas de QualiReps: cálculo de cada serie, repeticiones en reserva y descanso, series e isométricos de control, tests de máximo, pausas.',
     breadcrumb: 'Cómo funciona',
     eyebrow: 'Cómo funciona',
     h1: 'Las reglas, por escrito.',
@@ -366,7 +366,7 @@ export const es = {
         paras: [
           'La fuerza crece primero en el sistema nervioso. Para moverte, tu cerebro recluta unidades motoras: grupos de fibras musculares que se activan juntas. El entrenamiento le enseña a reclutarlas más rápido y mejor: más fibras a la vez, que se activan con más frecuencia y trabajan coordinadas. Esa velocidad y esa calidad del reclutamiento explican la mayor parte de tu progreso inicial, y por eso la fuerza va ligada al movimiento que practicas. Se construye con series limpias y repetidas.',
           'Después llega el músculo. Cuando se le pide una y otra vez trabajar cerca de su límite, sus fibras se engrosan; su número apenas cambia. Es la hipertrofia, y está al servicio de la fuerza: fibras más gruesas dan a tu sistema nervioso más fuerza que reclutar. Llega más despacio, a lo largo de meses.',
-          'QualiReps entrena las dos cosas con el mismo ejercicio. El extremo bajo de cada rango mantiene las series cortas y limpias, lejos del fallo; el extremo alto acerca cada serie a tu máximo, donde crece el músculo.',
+          'QualiReps entrena las dos cosas con el mismo ejercicio. La parte baja de cada rango mantiene las series cortas y limpias, lejos del fallo; la parte alta acerca cada serie a tu máximo, donde crece el músculo.',
         ],
         items: [],
       },
@@ -375,18 +375,18 @@ export const es = {
         paras: [],
         items: [
           'Cada ejercicio parte de un máximo: tus mejores repeticiones limpias, o tus mejores segundos limpios en un isométrico.',
-          'Puedes establecer tu máximo de cuatro maneras. Una serie de control, la recomendada: tantas repeticiones limpias como puedas, dejando 2 en reserva; tu máximo pasa a ser esas repeticiones más 2, más alto o más bajo que antes, y no hace falta descansar 24 horas. Un test completo, hasta tu última repetición limpia, seguido de 24 horas de recuperación. Un test que ya hiciste. O una estimación, marcada como tal, que la app te sugiere confirmar con una serie de control. Al empezar un ejercicio, elige un nivel o una carga con los que puedas hacer de 5 a 10 repeticiones limpias: ahí es donde mejor se ajustan las series. Un isométrico tiene su propio control, el isométrico de control, también recomendado: aguanta hasta la primera señal de que pierdes la posición (la cadera se hunde, se te resbalan las manos o el temblor te cambia la posición) y entonces detente; el tiempo aguantado pasa a ser tu máximo, marcado como estimado, y no hace falta descansar 24 horas. Con un máximo de menos de 3 repeticiones, o de menos de 10 segundos en un isométrico, se hace un test completo: una serie de control necesita margen para al menos una repetición con 2 en reserva.',
+          'Puedes establecer tu máximo de cuatro maneras. Una serie de control, la recomendada: tantas repeticiones limpias como puedas, dejando 2 en reserva; tu máximo pasa a ser esas repeticiones más 2, más alto o más bajo que antes, y no hace falta descansar 24 horas. Un test completo, hasta tu última repetición limpia, seguido de 24 horas de recuperación. Un test que ya hiciste. O una estimación, marcada como tal, que la app te sugiere confirmar con una serie de control. Al empezar un ejercicio, elige un nivel o una carga con los que puedas hacer de 5 a 10 repeticiones limpias: ahí es donde mejor se ajustan las series. Un isométrico tiene su propio control, el isométrico de control, también recomendado: aguanta hasta la primera señal de que pierdes la posición (la cadera se hunde, el agarre cede o el temblor te desestabiliza) y entonces detente; el tiempo aguantado pasa a ser tu máximo, marcado como estimado, y no hace falta descansar 24 horas. Con un máximo de menos de 3 repeticiones, o de menos de 10 segundos en un isométrico, se hace un test completo: una serie de control necesita margen para al menos una repetición con 2 en reserva.',
           'Tu máximo también sube cuando una serie muestra que puedes hacer más: las repeticiones que hiciste más las que te quedaban, marcado como estimado. Entre dos tests completos, tu máximo puede subir como mucho 2 repeticiones por encima de tu último test completo, o del máximo con el que empezaste el nivel o la carga; más allá, la app te pide un test completo. Un isométrico de control puede subir el máximo de un isométrico hasta un 15 % por encima de ese punto (al menos 5 segundos). Solo una serie de control, un isométrico de control o un test pueden bajarlo.',
         ],
       },
       {
-        h: 'El tamaño de cada serie',
+        h: 'Cómo se calcula cada serie',
         paras: [],
         items: [
-          'Cada siguiente serie se da como un rango. Extremo bajo: la mitad de tu máximo, redondeada hacia abajo. Extremo alto: tu máximo menos 3, nunca por debajo del extremo bajo. Cada serie deja al menos 2 repeticiones en reserva.',
+          'Cada siguiente serie se propone como un rango. Parte baja: la mitad de tu máximo, redondeando hacia abajo. Parte alta: tu máximo menos 3, nunca por debajo de la parte baja. Cada serie deja al menos 2 repeticiones en reserva.',
           'Con un máximo de 1 o 2 no se propone ninguna serie completa: la app sugiere una variante más fácil (o menos carga), negativas lentas o aguantar la posición más difícil. Siguen siendo posibles las repeticiones sueltas, bien espaciadas.',
           'Isométricos: la mitad de tu tiempo máximo, 30 segundos como mucho.',
-          'Los ejercicios unilaterales se calculan a partir de tu lado débil.',
+          'Los ejercicios unilaterales se calculan a partir de tu lado más débil.',
         ],
       },
       {
@@ -394,8 +394,8 @@ export const es = {
         paras: [],
         items: [
           'Después de cada serie, toca cuántas repeticiones te quedaban: 0, 1, 2 o 3+. El ejercicio descansa entonces 2 minutos si te quedaban 4 o más, 3 minutos con 2 o 3, y 5 minutos con 1. Con 3+, la app tiene en cuenta cuánto quedó la serie por debajo de tu máximo.',
-          '0 significa un esfuerzo máximo: el ejercicio descansa 24 horas y, en tu máximo o por encima, cuenta como test de máximo. Antes de guardar un 0, la app te pide confirmarlo; 2 repeticiones o más por debajo de tu máximo, te pregunta si de verdad era tu límite o si te quedaba 1.',
-          'Un isométrico que alcanza tu máximo: la app te pregunta si fue un esfuerzo máximo real.',
+          '0 significa un esfuerzo máximo: el ejercicio descansa 24 horas y, en tu máximo o por encima, cuenta como test de máximo. Antes de guardar un 0, la app te pide confirmarlo; si la serie se queda 2 repeticiones o más por debajo de tu máximo, te pregunta si de verdad era tu límite o si te quedaba 1.',
+          'Un isométrico que alcanza tu máximo: la app te pregunta si fue de verdad un esfuerzo máximo.',
           'El descanso se cuenta para cada ejercicio por separado. Los botones de reserva (o <em>Registrar serie</em> en un isométrico) siguen desactivados hasta que el ejercicio vuelve a estar <em>Disponible</em>.',
         ],
       },
@@ -407,7 +407,7 @@ export const es = {
           'Un test completo pone ese ejercicio en <em>Recuperación del test</em> durante 24 horas. Una serie de control o un isométrico de control no: tras una serie de control, el ejercicio descansa 3 minutos, como tras una serie con 2 en reserva; tras un isométrico de control, 5 minutos, como con 1 en reserva. Tus otros ejercicios no se ven afectados.',
           'Un nuevo test completo en el mismo nivel espera 48 horas.',
           'Una serie de control, un isométrico de control o un máximo estimado no inician ninguna recuperación.',
-          'Más o menos cada tres semanas, o tras un buen volumen de trabajo, la app te sugiere una serie de control para mantener tu máximo al día, nunca antes de una semana después de la anterior (un isométrico de control en un isométrico; un test completo con un máximo pequeño).',
+          'Más o menos cada tres semanas, o tras un buen volumen de trabajo, la app te sugiere una serie de control para mantener tu máximo al día, nunca antes de que pase una semana desde la última (un isométrico de control en un isométrico; un test completo con un máximo pequeño).',
         ],
       },
       {
@@ -431,8 +431,8 @@ export const es = {
         h: 'Series registradas después',
         paras: [],
         items: [
-          '<em>Registrar una serie anterior</em> guarda una serie que olvidaste registrar. Cuenta en tu volumen y nunca se rechaza: ni durante un descanso, ni durante una recuperación, ni en un día de descanso.',
-          'Una serie anterior no puede tener una fecha futura, ni anterior a tu última serie de control, isométrico de control o test de máximo.',
+          '<em>Registrar una serie ya hecha</em> guarda una serie que olvidaste registrar. Cuenta en tu volumen y nunca se rechaza: ni durante un descanso, ni durante una recuperación, ni en un día de descanso.',
+          'Una serie ya hecha no puede tener una fecha futura, ni anterior a tu última serie de control, isométrico de control o test de máximo.',
         ],
       },
       {
@@ -440,7 +440,7 @@ export const es = {
         paras: [],
         items: [
           'En Ajustes → <em>Días de entrenamiento</em>, eliges los días en que entrenas. Por defecto, el domingo es día de descanso.',
-          'En un día de descanso no se puede registrar ninguna serie en directo. Las series anteriores se pueden seguir añadiendo.',
+          'En un día de descanso no se puede registrar ninguna serie en el momento. Las series ya hechas se pueden seguir añadiendo.',
         ],
       },
       {
@@ -486,7 +486,7 @@ export const es = {
     faq: [
       {
         q: '¿Cómo funciona la compra?',
-        a: 'Abre QualiReps, toca «Obtener QualiReps» y paga una vez a través de Paddle. La app recibe entonces tu clave de licencia y se activa en ese dispositivo. También recibes la clave por correo, y en la app aparece en Ajustes → Licencia. Si lo prefieres, puedes <a href="/buy">comprar en la web</a> primero; la clave te llega por correo.',
+        a: 'Abre QualiReps, toca «Comprar QualiReps» y paga una vez a través de Paddle. La app recibe entonces tu clave de licencia y se activa en ese dispositivo. También recibes la clave por correo, y en la app aparece en Ajustes → Licencia. Si lo prefieres, puedes <a href="/buy">comprar en la web</a> primero; la clave te llega por correo.',
       },
       {
         q: '¿Hay un límite de ejercicios?',
@@ -528,7 +528,7 @@ export const es = {
   /** Thanks (src/views/ThanksPage.astro). */
   thanks: {
     title: 'Gracias — QualiReps',
-    description: 'Tu compra de QualiReps se completó. Tu clave de licencia.',
+    description: 'Tu compra de QualiReps se completó: aquí tienes tu clave de licencia.',
     eyebrow: 'Compra completada',
     h1: 'Gracias.',
     lead: 'Tu clave de licencia está aquí abajo. También te la enviamos por correo.',
