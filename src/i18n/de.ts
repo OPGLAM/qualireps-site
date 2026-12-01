@@ -4,7 +4,7 @@
  *
  * Du-Form (wie die App); die Rechtstexte (`legal`) siezen wie die
  * Rechtsseiten. Wörter der App: qualireps-v2/messages/de.json, Glossar
- * qualireps-v2/i18n/de/glossary.md (§ 12 und § 13 gehen vor). Geschützte
+ * qualireps-v2/i18n/de/glossary.md (§ 15 geht vor). Geschützte
  * Leerzeichen (U+00A0) zwischen Zahl und Einheit.
  */
 import type { Dict } from './en';
@@ -37,7 +37,7 @@ export const de = {
       pricing: 'Preise',
       privacy: 'Datenschutz',
       terms: 'Nutzungsbedingungen',
-      refund: 'Erstattung',
+      refund: 'Rückerstattung',
       legal: 'Impressum',
       contact: 'Kontakt',
       copyright: '© 2026 {site}',
@@ -65,18 +65,18 @@ export const de = {
   /** The Free / Paid lists (src/lib/offer.ts), shared by home, /pricing and /buy. */
   offer: {
     free: [
-      'Eine aktive Übung, in einer beliebigen Progression, mit allen Stufen dieser Progression',
+      'Eine aktive Übung, in einer Progression deiner Wahl, mit allen ihren Stufen',
       'Archiviere sie und beginne jederzeit eine andere',
-      'Kontrollsätze, berechnete Sätze, Pausen, Verlauf, Export und Backup',
+      'Kontrollsätze, passend bemessene Sätze, Pausen, Verlauf, Export und Backup',
       'Alle Übungsanleitungen',
     ],
     paid: [
-      'Eine Übung in jeder Progression, gleichzeitig',
+      'Je eine Übung pro Progression, gleichzeitig',
       'Unbegrenzt viele eigene Übungen',
-      'Gewicht in kg oder lb bei deinen eigenen Übungen',
+      'Eigene Übungen mit Gewicht, in kg oder lb',
       'Ein Lizenzschlüssel für deine anderen Geräte',
     ],
-    lockup: 'Ein Kauf, unbefristete Lizenz. Kein Abo, keine Werbung.',
+    lockup: 'Einmal kaufen, unbefristet nutzen. Kein Abo, keine Werbung.',
   },
 
   /** The install block (src/components/PlatformInstall.astro). `{host}` = app.qualireps.app. */
@@ -84,12 +84,12 @@ export const de = {
     android: {
       label: 'Android',
       badge: 'Android',
-      platform: 'Chrome · Installation über den Browser',
+      platform: 'Chrome · aus dem Browser installieren',
       title: 'Android',
       steps: [
         'Öffne {host} in Chrome.',
         'Tippe auf das Menü (⋮) und dann auf „App installieren“ (oder „Zum Startbildschirm hinzufügen“).',
-        'Sie wird wie eine native App installiert und läuft komplett offline.',
+        'QualiReps wird wie eine normale App installiert und funktioniert komplett offline.',
       ],
       qrLabel: 'Mit dem Handy scannen:',
       qrAlt: 'QR-Code zu QualiReps bei Google Play',
@@ -102,7 +102,7 @@ export const de = {
       steps: [
         'Öffne {host} in Chrome oder Edge.',
         'Klicke auf das Installationssymbol in der Adressleiste.',
-        'Sie läuft offline als eigenständige App.',
+        'QualiReps läuft dann offline als eigene App.',
       ],
     },
     ios: {
@@ -132,12 +132,12 @@ export const de = {
   home: {
     title: 'QualiReps – das Trainingstagebuch fürs Krafttraining',
     description:
-      'Trainingstagebuch fürs Krafttraining: Jeder Satz wird aus deinem Max berechnet, mit Wiederholungen in Reserve (RIR). Kein Muskelversagen, auch nicht für dein Max. Calisthenics, Kettlebell, eigene Übungen.',
+      'Das Trainingstagebuch fürs Krafttraining, das nie Muskelversagen verlangt – nicht einmal, um dein Max zu messen. Jeder Satz nach deinem Max bemessen, mit Wiederholungen in Reserve (RIR). Calisthenics, Kettlebell, eigene Übungen.',
     hero: {
       eyebrow: 'Trainingstagebuch · v1.0',
       h1: 'Stärker werden, ohne zu raten.',
-      sub: 'Jeder Satz, jedes Max, jede Stufe, jedes Gewicht – gespeichert auf deinem Handy. QualiReps berechnet jeden Satz aus deinem Max und zählt alles in Wiederholungen in Reserve: Die App verlangt nie Training bis zum Muskelversagen, nicht einmal, um dein Max zu messen. Ein Werkzeug, kein Coach.',
-      note: 'Kein Programm, dem du folgen musst, keine Einheiten zu planen. App öffnen, sehen, was bereit ist, Satz machen.',
+      sub: 'Jeder Satz, jedes Max, jede Stufe, jedes Gewicht – gespeichert auf deinem Handy. QualiReps bemisst jeden Satz nach deinem Max und hält fest, wie viele Wiederholungen noch gegangen wären: Die App verlangt nie Training bis zum Muskelversagen, nicht einmal, um dein Max zu messen. Ein Werkzeug, kein Coach.',
+      note: 'Kein Programm zum Abarbeiten, keine Einheiten, die du planen musst. App öffnen, sehen, was bereit ist, Satz machen.',
       howItWorks: 'So funktioniert’s',
       priceLeadIn: 'Unbefristete Lizenz –',
       priceTerms: '· einmal zahlen, wie für ein Buch. Kein Konto, keine Werbung, kein Abo.',
@@ -149,7 +149,7 @@ export const de = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Eine Übung kostenlos · {price} einmalig',
       shotAlt:
-        'Startseite von QualiReps: sechs Übungen, nach Verfügbarkeit sortiert, jede mit ihrem Max und ihren Sätzen von heute. Zuerst die bereiten Übungen, ihr nächster Satz als Bereich: eine eigene Übung „Dumbbell Row“ mit 22 kg (Max 12, 6–9 Wdh. pro Seite), der Einarmige strikte Kettlebell-Press mit 16 kg (Max 7, 3–4 Wdh. pro Seite), ein Split Squat auf Stufe 1 (Max 8, 4–5 Wdh. pro Seite) und ein Klassischer Liegestütz auf Stufe 4 (Max 10, 5–7 Wdh.). Dann ein Hollow Body Hold in der Satzpause (noch 2 min) und ein Klassischer Klimmzug in der 24-Stunden-Erholung.',
+        'Startseite von QualiReps: sechs Übungen, nach Verfügbarkeit sortiert, jede mit ihrem Max und ihren Sätzen von heute. Zuerst die bereiten Übungen, ihr nächster Satz als Bereich: eine eigene Übung „Dumbbell Row“ mit 22 kg (Max 12, 6–9 Wdh. pro Seite), der Einarmige strikte Kettlebell-Press mit 16 kg (Max 7, 3–4 Wdh. pro Seite), ein Split Squat auf Stufe 1 (Max 8, 4–5 Wdh. pro Seite) und ein Klassischer Liegestütz auf Stufe 4 (Max 10, 5–7 Wdh.). Dann ein Hollow Body Hold in der Pause (noch 2 min) und ein Klassischer Klimmzug, der sich 24 Stunden erholt.',
     },
     ledger: {
       eyebrow: '01 / Das Tagebuch',
@@ -157,7 +157,7 @@ export const de = {
       paras: [
         'Dein Max für jede Übung und das Datum, an dem du es festgelegt hast. Jeden Satz, den du einträgst, mit Wiederholungen oder Sekunden, Gewicht und Uhrzeit – auch die Sätze, die du vergessen und später nachgetragen hast. Jedes Max, das du festlegst, auf jeder Stufe und mit jedem Gewicht. Verlauf nach Übung und nach Tag, eine Kurve deiner Maxwerte, CSV-Export und eine vollständige Backup-Datei.',
         'Ein Notizbuch, das für dich rechnet. Nichts verlässt dein Handy.',
-        'Waage und Spiegel bewegen sich langsam, und nicht immer in die richtige Richtung. Wenn alles festzustecken scheint, zeigt dein Trainingstagebuch, was sich bewegt hat: ein höheres Max, eine schwerere Stufe, mehr Gewicht.',
+        'Was Waage und Spiegel zeigen, ändert sich langsam – und nicht immer in die richtige Richtung. Wenn alles stillzustehen scheint, zeigt dein Trainingstagebuch, was sich bewegt hat: ein höheres Max, eine schwerere Stufe, mehr Gewicht.',
       ],
     },
     method: {
@@ -166,15 +166,15 @@ export const de = {
       principles: [
         {
           t: 'Der nächste Satz.',
-          d: 'Als Bereich angegeben, aus deinem Max berechnet: von der Hälfte deines Max für Kraft bis zu deinem Max minus 3 für Muskeln. Immer mindestens zwei Wiederholungen unter deinem Max. Wo du landest, entscheidest du.',
+          d: 'Ein Bereich, nach deinem Max bemessen: von der Hälfte deines Max für Kraft bis zu deinem Max minus 3 für Muskeln, immer mindestens zwei Wiederholungen unter deinem Max. Wie viele du machst, entscheidest du.',
         },
         {
           t: 'Die Pause.',
-          d: 'Tippe nach jedem Satz an, wie viele Wiederholungen du noch geschafft hättest: 0, 1, 2 oder 3+. Daraus ergibt sich die Pause: zwei, drei oder fünf Minuten. Ein Satz ohne jede Reserve ist ein Maximalversuch, und die Übung braucht dann 24 Stunden Erholung; die App lässt dich das vorher bestätigen und fragt, wenn du deutlich unter deinem Max liegst, ob das wirklich dein Limit war.',
+          d: 'Tippe nach jedem Satz an, wie viele Wiederholungen du noch geschafft hättest: 0, 1, 2 oder 3+. Danach richtet sich die Pause: zwei, drei oder fünf Minuten. Bleibt nichts in Reserve, war es ein Maximalversuch, und die Übung erholt sich 24 Stunden. Vorher fragt die App nach – und liegt der Satz deutlich unter deinem Max, ob das wirklich dein Limit war.',
         },
         {
           t: 'Dein Max.',
-          d: 'Leg es mit einem Kontrollsatz fest: so viele saubere Wiederholungen wie möglich, mit 2 in Reserve. Bei einer Halteübung mit dem Kontrollhalten: Hör beim ersten Anzeichen auf, dass deine Position nachgibt. Keine 24-Stunden-Erholung. Ein Max-Test bleibt möglich, wenn du willst; danach braucht die Übung 24 Stunden Erholung.',
+          d: 'Du legst es mit einem Kontrollsatz fest: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve. Bei einer Halteübung mit einem Halte-Check: Hör beim ersten Anzeichen auf, dass deine Position nachgibt. Beides ohne 24 Stunden Erholung. Einen Max-Test kannst du trotzdem machen, wenn du willst; danach erholt sich die Übung 24 Stunden.',
         },
       ],
       /** HTML: the link to the Science page. */
@@ -198,12 +198,12 @@ export const de = {
         },
         {
           textHtml:
-            '<strong>Vor dem Muskelversagen aufzuhören baut etwa genauso gut Kraft auf, wie bis zum Ende zu gehen</strong>.',
+            '<strong>Sätze, die vor dem Muskelversagen enden, bauen etwa genauso viel Kraft auf wie Sätze bis zum Versagen</strong>.',
           label: 'Robinson et al., 2024 →',
         },
         {
           textHtml:
-            '<strong>Von Sätzen deutlich vor dem Muskelversagen erholst du dich innerhalb von Stunden, von Sätzen bis zum Versagen in ein bis zwei Tagen.</strong> Darum misst QualiReps dein Max mit 2 Wiederholungen in Reserve, und darum beginnt nach einem Max-Test eine 24-Stunden-Erholung.',
+            '<strong>Von Sätzen deutlich vor dem Muskelversagen erholst du dich innerhalb von Stunden, von Sätzen bis zum Versagen in ein bis zwei Tagen.</strong> Darum misst QualiReps dein Max mit 2 Wiederholungen in Reserve, und darum erholt sich eine Übung nach einem Max-Test 24 Stunden.',
           label: 'Morán-Navarro et al., 2017 →',
         },
         {
@@ -220,20 +220,20 @@ export const de = {
       h2: 'Was du trainierst.',
       bodyweightH: 'Körpergewichts-Progressionen',
       bodyweightP:
-        'Liegestütze, Klimmzüge und Kniebeugen, jeweils eine Leiter aus immer schwereren Varianten – vom Wandliegestütz bis zum einarmigen Liegestütz, vom Dead Hang bis zum einarmigen Klimmzug, vom Split Squat bis zum freien Pistol Squat. Jede Stufe hat ein Kriterium für den Aufstieg; wann du wechselst, entscheidest du.',
+        'Liegestütze, Klimmzüge und Kniebeugen, jeweils eine Folge immer schwererer Varianten – vom Wandliegestütz bis zum einarmigen Liegestütz, vom Dead Hang bis zum einarmigen Klimmzug, vom Split Squat bis zum freien Pistol Squat. Jede Stufe hat ein Kriterium für den Aufstieg; wann du wechselst, entscheidest du.',
       kbH: 'Kettlebell-Press',
       kbP: 'Eine Bewegung, deine Kettlebell. Trag das Gewicht ein, das du hast; wechsle es, wann du willst.',
       ownH: 'Deine eigenen Übungen',
-      ownP: 'Alles außerhalb der Progressionen, mit Gewicht, wenn es eins gibt – Kurzhanteln, Langhantel, Maschine. In kg oder lb.',
-      lockup: 'Eine Übung pro Progression zur gleichen Zeit, und so viele eigene, wie du willst.',
+      ownP: 'Alles, was in keiner Progression vorkommt, auf Wunsch mit Gewicht – Kurzhanteln, Langhantel, Maschine. In kg oder lb.',
+      lockup: 'Je eine Übung pro Progression gleichzeitig, dazu so viele eigene, wie du willst.',
     },
     practice: {
       eyebrow: '05 / Training',
-      h2: 'Keine Einheiten zu planen.',
-      p1: 'QualiReps funktioniert wie ein Trainingstagebuch, ohne Trainingspläne zum Zusammenstellen und ohne Programme zum Abarbeiten. Jede Übung hat ihre eigene Dosierung und ihre eigene Pause, also weiß die App immer, was bereit ist. Ein Satz zwischen zwei Meetings, ein ganzer Trainingsabend oder beides: Wann, entscheidest du; die App sorgt dafür, dass jeder Satz richtig bemessen ist und nach genug Pause kommt.',
+      h2: 'Nichts zu planen.',
+      p1: 'QualiReps funktioniert wie ein Trainingstagebuch: Du stellst keinen Trainingsplan zusammen und arbeitest kein Programm ab. Jede Übung wird für sich bemessen und hat ihre eigene Pause, deshalb weiß die App immer, was bereit ist. Ein Satz zwischen zwei Meetings, ein ganzer Trainingsabend oder beides: Wann du trainierst, entscheidest du; die App sorgt dafür, dass jeder Satz passend bemessen ist und erst nach genug Pause kommt.',
       /** HTML: <em> around the practice's name. */
       p2Html:
-        'Kraft und Muskeln entstehen aus derselben Übung: Jeder Satz ist ein Bereich, und du wählst, wo du landest. Kurze Sätze über den Tag verteilt, bekannt als <em>Greasing the Groove</em>, oder ein ganzes Training am Stück: Beides funktioniert.',
+        'Kraft und Muskeln trainierst du mit derselben Übung: Jeder Satz ist ein Bereich, und du wählst die Zahl darin. Kurze Sätze über den Tag verteilt – bekannt als <em>Greasing the Groove</em> – oder ein ganzes Training am Stück: Beides funktioniert.',
     },
     calm: {
       eyebrow: '06 / Prinzipien',
@@ -244,7 +244,7 @@ export const de = {
         'Kein Konto, keine E-Mail, kein Passwort.',
         'Deine Daten bleiben auf deinem Handy, und die App funktioniert offline.',
         'Keine Werbung, kein Tracking in der App.',
-        'Keine Abzeichen, keine Streaks, keine Nachrichten, die dich zu mehr antreiben.',
+        'Keine Abzeichen, keine Serien, keine Nachrichten, die dich zu mehr antreiben.',
         'Verlangt nie Training bis zum Muskelversagen.',
         'Einmal zahlen, wie für ein Buch. Kein Abo.',
       ],
@@ -253,8 +253,8 @@ export const de = {
       eyebrow: '07 / Ursprung',
       h2: 'Warum ich die App gebaut habe.',
       paras: [
-        'Ich habe QualiReps gebaut, um meine eigenen Fortschritte festzuhalten und meine Erholung richtig zu steuern. Ich trainiere gern, so oft ich will, und der Muskelkater nach Sätzen bis zum Muskelversagen hat mich immer wieder Tage gekostet. Also bin ich nicht mehr bis zum Versagen gegangen, auch nicht, um mein Max zu testen, und wollte ein Werkzeug, das das einfach macht: jeder Satz bemessen, jede Pause gestoppt, ein ehrliches Protokoll.',
-        'QualiReps hat einige Körpergewichts-Progressionen, aufgebaut auf dem, was man im Calisthenics seit Langem macht, und ein Notizbuch für alles andere – damit du eintragen kannst, was du übst, und in deinem eigenen Tempo vorankommst.',
+        'Ich habe QualiReps gebaut, um meine eigenen Fortschritte festzuhalten und meine Erholung richtig zu steuern. Ich trainiere gern, so oft ich will, und der Muskelkater nach Sätzen bis zum Muskelversagen hat mich immer wieder Tage gekostet. Also bin ich nicht mehr bis zum Versagen gegangen, nicht einmal, um mein Max zu testen, und wollte ein Werkzeug, mit dem das einfach ist: jeder Satz bemessen, jede Pause gemessen, alles ehrlich festgehalten.',
+        'QualiReps bringt einige Körpergewichts-Progressionen mit, die auf dem aufbauen, was sich im Calisthenics seit Langem bewährt hat, und ein Notizbuch für alles andere – damit du eintragen kannst, was du übst, und in deinem eigenen Tempo vorankommst.',
       ],
       signature: '– Olivier, unabhängiger Entwickler aus der Nähe von Paris',
     },
@@ -271,12 +271,12 @@ export const de = {
       /** In the order of the gallery (screens 03, 08, 09, 06). */
       shots: [
         {
-          caption: 'Pause nach dem, was noch ging',
+          caption: 'Die Pause richtet sich nach der Reserve',
           alt: 'Split Squat, Kniebeugen-Progression Stufe 1 von 10, Max 9 links und 8 rechts: heute ein Satz eingetragen (4 links, 4 rechts). Nächster Satz 4–5 Wdh. pro Seite, mit einem Zähler für jede Seite; Pause · 02:50, die Reserve-Buttons 0, 1, 2 und 3+ ausgegraut, „Satz nachtragen“ weiter verfügbar',
         },
         {
           caption: 'Dein Gewicht, deine Entscheidung',
-          alt: 'Bildschirm „Max festlegen“ beim Wechsel zu 62,5 kg: „Wie willst du dein Max festlegen?“ mit vier Möglichkeiten – Kontrollsatz, als empfohlen markiert (so viele saubere Wiederholungen wie möglich, mit 2 in Reserve; keine 24-Stunden-Erholung), Geschätztes Max übernehmen (Vorschlag zum Start: 8 Wdh.), Bereits gemacht und Max-Test',
+          alt: 'Bildschirm „Max festlegen“ beim Wechsel zu 62,5 kg: „Wie willst du dein Max festlegen?“ mit vier Möglichkeiten – Kontrollsatz, als empfohlen markiert (so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve; danach keine 24 Stunden Erholung), Geschätztes Max übernehmen (Vorschlag zum Start: 8 Wdh.), Schon getestet und Max-Test',
         },
         {
           caption: 'Jeder Satz, festgehalten',
@@ -284,7 +284,7 @@ export const de = {
         },
         {
           caption: 'Eigene Übungen, mit Gewicht',
-          alt: 'Formular für eine eigene Übung: Wiederholungen oder Sekunden, beidseitig oder einseitig, „Mit Gewicht“ auf 10 kg (kg oder lb) – „Wähle ein Gewicht, das du 5- bis 10-mal mit sauberer Technik bewegen kannst. Dein Max gilt für dieses Gewicht.“ – und ein Kriterium von 10 Wdh.: „Erreicht dein Max diesen Wert, schlägt die App mehr Gewicht vor.“',
+          alt: 'Formular für eine eigene Übung: Wiederholungen oder Sekunden, beidseitig oder einseitig, „Mit Gewicht“ auf 10 kg (kg oder lb) – „Optional. Wähle ein Gewicht, das du 5- bis 10-mal sauber bewegen kannst. Dein Max gilt für dieses Gewicht.“ – und ein Kriterium von 10 Wdh.: „Sobald dein Max diesen Wert erreicht, schlägt die App mehr Gewicht vor.“',
         },
       ],
     },
@@ -296,7 +296,7 @@ export const de = {
     forms: {
       eyebrow: '11 / Übungsanleitungen',
       h2: 'Übungsanleitungen.',
-      lead: 'Eine Anleitung für jede Stufe der Körpergewichts-Progressionen und eine für den Kettlebell-Press: Ausgangsposition, die Wiederholung, worauf du achten solltest. Kostenlos lesbar, hier und in der App.',
+      lead: 'Eine Anleitung für jede Stufe der Körpergewichts-Progressionen und eine für den Kettlebell-Press: Ausgangsposition, Bewegungsablauf, worauf du achten solltest. Kostenlos, hier und in der App.',
       /** The count on each path card: " guide" after 1, " guides" otherwise. */
       guideOne: ' Anleitung',
       guideMany: ' Anleitungen',
@@ -309,11 +309,11 @@ export const de = {
       items: [
         {
           q: 'Kann ich die App vor dem Kauf ausprobieren?',
-          a: 'Ja. Die kostenlose Version umfasst eine aktive Übung, in einer beliebigen Progression, mit allen Stufen dieser Progression. Alles funktioniert damit: Kontrollsätze, berechnete Sätze, Pausen, Verlauf, Export und Backup. Willst du etwas anderes trainieren, archiviere sie und beginne eine andere.',
+          a: 'Ja. Die kostenlose Version umfasst eine aktive Übung, in einer Progression deiner Wahl, mit allen ihren Stufen. Alles funktioniert damit: Kontrollsätze, passend bemessene Sätze, Pausen, Verlauf, Export und Backup. Willst du etwas anderes trainieren, archiviere sie und beginne eine andere.',
         },
         {
           q: 'Was bringt der Kauf?',
-          a: 'Eine Übung in jeder Progression gleichzeitig und so viele eigene Übungen, wie du willst, mit Gewicht. {price} einmalig: eine unbefristete Lizenz, kein Abo, keine Werbung.',
+          a: 'Je eine Übung pro Progression gleichzeitig und so viele eigene Übungen, wie du willst, auch mit Gewicht. {price} einmalig: eine unbefristete Lizenz, kein Abo, keine Werbung.',
         },
         {
           q: 'Wie bezahle ich, und wie nutze ich meine anderen Geräte?',
@@ -333,11 +333,11 @@ export const de = {
         },
         {
           q: 'Kraft oder Muskeln?',
-          a: 'Beides, aus derselben Übung. Jeder Satz wird als Bereich angegeben: Das untere Ende, die Hälfte deines Max, baut mit kurzen, sauberen Sätzen Kraft auf; das obere Ende, dein Max minus 3, bringt dich näher an dein Max, wo Muskeln wachsen. Nach jedem Satz tippst du an, wie viele Wiederholungen du noch geschafft hättest, und daraus ergibt sich die Pause. Jeder Satz lässt Reserve.',
+          a: 'Beides, aus derselben Übung. Jeder Satz wird als Bereich angegeben: Das untere Ende, die Hälfte deines Max, baut mit kurzen, sauberen Sätzen Kraft auf; das obere Ende, dein Max minus 3, bringt dich näher an dein Max, dorthin, wo Muskeln wachsen. Nach jedem Satz tippst du an, wie viele Wiederholungen du noch geschafft hättest, und daraus ergibt sich die Pause. Jeder Satz lässt Reserve.',
         },
         {
           q: 'Ist das Greasing the Groove?',
-          a: 'Das kann es sein. Greasing the Groove heißt: kurze Sätze, über den Tag verteilt, deutlich vor dem Muskelversagen. QualiReps führt das Tagebuch dafür: Bleib am unteren Ende des Bereichs oder darunter. Für Sätze direkt hintereinander in einer Trainingseinheit funktioniert es genauso gut.',
+          a: 'Wenn du willst, ja. Greasing the Groove heißt: kurze Sätze, über den Tag verteilt, deutlich vor dem Muskelversagen. QualiReps führt das Tagebuch dazu: Bleib am unteren Ende des Bereichs oder darunter. Für Sätze direkt hintereinander in einer Trainingseinheit funktioniert QualiReps genauso gut.',
         },
       ],
     },
@@ -347,7 +347,7 @@ export const de = {
   howItWorks: {
     title: 'So funktioniert’s: Sätze, Pausen, Max – QualiReps',
     description:
-      'Wie Kraft entsteht – erst im Nervensystem, dann im Muskel – und die genauen Regeln von QualiReps: Satzgröße, Wiederholungen in Reserve und Pause, Kontrollsatz und Kontrollhalten, Max-Tests, Trainingspausen.',
+      'Wie Kraft entsteht – erst im Nervensystem, dann im Muskel – und die genauen Regeln von QualiReps: wie jeder Satz bemessen wird, Reserve und Pause, Kontrollsatz und Halte-Check, Max-Test, Trainingspausen.',
     breadcrumb: 'So funktioniert’s',
     eyebrow: 'So funktioniert’s',
     h1: 'Die Regeln, schwarz auf weiß.',
@@ -362,9 +362,9 @@ export const de = {
       {
         h: 'Wie du stärker wirst',
         paras: [
-          'Kraft wächst zuerst in deinem Nervensystem. Damit du dich bewegst, rekrutiert dein Gehirn motorische Einheiten – Gruppen von Muskelfasern, die gemeinsam feuern. Training bringt ihm bei, sie schneller und besser zu rekrutieren: mehr Fasern auf einmal, mit höherer Frequenz, besser aufeinander abgestimmt. Aus dieser Geschwindigkeit und Qualität der Rekrutierung kommt der größte Teil deiner ersten Fortschritte, und darum gehört Kraft zu der Bewegung, die du übst. Sie entsteht durch saubere, wiederholte Sätze.',
+          'Kraft wächst zuerst in deinem Nervensystem. Für jede Bewegung steuert dein Gehirn motorische Einheiten an (man spricht von Rekrutierung) – Gruppen von Muskelfasern, die gemeinsam feuern. Training bringt ihm bei, sie schneller und besser anzusteuern: mehr Fasern auf einmal, mit höherer Frequenz, besser aufeinander abgestimmt. Daher kommt der größte Teil deiner ersten Fortschritte, und darum ist Kraft an die Bewegung gebunden, die du übst. Sie wächst mit sauberen, oft wiederholten Sätzen.',
           'Dann zieht der Muskel nach. Wird er immer wieder nah an seiner Grenze gefordert, werden seine Fasern dicker – ihre Zahl ändert sich kaum. Das ist Hypertrophie, und sie dient der Kraft: Dickere Fasern geben deinem Nervensystem mehr Kraft, die es abrufen kann. Sie kommt langsamer, über Monate.',
-          'QualiReps trainiert beides mit derselben Übung. Das untere Ende jedes Bereichs hält die Sätze kurz und sauber, weit vom Muskelversagen entfernt; das obere Ende bringt jeden Satz näher an dein Max, wo Muskeln wachsen.',
+          'QualiReps trainiert beides mit derselben Übung. Das untere Ende jedes Bereichs hält die Sätze kurz und sauber, weit vom Muskelversagen entfernt; das obere Ende bringt jeden Satz näher an dein Max, dorthin, wo Muskeln wachsen.',
         ],
         items: [],
       },
@@ -372,9 +372,9 @@ export const de = {
         h: 'Dein Max',
         paras: [],
         items: [
-          'Jede Übung startet mit einem Max: deinen besten sauberen Wiederholungen, bei einer Halteübung deinen besten sauberen Sekunden.',
-          'Du legst dein Max auf eine von vier Arten fest. Ein Kontrollsatz, die empfohlene: so viele saubere Wiederholungen wie möglich, mit 2 in Reserve; dein Max ist dann diese Zahl plus 2, höher oder niedriger als vorher, ohne 24-Stunden-Erholung. Ein Max-Test bis zur letzten sauberen Wiederholung, danach 24 Stunden Erholung. Ein Test, den du schon gemacht hast. Oder eine Schätzung, als solche markiert; die App schlägt vor, sie mit einem Kontrollsatz zu bestätigen. Wenn du eine Übung beginnst, wähle eine Stufe oder ein Gewicht, bei dem du 5 bis 10 saubere Wiederholungen schaffst: Dort lassen sich die Sätze am besten bemessen. Eine Halteübung hat ihre eigene Kontrolle, das Kontrollhalten, ebenfalls empfohlen: Halte bis zum ersten Anzeichen, dass deine Position nachgibt (die Hüfte hängt durch, der Griff rutscht oder Zittern verändert deine Haltung), dann hör auf; die gehaltene Zeit wird dein Max, als geschätzt markiert, ohne 24-Stunden-Erholung. Unter 3 Wiederholungen, bei einer Halteübung unter 10 Sekunden, gilt ein Max-Test: Ein Kontrollsatz braucht Platz für mindestens eine Wiederholung mit 2 in Reserve.',
-          'Dein Max steigt auch, wenn ein Satz zeigt, dass du mehr schaffst: die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Zwischen zwei Max-Tests kann dein Max um höchstens 2 Wiederholungen über deinen letzten Max-Test steigen oder über das Max, mit dem du die Stufe oder das Gewicht begonnen hast; für mehr bittet die App um einen Max-Test. Ein Kontrollhalten kann das Max einer Halteübung um höchstens 15 % über diesen Wert anheben (mindestens 5 Sekunden). Senken können es nur ein Kontrollsatz, ein Kontrollhalten oder ein Test.',
+          'Jede Übung beginnt mit einem Max: so vielen sauberen Wiederholungen, wie du am Stück schaffst – bei einer Halteübung der längsten sauberen Haltezeit.',
+          'Du legst dein Max auf eine von vier Arten fest. Empfohlen ist der Kontrollsatz: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve; dein Max ist dann diese Zahl plus 2, höher oder niedriger als vorher, ohne 24 Stunden Erholung. Ein Max-Test bis zur letzten sauberen Wiederholung; danach erholt sich die Übung 24 Stunden. Ein Test, den du schon gemacht hast. Oder eine Schätzung, als solche markiert; die App schlägt dir vor, sie mit einem Kontrollsatz zu bestätigen. Wenn du eine Übung beginnst, wähle eine Stufe oder ein Gewicht, bei dem du 5 bis 10 saubere Wiederholungen schaffst: Dort lassen sich die Sätze am besten bemessen. Eine Halteübung hat ihre eigene Kontrolle, den Halte-Check, ebenfalls empfohlen: Halte bis zum ersten Anzeichen, dass deine Position nachgibt (die Hüfte hängt durch, der Griff rutscht oder Zittern bringt dich aus der Position), dann hör auf; die gehaltene Zeit wird dein Max, als geschätzt markiert, ohne 24 Stunden Erholung. Liegt dein Max unter 3 Wiederholungen, bei einer Halteübung unter 10 Sekunden, machst du einen Max-Test: Ein Kontrollsatz braucht Platz für mindestens eine Wiederholung mit 2 in Reserve.',
+          'Dein Max steigt auch, wenn ein Satz zeigt, dass mehr geht: auf die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Zwischen zwei Max-Tests liegt dein Max so höchstens 2 Wiederholungen über deinem letzten Max-Test – oder über dem Max, mit dem du die Stufe oder das Gewicht begonnen hast; für mehr bittet dich die App um einen Max-Test. Bei einer Halteübung kann ein Halte-Check das Max höchstens 15 % über diesen Wert heben (mindestens 5 Sekunden). Senken können es nur ein Kontrollsatz, ein Halte-Check oder ein Test.',
         ],
       },
       {
@@ -382,38 +382,38 @@ export const de = {
         paras: [],
         items: [
           'Jeder nächste Satz wird als Bereich angegeben. Unteres Ende: die Hälfte deines Max, abgerundet. Oberes Ende: dein Max minus 3, nie unter dem unteren Ende. Jeder Satz lässt mindestens 2 Wiederholungen in Reserve.',
-          'Bei einem Max von 1 oder 2 wird kein voller Satz vorgeschlagen: Die App schlägt eine leichtere Variante (oder weniger Gewicht) vor, langsame Negative oder das Halten der schwersten Position. Einzelne Wiederholungen mit viel Abstand bleiben möglich.',
+          'Bei einem Max von 1 oder 2 wird kein voller Satz vorgeschlagen: Die App schlägt eine leichtere Variante (oder weniger Gewicht) vor, langsame Negativwiederholungen oder das Halten der schwersten Position. Einzelne Wiederholungen mit großen Abständen bleiben möglich.',
           'Halteübungen: die Hälfte deiner Max-Zeit, höchstens 30 Sekunden.',
-          'Einseitige Übungen werden aus deiner schwächeren Seite berechnet.',
+          'Einseitige Übungen werden nach deiner schwächeren Seite bemessen.',
         ],
       },
       {
         h: 'Pause',
         paras: [],
         items: [
-          'Tippe nach jedem Satz an, wie viele Wiederholungen du noch geschafft hättest: 0, 1, 2 oder 3+. Die Übung hat dann 2 Minuten Pause bei 4 oder mehr in Reserve, 3 Minuten bei 2 oder 3, 5 Minuten bei 1. Bei 3+ rechnet die App damit, wie weit der Satz unter deinem Max lag.',
-          '0 heißt Maximalversuch: Die Übung braucht 24 Stunden Erholung, und bei deinem Max oder darüber zählt der Satz als Max-Test. Bevor eine 0 gespeichert wird, lässt die App sie dich bestätigen; liegst du 2 Wiederholungen oder mehr unter deinem Max, fragt sie, ob das wirklich dein Limit war oder ob noch 1 gegangen wäre.',
-          'Eine Halteübung, die dein Max erreicht: Die App fragt, ob es wirklich ein Maximalversuch war.',
-          'Die Pause zählt für jede Übung einzeln. Die Reserve-Buttons (bei einer Halteübung <em>Satz eintragen</em>) bleiben gesperrt, bis die Übung wieder <em>Bereit</em> ist.',
+          'Tippe nach jedem Satz an, wie viele Wiederholungen du noch geschafft hättest: 0, 1, 2 oder 3+. Die Übung hat dann 2 Minuten Pause bei 4 oder mehr in Reserve, 3 Minuten bei 2 oder 3, 5 Minuten bei 1. Bei 3+ richtet sich die App danach, wie weit der Satz unter deinem Max lag.',
+          '0 heißt Maximalversuch: Die Übung braucht 24 Stunden Erholung, und bei deinem Max oder darüber zählt der Satz als Max-Test. Eine 0 speichert die App erst, wenn du sie bestätigst; liegst du 2 Wiederholungen oder mehr unter deinem Max, fragt sie, ob das wirklich dein Limit war oder ob noch 1 gegangen wäre.',
+          'Erreicht eine Halteübung dein Max, fragt die App, ob du wirklich am Limit warst.',
+          'Die Pause läuft für jede Übung einzeln. Die Reserve-Buttons (bei einer Halteübung <em>Satz eintragen</em>) bleiben gesperrt, bis die Übung wieder <em>Bereit</em> ist.',
         ],
       },
       {
         h: 'Kontrollen und Tests',
         paras: [],
         items: [
-          'Wärm dich vor einem Max-Test auf: ein paar Minuten leichte Bewegung, dann 2 oder 3 kurze, ansteigende Sätze, eine kurze Pause, dann der Test.',
-          'Ein Max-Test setzt die Übung für 24 Stunden in die <em>Test-Erholung</em>. Ein Kontrollsatz tut das nicht, ein Kontrollhalten auch nicht: Danach kommen 5 Minuten Pause, wie nach einem Satz mit 1 in Reserve. Deine anderen Übungen sind nicht betroffen.',
+          'Wärm dich vor einem Max-Test auf: ein paar Minuten locker bewegen, dann 2 oder 3 kurze Sätze, die schwerer werden, eine kurze Pause, dann der Test.',
+          'Nach einem Max-Test erholt sich die Übung 24 Stunden (<em>Erholung 24 h</em>). Ein Kontrollsatz oder Halte-Check tut das nicht: Nach einem Kontrollsatz folgen 3 Minuten Pause, wie nach einem Satz mit 2 in Reserve; nach einem Halte-Check 5 Minuten, wie mit 1 in Reserve. Deine anderen Übungen sind nicht betroffen.',
           'Ein neuer Max-Test auf derselben Stufe ist erst nach 48 Stunden möglich.',
-          'Ein Kontrollsatz, ein Kontrollhalten oder ein geschätztes Max löst keine Erholung aus.',
-          'Etwa alle drei Wochen oder nach einer ordentlichen Trainingsmenge schlägt die App einen Kontrollsatz vor, damit dein Max aktuell bleibt, nie früher als eine Woche nach dem letzten (bei einer Halteübung ein Kontrollhalten, bei kleinem Max einen Max-Test).',
+          'Ein Kontrollsatz, ein Halte-Check oder ein geschätztes Max löst keine 24 Stunden Erholung aus.',
+          'Etwa alle drei Wochen oder nach einer ordentlichen Trainingsmenge schlägt dir die App einen Kontrollsatz vor, damit dein Max aktuell bleibt (bei einer Halteübung einen Halte-Check, bei kleinem Max einen Max-Test) – frühestens eine Woche nach dem letzten.',
         ],
       },
       {
         h: 'Nach einer Trainingspause',
         paras: [],
         items: [
-          'Nach 2 Wochen ohne Satz bei einer Übung werden ihre Sätze aus 90 % deines Max berechnet, nach 4 Wochen aus 80 %, bis du ein neues Max einträgst.',
-          'Nach 4 Wochen wird ein Kontrollsatz empfohlen (bei einer Halteübung ein Kontrollhalten, bei kleinem Max ein Max-Test). Nichts wird gesperrt.',
+          'Nach 2 Wochen ohne Satz bei einer Übung bemisst die App ihre Sätze nach 90 % deines Max (nach 4 Wochen: 80 %), bis du ein neues Max einträgst.',
+          'Nach 4 Wochen wird ein Kontrollsatz empfohlen (bei einer Halteübung ein Halte-Check, bei kleinem Max ein Max-Test). Nichts wird gesperrt.',
         ],
       },
       {
@@ -421,16 +421,16 @@ export const de = {
         paras: [],
         items: [
           'Jede Stufe einer Körpergewichts-Progression hat ein Kriterium für den Aufstieg. Erreicht dein Max es, sagt die App das und bietet <em>Stufe wechseln</em> an.',
-          'Deine eigenen Übungen mit Gewicht haben ein Kriterium, das du festlegst: standardmäßig 10 Wiederholungen. Der Kettlebell-Press nutzt 12, weil Kettlebells in großen Schritten schwerer werden. Erreicht dein Max das Kriterium, schlägt die App mehr Gewicht vor.',
-          'Wechselst du Stufe oder Gewicht, legst du ein neues Max fest, auf Wunsch mit einem Kontrollsatz (mit einem Kontrollhalten, wenn die neue Stufe eine Halteübung ist). Würde dein Max mit einem schwereren Gewicht unter 5 fallen, sagt die App das und schlägt einen kleineren Schritt vor, außer bei Kettlebells, die in großen Schritten schwerer werden.',
+          'Deine eigenen Übungen mit Gewicht haben ein Kriterium, das du festlegst: standardmäßig 10 Wiederholungen. Beim Kettlebell-Press sind es 12, weil Kettlebells in großen Schritten schwerer werden. Erreicht dein Max das Kriterium, schlägt die App mehr Gewicht vor.',
+          'Wechselst du Stufe oder Gewicht, legst du ein neues Max fest, auf Wunsch mit einem Kontrollsatz (mit einem Halte-Check, wenn die neue Stufe eine Halteübung ist). Würde dein Max mit einem schwereren Gewicht unter 5 fallen, sagt die App das und schlägt einen kleineren Schritt vor, außer bei Kettlebells, die in großen Schritten schwerer werden.',
         ],
       },
       {
-        h: 'Später eingetragene Sätze',
+        h: 'Nachgetragene Sätze',
         paras: [],
         items: [
           'Mit <em>Satz nachtragen</em> speicherst du einen Satz, den du vergessen hast. Er zählt zu deiner Trainingsmenge und wird nie abgelehnt: nicht in der Pause, nicht in der Erholung, nicht an einem Ruhetag.',
-          'Ein nachgetragener Satz kann nicht in der Zukunft liegen und nicht vor deinem letzten Kontrollsatz, Kontrollhalten oder Max-Test.',
+          'Ein nachgetragener Satz kann nicht in der Zukunft liegen und nicht vor deinem letzten Kontrollsatz, Halte-Check oder Max-Test.',
         ],
       },
       {
@@ -446,8 +446,8 @@ export const de = {
         paras: [],
         items: [
           'Kein Programm. Kein vorgegebenes Ziel. Kein automatischer Wechsel zur nächsten Stufe oder zum nächsten Gewicht.',
-          'Sie verlangt nie Training bis zum Muskelversagen. Warum vorher aufhören? Lies, <a href="/science/training-to-failure">was die Forschung sagt</a>.',
-          'Die App zeigt, wann der nächste Satz sicher ist. Was du trainierst, entscheidest du.',
+          'Die App verlangt nie Training bis zum Muskelversagen. Warum vorher aufhören? Lies, <a href="/science/training-to-failure">was die Forschung sagt</a>.',
+          'Sie zeigt dir, wann der nächste Satz sicher ist. Was du trainierst, entscheidest du.',
         ],
       },
     ],
@@ -457,27 +457,27 @@ export const de = {
   pricing: {
     title: 'Preise – QualiReps',
     description:
-      'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für 9,99 € einmalig kommen dazu: eine Übung in jeder Progression gleichzeitig, unbegrenzt viele eigene Übungen und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
+      'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für 9,99 € einmalig kommen dazu: je eine Übung pro Progression gleichzeitig, unbegrenzt viele eigene Übungen und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
     eyebrow: 'Preise',
     /** HTML: `{price}` is the price element. */
     h1Html: 'Eine Übung kostenlos. Alle Progressionen für {price}.',
-    lead: 'Installiere die App kostenlos aus dem Browser und nutze das ganze Trainingstagebuch mit einer Übung, so lange du willst. Zahl einmal für eine Übung in jeder Progression und so viele eigene Übungen, wie du willst, mit Gewicht. Kein Abo.',
+    lead: 'Installiere die App kostenlos aus dem Browser und nutze das ganze Trainingstagebuch mit einer Übung, so lange du willst. Zahlst du einmal, bekommst du je eine Übung pro Progression und so viele eigene Übungen, wie du willst, auch mit Gewicht. Kein Abo.',
     freeLabel: 'Kostenlos',
     freeH: 'Kostenlos',
     freeAmount: '0 €',
     freeSub: 'Das Trainingstagebuch, für eine Übung.',
     /** HTML: `{app}` is the link to the web app. */
-    freeFootHtml: 'Installiere sie über {app}, auf jeder Plattform.',
+    freeFootHtml: 'Installation über {app}, auf jeder Plattform.',
     paidLabel: 'Unbefristet',
     paidH: 'Unbefristet',
     paidPeriod: 'einmalig',
     paidSub: 'Alle Progressionen, eigene Übungen.',
     ctaInstall: 'Kostenlos installieren',
     reassure:
-      'Installiere kostenlos und kaufe in der App, wenn du so weit bist. Das Gerät wird dann von selbst freigeschaltet; dort musst du keinen Schlüssel kopieren.',
+      'Installiere kostenlos und kaufe in der App, wenn du so weit bist. Das Gerät wird dann von selbst freigeschaltet, ohne dass du einen Schlüssel kopieren musst.',
     /** HTML: the link to /buy. */
     buyNowHtml: 'Kaufen, bevor du installierst? <a href="/buy">Jetzt kaufen</a> – wir schicken dir den Lizenzschlüssel per E-Mail.',
-    checkoutAtLaunch: 'Kauf ab dem Start möglich',
+    checkoutAtLaunch: 'Kauf ab Veröffentlichung möglich',
     faqLabel: 'Fragen zum Preis',
     faqTitle: 'Fragen',
     /** `a` is HTML. */
@@ -488,7 +488,7 @@ export const de = {
       },
       {
         q: 'Ist die Zahl der Übungen begrenzt?',
-        a: 'Mit Lizenz: eine Übung in jeder Progression gleichzeitig und so viele eigene Übungen, wie du willst, mit Gewicht in kg oder lb. Die kostenlose Version hat eine aktive Übung; archiviere sie, um eine andere zu beginnen.',
+        a: 'Mit Lizenz: je eine Übung pro Progression gleichzeitig und so viele eigene Übungen, wie du willst, mit Gewicht in kg oder lb. Die kostenlose Version hat eine aktive Übung; archiviere sie, um eine andere zu beginnen.',
       },
       {
         q: 'Gilt eine Lizenz für alle meine Geräte?',
@@ -526,7 +526,7 @@ export const de = {
   /** Thanks (src/views/ThanksPage.astro). */
   thanks: {
     title: 'Danke – QualiReps',
-    description: 'Dein Kauf von QualiReps ist abgeschlossen. Dein Lizenzschlüssel.',
+    description: 'Dein Kauf von QualiReps ist abgeschlossen. Hier ist dein Lizenzschlüssel.',
     eyebrow: 'Kauf abgeschlossen',
     h1: 'Danke.',
     lead: 'Dein Lizenzschlüssel steht unten. Wir haben ihn dir auch per E-Mail geschickt.',
@@ -552,7 +552,7 @@ export const de = {
       kb_press_path: 'Kettlebell-Press',
     },
     /** Name of the group of a guide with no path (none today). */
-    otherChain: 'Sonstige',
+    otherChain: 'Sonstiges',
     breadcrumb: 'Übungsanleitungen',
     index: {
       title: 'Übungsanleitungen für Calisthenics und Kettlebell – QualiReps',

@@ -3,8 +3,8 @@
  * aus dem Englischen (./en.ts ist maßgeblich): dieselben Aussagen, Zahlen,
  * Studien und Einschränkungen, nicht mehr und nicht weniger; das Zitat des
  * ACSM bleibt englisch, gefolgt von einer als solche gekennzeichneten
- * Übersetzung. Du-Form, Glossar qualireps-v2/i18n/de/glossary.md (§ 12 und
- * § 13 gehen vor).
+ * Übersetzung. Du-Form, Glossar qualireps-v2/i18n/de/glossary.md (§ 15 geht
+ * vor).
  */
 import type { ScienceContent } from './types';
 
@@ -57,7 +57,7 @@ export const de: ScienceContent = {
           p: 'Vor dem Versagen aufzuhören funktioniert nur, wenn du einschätzen kannst, wie viele Wiederholungen du noch hast. Das gelingt den meisten recht gut, mit einer Verzerrung: Im Schnitt unterschätzt man die verbleibenden Wiederholungen um etwa eine ([[Halperin et al. 2022]]). Die Schätzungen sind nah am Versagen und bei kürzeren Sätzen genauer, weit vom Versagen entfernt und bei langen Sätzen ungenauer ([[Halperin et al. 2022]]; [[Zourdos et al. 2021]]). Die Skala der Wiederholungen in Reserve wurde als praktisches Mittel eingeführt, um die tägliche Trainingsbelastung zu steuern ([[Zourdos et al. 2016]]).',
         },
         {
-          p: 'Zwei praktische Folgen: Halte einen Spielraum von etwa zwei Wiederholungen, statt genau eine anzupeilen, und überprüfe dein Max von Zeit zu Zeit, weil deine Schätzung abdriftet.',
+          p: 'Zwei praktische Folgen: Halte einen Spielraum von etwa zwei Wiederholungen, statt genau eine anzupeilen, und überprüfe dein Max von Zeit zu Zeit, denn deine Schätzung verschiebt sich mit der Zeit.',
         },
       ],
     },
@@ -82,10 +82,10 @@ export const de: ScienceContent = {
         },
         {
           ul: [
-            'Jeder Satz wird aus deinem Max berechnet und bleibt mindestens zwei Wiederholungen darunter.',
+            'Jeder Satz wird nach deinem Max bemessen und bleibt mindestens zwei Wiederholungen darunter.',
             'Nach jedem Satz trägst du ein, wie viele Wiederholungen noch gegangen wären: 0, 1, 2 oder 3+. Je härter der Satz war, desto länger die Pause: 2, 3 oder 5 Minuten.',
-            'Um dein Max zu aktualisieren, ohne bis zum Versagen zu gehen, endet ein Kontrollsatz mit zwei Wiederholungen in Reserve, und ein Kontrollhalten endet beim ersten Anzeichen, dass deine Position nachgibt. Keins von beiden braucht eine 24-Stunden-Pause.',
-            'Auf einen Max-Test oder jeden Satz ohne Reserve folgen 24 Stunden Pause für diese Übung. Deine anderen Übungen sind nicht betroffen.',
+            'Um dein Max zu aktualisieren, ohne bis zum Versagen zu gehen, endet ein Kontrollsatz mit zwei Wiederholungen in Reserve und ein Halte-Check beim ersten Anzeichen, dass deine Position nachgibt. Beide kommen ohne 24 Stunden Erholung aus.',
+            'Nach einem Max-Test oder einem Satz ohne Reserve erholt sich diese Übung 24 Stunden. Deine anderen Übungen sind nicht betroffen.',
             'Wenn Muskelmasse dein Hauptziel ist, peile das obere Ende jedes Bereichs an: Es bringt die Sätze näher an dein Max, weiterhin mit Spielraum.',
           ],
         },
@@ -95,7 +95,7 @@ export const de: ScienceContent = {
       ],
     },
   ],
-  cta: { howItWorks: 'So funktioniert es →', install: 'QualiReps installieren – kostenlos' },
+  cta: { howItWorks: 'So funktioniert’s →', install: 'QualiReps installieren – kostenlos' },
   sourcesHeading: 'Quellen',
   sourcesNote: 'Die Literaturangaben stehen in ihrer Originalsprache.',
   freeFullText: 'Kostenloser Volltext',
