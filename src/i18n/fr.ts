@@ -151,7 +151,7 @@ export const fr = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Un exercice gratuit · {price} une fois',
       shotAlt:
-        'Écran d’accueil de QualiReps : six exercices classés selon leur disponibilité, chacun avec son max et ses séries du jour. D’abord les exercices prêts, avec leur prochaine série sous forme de fourchette : un rowing haltère personnalisé à 22 kg (max 12, 6–9 reps par côté), le développé strict à un bras à la kettlebell à 16 kg (max 7, 3–4 reps par côté), une fente statique au niveau 1 (max 8, 4–5 reps par côté) et une pompe stricte au niveau 4 (max 10, 5–7 reps). Puis une tenue en position creuse au repos (« Repos 2 min ») et une traction stricte en récupération de 24 heures.',
+        'Écran d’accueil de QualiReps : six exercices classés selon leur disponibilité, chacun avec son max et ses séries du jour. D’abord les exercices prêts, avec leur prochaine série sous forme de fourchette : un rowing haltère personnalisé à 22 kg (max 12, 6–9 reps par côté), le développé kettlebell à un bras, à 16 kg (max 7, 3–4 reps par côté), une fente statique au niveau 1 (max 8, 4–5 reps par côté) et une pompe stricte au niveau 4 (max 10, 5–7 reps). Puis une tenue en position creuse au repos (« Repos 2 min ») et une traction stricte en récupération de 24 heures.',
     },
     ledger: {
       eyebrow: '01 / Le carnet',

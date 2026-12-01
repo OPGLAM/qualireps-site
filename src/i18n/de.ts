@@ -149,7 +149,7 @@ export const de = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Eine Übung kostenlos · {price} einmalig',
       shotAlt:
-        'Startseite von QualiReps: sechs Übungen, nach Verfügbarkeit sortiert, jede mit ihrem Max und ihren Sätzen von heute. Zuerst die bereiten Übungen, ihr nächster Satz als Bereich: eine eigene Übung „Dumbbell Row“ mit 22 kg (Max 12, 6–9 Wdh. pro Seite), der Einarmige strikte Kettlebell-Press mit 16 kg (Max 7, 3–4 Wdh. pro Seite), ein Split Squat auf Stufe 1 (Max 8, 4–5 Wdh. pro Seite) und ein Klassischer Liegestütz auf Stufe 4 (Max 10, 5–7 Wdh.). Dann ein Hollow Body Hold in der Pause (noch 2 min) und ein Klassischer Klimmzug, der sich 24 Stunden erholt.',
+        'Startseite von QualiReps: sechs Übungen, nach Verfügbarkeit sortiert, jede mit ihrem Max und ihren Sätzen von heute. Zuerst die bereiten Übungen, ihr nächster Satz als Bereich: eine eigene Übung „Dumbbell Row“ mit 22 kg (Max 12, 6–9 Wdh. pro Seite), der einarmige Kettlebell-Press mit 16 kg (Max 7, 3–4 Wdh. pro Seite), ein Split Squat auf Stufe 1 (Max 8, 4–5 Wdh. pro Seite) und ein Klassischer Liegestütz auf Stufe 4 (Max 10, 5–7 Wdh.). Dann ein Hollow Body Hold in der Pause (noch 2 min) und ein Klassischer Klimmzug, der sich 24 Stunden erholt.',
     },
     ledger: {
       eyebrow: '01 / Das Tagebuch',

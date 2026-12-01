@@ -151,7 +151,7 @@ export const es = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Un ejercicio gratis · {price}, pago único',
       shotAlt:
-        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press estricto con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), una zancada estática en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow que está descansando («Descanso 2 min») y una dominada estricta en recuperación del test («Recup. 24 h»).',
+        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), una zancada estática en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow que está descansando («Descanso 2 min») y una dominada estricta en recuperación del test («Recup. 24 h»).',
     },
     ledger: {
       eyebrow: '01 / El diario',
