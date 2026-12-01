@@ -69,7 +69,7 @@ export const fr = {
     free: [
       'Un exercice actif, sur le parcours de ton choix, avec tous ses niveaux',
       'Archive-le et passe à un autre quand tu veux',
-      'Séries de contrôle, calcul des séries, repos, historique, export et sauvegarde',
+      'Séries de calibrage, calcul des séries, repos, historique, export et sauvegarde',
       'Toutes les fiches techniques',
     ],
     paid: [
@@ -176,7 +176,7 @@ export const fr = {
         },
         {
           t: 'Ton max.',
-          d: 'Fixe-le avec une série de contrôle : le plus de répétitions propres possible, en gardant 2 en réserve. Pour une tenue, c’est la tenue de contrôle : tu t’arrêtes au premier signe que ta position commence à lâcher. Pas de récupération de 24 heures. Le test complet reste possible si tu le veux ; l’exercice récupère alors pendant 24 heures.',
+          d: 'Fixe-le avec une série de calibrage : le plus de répétitions propres possible, en gardant 2 en réserve. Pour une tenue, c’est la tenue de calibrage : tu t’arrêtes au premier signe que ta position commence à lâcher. Pas de récupération de 24 heures. Le test complet reste possible si tu le veux ; l’exercice récupère alors pendant 24 heures.',
         },
       ],
       /** HTML: the link to the Science page. */
@@ -278,7 +278,7 @@ export const fr = {
         },
         {
           caption: 'Ta charge, ton choix',
-          alt: 'Écran « Ton max », passage à 62,5 kg : « Comment veux-tu fixer ton max ? », avec quatre choix : Série de contrôle, marquée Conseillée (le plus de répétitions propres possible, en gardant 2 en réserve ; pas de récupération de 24 heures), Utiliser le max estimé (départ suggéré : 8 reps), Test déjà fait, et Test complet',
+          alt: 'Écran « Ton max », passage à 62,5 kg : « Comment veux-tu fixer ton max ? », avec quatre choix : Série de calibrage, marquée Conseillée (le plus de répétitions propres possible, en gardant 2 en réserve ; pas de récupération de 24 heures), Utiliser le max estimé (départ suggéré : 8 reps), Test déjà fait, et Test complet',
         },
         {
           caption: 'Toutes tes séries, conservées',
@@ -311,7 +311,7 @@ export const fr = {
       items: [
         {
           q: 'Je peux l’essayer avant de payer ?',
-          a: 'Oui. La version gratuite fonctionne avec un exercice actif, sur le parcours de ton choix, avec tous ses niveaux. Tout y marche : séries de contrôle, calcul des séries, repos, historique, export et sauvegarde. Pour travailler autre chose, archive-le et lance un autre exercice.',
+          a: 'Oui. La version gratuite fonctionne avec un exercice actif, sur le parcours de ton choix, avec tous ses niveaux. Tout y marche : séries de calibrage, calcul des séries, repos, historique, export et sauvegarde. Pour travailler autre chose, archive-le et lance un autre exercice.',
         },
         {
           q: 'Qu’est-ce que l’achat ajoute ?',
@@ -349,7 +349,7 @@ export const fr = {
   howItWorks: {
     title: 'Comment ça marche — QualiReps',
     description:
-      'Comment on gagne en force (le système nerveux d’abord, le muscle ensuite) et les règles exactes de QualiReps : taille des séries, répétitions en réserve et repos, séries et tenues de contrôle, tests de max, pauses.',
+      'Comment on gagne en force (le système nerveux d’abord, le muscle ensuite) et les règles exactes de QualiReps : taille des séries, répétitions en réserve et repos, séries et tenues de calibrage, tests de max, pauses.',
     breadcrumb: 'Comment ça marche',
     eyebrow: 'Comment ça marche',
     h1: 'Les règles, noir sur blanc.',
@@ -375,8 +375,8 @@ export const fr = {
         paras: [],
         items: [
           'Chaque exercice part d’un max : tes meilleures répétitions propres, ou tes meilleures secondes propres pour une tenue.',
-          'Il y a quatre façons de fixer ton max. La série de contrôle, celle que l’app conseille : le plus de répétitions propres possible, en gardant 2 en réserve. Ton max devient ces répétitions plus 2, qu’il monte ou qu’il baisse, sans récupération de 24 heures. Le test complet, jusqu’à ta dernière répétition propre, suivi de 24 heures de récupération. Un test que tu as déjà fait. Ou une estimation, signalée comme telle, que l’app te propose de confirmer par une série de contrôle. Pour commencer un exercice, choisis un niveau ou une charge où tu fais 5 à 10 répétitions propres : c’est là que les séries se calculent le mieux. Une tenue a son propre contrôle, la tenue de contrôle, elle aussi conseillée. Tiens jusqu’au premier signe que ta position commence à lâcher (le bassin s’affaisse, la prise glisse, ou des tremblements te font bouger), puis arrête-toi. Le temps tenu devient ton max, marqué estimé, sans récupération de 24 heures. Sous 3 répétitions, ou sous 10 secondes pour une tenue, le max se fixe par un test complet : pour une série de contrôle, il faut pouvoir faire au moins une répétition et en garder encore 2.',
-          'Ton max monte aussi quand une série montre que tu peux faire plus : il devient les répétitions faites plus celles qu’il te restait, et il est marqué estimé. Entre deux tests complets, il peut monter jusqu’à 2 répétitions au-dessus de ton dernier test complet, ou du max avec lequel tu as commencé le niveau ou la charge ; au-delà, l’app demande un test complet. Une tenue de contrôle peut faire monter le max d’une tenue jusqu’à 15 % au-dessus de ce point (au moins 5 secondes). Seuls une série de contrôle, une tenue de contrôle ou un test peuvent le faire baisser.',
+          'Il y a quatre façons de fixer ton max. La série de calibrage, celle que l’app conseille : le plus de répétitions propres possible, en gardant 2 en réserve. Ton max devient ces répétitions plus 2, qu’il monte ou qu’il baisse, sans récupération de 24 heures. Le test complet, jusqu’à ta dernière répétition propre, suivi de 24 heures de récupération. Un test que tu as déjà fait. Ou une estimation, signalée comme telle, que l’app te propose de confirmer par une série de calibrage. Pour commencer un exercice, choisis un niveau ou une charge où tu fais 5 à 10 répétitions propres : c’est là que les séries se calculent le mieux. Pour une tenue, c’est la tenue de calibrage, elle aussi conseillée. Tiens jusqu’au premier signe que ta position commence à lâcher (le bassin s’affaisse, la prise glisse, ou des tremblements te font bouger), puis arrête-toi. Le temps tenu devient ton max, marqué estimé, sans récupération de 24 heures. Sous 3 répétitions, ou sous 10 secondes pour une tenue, le max se fixe par un test complet : pour une série de calibrage, il faut pouvoir faire au moins une répétition et en garder encore 2.',
+          'Ton max monte aussi quand une série montre que tu peux faire plus : il devient les répétitions faites plus celles qu’il te restait, et il est marqué estimé. Entre deux tests complets, il peut monter jusqu’à 2 répétitions au-dessus de ton dernier test complet, ou du max avec lequel tu as commencé le niveau ou la charge ; au-delà, l’app demande un test complet. Une tenue de calibrage peut faire monter le max d’une tenue jusqu’à 15 % au-dessus de ce point (au moins 5 secondes). Seuls une série de calibrage, une tenue de calibrage ou un test peuvent le faire baisser.',
         ],
       },
       {
@@ -400,14 +400,14 @@ export const fr = {
         ],
       },
       {
-        h: 'Contrôles et tests',
+        h: 'Calibrages et tests',
         paras: [],
         items: [
           'Avant un test complet, échauffe-toi : quelques minutes de mouvements légers, puis 2 ou 3 séries courtes de plus en plus dures, un court repos, puis le test.',
-          'Un test complet met l’exercice en <em>Récupération après test</em> pendant 24 heures. Une série de contrôle ou une tenue de contrôle, non : après une série de contrôle, 3 minutes de repos, comme après une série avec 2 en réserve ; après une tenue de contrôle, 5 minutes, comme avec 1 en réserve. Tes autres exercices ne sont pas concernés.',
+          'Un test complet met l’exercice en <em>Récupération après test</em> pendant 24 heures. Une série de calibrage ou une tenue de calibrage, non : après une série de calibrage, 3 minutes de repos, comme après une série avec 2 en réserve ; après une tenue de calibrage, 5 minutes, comme avec 1 en réserve. Tes autres exercices ne sont pas concernés.',
           'Pour refaire un test complet au même niveau, il faut attendre 48 heures.',
-          'Une série de contrôle, une tenue de contrôle ou un max estimé n’entraîne pas de récupération après test.',
-          'Environ toutes les trois semaines, ou après un bon volume de travail, l’app te propose une série de contrôle pour garder ton max à jour, jamais moins d’une semaine après la précédente (une tenue de contrôle pour une tenue ; un test complet pour les petits max).',
+          'Une série de calibrage, une tenue de calibrage ou un max estimé n’entraîne pas de récupération après test.',
+          'Environ toutes les trois semaines, ou après un bon volume de travail, l’app te propose une série de calibrage pour garder ton max à jour, jamais moins d’une semaine après la précédente (une tenue de calibrage pour une tenue ; un test complet pour les petits max).',
         ],
       },
       {
@@ -415,7 +415,7 @@ export const fr = {
         paras: [],
         items: [
           'Après 2 semaines sans série sur un exercice, ses séries sont calculées sur 90 % de ton max, puis sur 80 % après 4 semaines, jusqu’à ce que tu enregistres un nouveau max.',
-          'Après 4 semaines, une série de contrôle est conseillée (une tenue de contrôle pour une tenue ; un test complet pour les petits max). Rien n’est bloqué.',
+          'Après 4 semaines, une série de calibrage est conseillée (une tenue de calibrage pour une tenue ; un test complet pour les petits max). Rien n’est bloqué.',
         ],
       },
       {
@@ -424,7 +424,7 @@ export const fr = {
         items: [
           'Chaque niveau d’un parcours au poids du corps a un critère de passage. Quand ton max l’atteint, l’app te le signale et propose <em>Changer de niveau</em>.',
           'Tes exercices personnalisés avec charge ont un critère que tu fixes : 10 répétitions par défaut. Le développé à la kettlebell a un critère de 12, parce que les kettlebells augmentent par gros paliers. Quand ton max atteint le critère, l’app te propose une charge plus lourde.',
-          'Changer de niveau ou de charge, c’est fixer un nouveau max, par une série de contrôle si tu veux (une tenue de contrôle quand le nouveau niveau est une tenue). Si une charge plus lourde faisait tomber ton max sous 5, l’app te le dit et propose un palier plus petit, sauf pour les kettlebells, qui augmentent par gros paliers.',
+          'Changer de niveau ou de charge, c’est fixer un nouveau max, par une série de calibrage si tu veux (une tenue de calibrage quand le nouveau niveau est une tenue). Si une charge plus lourde faisait tomber ton max sous 5, l’app te le dit et propose un palier plus petit, sauf pour les kettlebells, qui augmentent par gros paliers.',
         ],
       },
       {
@@ -432,7 +432,7 @@ export const fr = {
         paras: [],
         items: [
           '<em>Noter une série passée</em> enregistre une série oubliée. Elle compte dans ton volume et n’est jamais refusée : ni pendant le repos, ni pendant la récupération, ni un jour de repos.',
-          'Une série passée ne peut pas être datée dans le futur, ni avant ta dernière série de contrôle, ta dernière tenue de contrôle ou ton dernier test de max.',
+          'Une série passée ne peut pas être datée dans le futur, ni avant ta dernière série de calibrage, ta dernière tenue de calibrage ou ton dernier test de max.',
         ],
       },
       {
