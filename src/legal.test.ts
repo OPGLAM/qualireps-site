@@ -1,7 +1,7 @@
 /**
  * The legal pages, in English and French (lot L5, the same value) and in
- * German and Spanish (lot i18n 2: translations, with a proposed language
- * clause marked for a lawyer). Each English file has its twin in every
+ * German and Spanish (lot i18n 2: translations, with a language clause
+ * validated by the owner on 2026-12-01, a lawyer's review may follow). Each English file has its twin in every
  * language with the same sections, and the same paragraphs marked as
  * web-only (`<!-- web-only -->` … `<!-- /web-only -->`: buying on this
  * website). The Android app (qualireps-v2 `npm run sync-legal`) leaves those
@@ -72,10 +72,10 @@ describe('legal pages', () => {
     }
   });
 
-  it('the German and Spanish versions carry their language clause right after the PROPOSED CLAUSE marker', () => {
+  it('the German and Spanish versions carry their language clause right after its validation marker', () => {
     for (const doc of DOCS) {
       for (const suffix of ['.de.md', '.es.md']) {
-        expect(read(`${doc}${suffix}`), `${doc}${suffix}`).toMatch(/<!-- PROPOSED CLAUSE[^>]*-->\n\S/);
+        expect(read(`${doc}${suffix}`), `${doc}${suffix}`).toMatch(/<!-- Language clause validated by Olivier on 2026-12-01; lawyer review may follow -->\r?\n\S/);
       }
     }
   });

@@ -7,9 +7,9 @@
  * source the app also copies (qualireps-v2 `npm run sync-legal`). Paragraphs
  * about buying on this website sit between `<!-- web-only -->` markers: the
  * site shows them, the Android app leaves them out. The German and Spanish
- * versions carry a proposed language clause after an HTML comment
- * `<!-- PROPOSED CLAUSE … -->`: rendered as written (the owner validates it
- * before any merge to main).
+ * versions carry a language clause after an HTML comment
+ * `<!-- Language clause validated by Olivier on 2026-12-01; … -->`: the
+ * comment is never shown, the clause is rendered as written.
  *
  * Each page links to its other language versions and declares them with
  * hreflang (Base.astro). Title and description: src/i18n/<lang>.ts, `legal`.
