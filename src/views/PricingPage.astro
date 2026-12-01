@@ -217,6 +217,10 @@ const description = p.description;
   }
   .plan-cta .btn {
     width: 100%;
+    /* A long label wraps inside the button instead of running past the
+       card at 360 px ("Install free — unlock in the app"; lot i18n 2). */
+    white-space: normal;
+    text-align: center;
   }
   .plan-cta .reassure {
     margin-top: 12px;
