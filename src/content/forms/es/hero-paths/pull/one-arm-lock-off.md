@@ -21,7 +21,7 @@ Aguanta durante el tiempo previsto la posición alta de una dominada a una mano:
 
 ## Colocación — y para qué sirve cada punto
 - **Mano que trabaja** en agarre prono sobre la barra, con el pulgar rodeándola; **mano libre** junto al pecho, sin agarrar nada.
-- **Sube a la posición alta** de cualquier forma segura (subiéndote a un cajón, con un pequeño salto o con una banda elástica) y luego suelta la otra mano para aguantar con un brazo. → *siente el hombro que trabaja bien abajo, el codo doblado que aguanta, el cuerpo de frente que resiste el giro.*
+- **Sube a la posición alta desde la silla**: de pie sobre ella, con la barbilla por encima de la barra, suelta la otra mano para aguantar con un brazo. Nunca saltes hacia la barra: tus dedos nunca deben frenar tu peso de golpe. → *siente el hombro que trabaja bien abajo, el codo doblado que aguanta, el cuerpo de frente que resiste el giro.*
 
 ## El isométrico
 - **Aguanta** el tiempo previsto, con la barbilla por encima de la barra y el cuerpo de frente.

@@ -21,7 +21,7 @@ Tiens la position haute d'une traction à un bras, le temps prévu : menton au-
 
 ## Mise en place — et à quoi sert chaque point
 - **Main de travail** en pronation sur la barre, pouce enroulé ; **main libre** contre la poitrine, sans rien tenir.
-- **Monte en position haute** par n'importe quel moyen sûr (une marche, un petit saut ou un élastique), puis installe-toi dans la tenue à un bras. → *sens l'épaule de travail abaissée, le coude plié qui tient, le corps de face qui résiste à la rotation.*
+- **Monte en position haute depuis la chaise** : debout dessus, menton au-dessus de la barre, puis installe-toi dans la tenue à un bras. Ne saute jamais vers la barre : tes doigts ne doivent jamais rattraper ton poids d'un coup. → *sens l'épaule de travail abaissée, le coude plié qui tient, le corps de face qui résiste à la rotation.*
 
 ## La tenue
 - **Tiens** le menton au-dessus de la barre, corps de face, le temps prévu.

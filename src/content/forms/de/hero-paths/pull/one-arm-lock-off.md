@@ -21,7 +21,7 @@ Halte die obere Position eines einarmigen Klimmzugs für die vorgesehene Zeit: K
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Arbeitende Hand** im Obergriff an der Stange, Daumen um die Stange; **freie Hand** an der Brust, sie greift nichts.
-- **Komm nach oben**, wie es sicher geht – über einen Tritt, mit einem kleinen Sprung oder mit einem Band –, dann geh ins einarmige Halten. → *du spürst die arbeitende Schulter unten, den gebeugten Ellbogen, der die Position hält, den Körper frontal gegen die Drehung.*
+- **Komm vom Stuhl aus nach oben**: Stell dich darauf, Kinn über der Stange, dann geh ins einarmige Halten. Spring nie an die Stange: Deine Finger sollen dein Gewicht nie ruckartig abfangen. → *du spürst die arbeitende Schulter unten, den gebeugten Ellbogen, der die Position hält, den Körper frontal gegen die Drehung.*
 
 ## Das Halten
 - **Halte** das Kinn über der Stange, Oberkörper frontal, für die vorgesehene Zeit.

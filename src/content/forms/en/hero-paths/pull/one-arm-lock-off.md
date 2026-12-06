@@ -20,7 +20,7 @@ Hold the top of a one-arm pull-up: chin over the bar, working elbow bent, free h
 
 ## Set-up — and what each part is for
 - **Working hand** pronated on the bar, thumb wrapped; **free hand** at the chest, gripping nothing.
-- **Get to the top** by any safe means — a box step, a small jump, or a band — then settle into the one-arm hold. → *feel the working shoulder packed down, the elbow bent and holding, the body square against the twist.*
+- **Get to the top from the chair**: stand on it, chin over the bar, then settle into the one-arm hold. Never jump to the bar: your fingers should never catch your weight suddenly. → *feel the working shoulder packed down, the elbow bent and holding, the body square against the twist.*
 
 ## The hold
 - **Hold** chin over the bar, body square, for the prescribed time.
