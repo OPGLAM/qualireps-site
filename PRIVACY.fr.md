@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-Dernière mise à jour : 16 novembre 2026
+Dernière mise à jour : 6 décembre 2026
 
 ## Éditeur
 
@@ -16,7 +16,7 @@ Cette politique est publiée en anglais et en français. Les deux versions ont l
 
 ## En bref
 
-QualiReps n'a pas de compte et ne collecte aucune donnée vous concernant. Vos données d'entraînement restent sur votre appareil. Nous ne partageons aucune donnée avec des annonceurs : il n'y en a pas.
+QualiReps n'a pas de compte, ne collecte aucune donnée vous concernant et ne reçoit aucune de vos données d'entraînement, qui sont enregistrées sur votre appareil. Dans l'application Android, comme pour vos autres applications, Android peut sauvegarder ces données dans votre compte Google ; vous pouvez le désactiver dans les réglages de votre téléphone. Nous ne partageons aucune donnée avec des annonceurs : il n'y en a pas.
 
 ## Ce que nous collectons
 
@@ -24,7 +24,7 @@ QualiReps n'a pas de compte et ne collecte aucune donnée vous concernant. Vos d
 
 L'application ne demande ni compte, ni e-mail, ni nom, ni identifiant d'appareil. Elle ne contient ni outil de mesure d'audience, ni traceur, ni police de caractères tierce.
 
-Vos données d'entraînement (exercices, séries, max, réglages) sont enregistrées sur votre appareil : dans le stockage de votre navigateur (IndexedDB) pour l'application web, dans le stockage propre à l'application pour l'application Android. En utilisation normale, rien ne quitte votre appareil.
+Vos données d'entraînement (exercices, séries, max, réglages) sont enregistrées sur votre appareil : dans le stockage de votre navigateur (IndexedDB) pour l'application web, dans le stockage propre à l'application pour l'application Android. Nous n'en recevons rien : l'application ne les envoie à aucun serveur. Dans l'application Android, la sauvegarde automatique d'Android peut les copier dans votre compte Google (voir plus bas).
 
 Si vous saisissez une clé de licence, elle est vérifiée sur votre appareil, sans aucune connexion réseau.
 
@@ -34,7 +34,7 @@ L'application Android peut vous rappeler de pratiquer. Les rappels sont désacti
 
 ### Sauvegarde automatique d'Android (application Android)
 
-Android peut sauvegarder les données de vos applications dans votre compte Google. Pour QualiReps, cette sauvegarde comprend vos données d'entraînement, afin qu'un nouveau téléphone connecté au même compte Google puisse les restaurer. La sauvegarde est faite par Android et conservée par Google, selon la politique de confidentialité de Google ; nous n'y avons pas accès. L'état d'un achat sur Google Play n'en fait pas partie.
+Lorsque la sauvegarde est activée sur votre téléphone, Android sauvegarde les données de vos applications dans votre compte Google. Pour QualiReps, cette sauvegarde comprend vos données d'entraînement, afin qu'un nouveau téléphone connecté au même compte Google puisse les restaurer. La sauvegarde est faite par Android et conservée par Google, selon la politique de confidentialité de Google ; QualiReps n'en reçoit rien, et nous n'y avons pas accès. L'état d'un achat sur Google Play n'en fait pas partie.
 
 Vous pouvez désactiver cette sauvegarde dans les réglages de votre téléphone (rubrique Sauvegarde des réglages Google ou Système, selon le téléphone).
 

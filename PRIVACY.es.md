@@ -1,6 +1,6 @@
 # Política de privacidad
 
-Última actualización: 16 de noviembre de 2026
+Última actualización: 6 de diciembre de 2026
 
 ## Titular
 
@@ -17,7 +17,7 @@ Esta política se publica en inglés y en francés. Ambas versiones tienen el mi
 
 ## En resumen
 
-QualiReps no tiene cuentas y no recoge ningún dato sobre usted. Sus datos de entrenamiento se quedan en su dispositivo. No compartimos datos con anunciantes: no hay anunciantes.
+QualiReps no tiene cuentas, no recoge ningún dato sobre usted y no recibe ninguno de sus datos de entrenamiento, que se guardan en su dispositivo. En la aplicación Android, como en sus demás aplicaciones, Android puede hacer una copia de seguridad de estos datos en su cuenta de Google; puede desactivarla en los ajustes de su teléfono. No compartimos datos con anunciantes: no hay anunciantes.
 
 ## Qué datos recogemos
 
@@ -25,7 +25,7 @@ QualiReps no tiene cuentas y no recoge ningún dato sobre usted. Sus datos de en
 
 La aplicación no pide ninguna cuenta, ningún correo electrónico, ningún nombre ni ningún identificador del dispositivo. No contiene herramientas de analítica, ni rastreadores, ni fuentes tipográficas de terceros.
 
-Sus datos de entrenamiento (ejercicios, series, máximos, ajustes) se guardan en su dispositivo: en el almacenamiento de su navegador (IndexedDB) para la aplicación web, en el almacenamiento propio de la aplicación para la aplicación Android. En un uso normal, nada sale de su dispositivo.
+Sus datos de entrenamiento (ejercicios, series, máximos, ajustes) se guardan en su dispositivo: en el almacenamiento de su navegador (IndexedDB) para la aplicación web, en el almacenamiento propio de la aplicación para la aplicación Android. No recibimos ninguno de ellos: la aplicación no los envía a ningún servidor. En la aplicación Android, la copia de seguridad automática de Android puede copiarlos en su cuenta de Google (véase más abajo).
 
 Si introduce una clave de licencia, esta se comprueba en su dispositivo, sin ninguna conexión de red.
 
@@ -35,7 +35,7 @@ La aplicación Android puede recordarle que practique. Los recordatorios están 
 
 ### Copia de seguridad automática de Android (aplicación Android)
 
-Android puede hacer una copia de seguridad de los datos de sus aplicaciones en su cuenta de Google. En el caso de QualiReps, esta copia incluye sus datos de entrenamiento, para que un teléfono nuevo en el que se haya iniciado sesión con la misma cuenta de Google pueda restaurarlos. La copia la hace Android y la guarda Google, conforme a la política de privacidad de Google; nosotros no tenemos acceso a ella. El estado de una compra en Google Play queda excluido de ella.
+Cuando la copia de seguridad está activada en su teléfono, Android hace una copia de seguridad de los datos de sus aplicaciones en su cuenta de Google. En el caso de QualiReps, esta copia incluye sus datos de entrenamiento, para que un teléfono nuevo en el que se haya iniciado sesión con la misma cuenta de Google pueda restaurarlos. La copia la hace Android y la guarda Google, conforme a la política de privacidad de Google; QualiReps no recibe nada de ella y nosotros no tenemos acceso a ella. El estado de una compra en Google Play queda excluido de ella.
 
 Puede desactivar esta copia de seguridad en los ajustes de su teléfono (la sección Copia de seguridad de los ajustes de Google o de Sistema, según el teléfono).
 

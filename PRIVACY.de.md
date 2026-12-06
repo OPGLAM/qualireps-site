@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Zuletzt aktualisiert: 16. November 2026
+Zuletzt aktualisiert: 6. Dezember 2026
 
 ## Betreiber
 
@@ -17,7 +17,7 @@ Diese Datenschutzerklärung wird auf Englisch und auf Französisch veröffentlic
 
 ## Kurz gesagt
 
-QualiReps hat kein Konto und erhebt keine Daten über Sie. Ihre Trainingsdaten bleiben auf Ihrem Gerät. Wir geben keine Daten an Werbetreibende weiter – es gibt keine Werbetreibenden.
+QualiReps hat kein Konto, erhebt keine Daten über Sie und erhält keine Ihrer Trainingsdaten; diese werden auf Ihrem Gerät gespeichert. In der Android-App kann Android diese Daten, wie bei Ihren anderen Apps, in Ihrem Google-Konto sichern; Sie können das in den Einstellungen Ihres Telefons ausschalten. Wir geben keine Daten an Werbetreibende weiter – es gibt keine Werbetreibenden.
 
 ## Was wir erheben
 
@@ -25,7 +25,7 @@ QualiReps hat kein Konto und erhebt keine Daten über Sie. Ihre Trainingsdaten b
 
 Die App verlangt kein Konto, keine E-Mail-Adresse, keinen Namen und keine Gerätekennung. Sie enthält keine Analysewerkzeuge, keine Tracker und keine Schriftarten von Dritten.
 
-Ihre Trainingsdaten (Übungen, Sätze, Maximalwerte, Einstellungen) werden auf Ihrem Gerät gespeichert: im Speicher Ihres Browsers (IndexedDB) bei der Web-App, im eigenen Speicher der App bei der Android-App. Bei normaler Nutzung verlässt nichts Ihr Gerät.
+Ihre Trainingsdaten (Übungen, Sätze, Maximalwerte, Einstellungen) werden auf Ihrem Gerät gespeichert: im Speicher Ihres Browsers (IndexedDB) bei der Web-App, im eigenen Speicher der App bei der Android-App. Wir erhalten nichts davon: Die App sendet diese Daten an keinen Server. In der Android-App kann die automatische Sicherung von Android sie in Ihr Google-Konto kopieren (siehe unten).
 
 Wenn Sie einen Lizenzschlüssel eingeben, wird er auf Ihrem Gerät geprüft, ohne jede Netzwerkverbindung.
 
@@ -35,7 +35,7 @@ Die Android-App kann Sie an Ihr Training erinnern. Erinnerungen sind standardmä
 
 ### Automatische Sicherung von Android (Android-App)
 
-Android kann die Daten Ihrer Apps in Ihrem Google-Konto sichern. Bei QualiReps umfasst diese Sicherung Ihre Trainingsdaten, damit ein neues Telefon, das mit demselben Google-Konto angemeldet ist, sie wiederherstellen kann. Die Sicherung wird von Android erstellt und von Google gespeichert, nach der Datenschutzerklärung von Google; wir haben keinen Zugriff darauf. Der Status eines Kaufs auf Google Play ist davon ausgenommen.
+Wenn die Sicherung auf Ihrem Telefon eingeschaltet ist, sichert Android die Daten Ihrer Apps in Ihrem Google-Konto. Bei QualiReps umfasst diese Sicherung Ihre Trainingsdaten, damit ein neues Telefon, das mit demselben Google-Konto angemeldet ist, sie wiederherstellen kann. Die Sicherung wird von Android erstellt und von Google gespeichert, nach der Datenschutzerklärung von Google; QualiReps erhält nichts davon, und wir haben keinen Zugriff darauf. Der Status eines Kaufs auf Google Play ist davon ausgenommen.
 
 Sie können diese Sicherung in den Einstellungen Ihres Telefons ausschalten (im Bereich für die Sicherung in den Google- oder System-Einstellungen, je nach Telefon).
 

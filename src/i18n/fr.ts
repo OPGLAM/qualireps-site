@@ -158,7 +158,7 @@ export const fr = {
       h2: 'Ce qu’il garde.',
       paras: [
         'Ton max pour chaque exercice, et la date où tu l’as fixé. Chaque série notée, avec ses répétitions ou ses secondes, sa charge et son heure, y compris celles que tu avais oublié de noter et que tu ajoutes après coup. Chaque max fixé, à chaque niveau et à chaque charge. L’historique par exercice et par jour, une courbe de tes max, l’export CSV et un fichier de sauvegarde complet.',
-        'Un carnet qui fait les calculs à ta place. Rien ne quitte ton téléphone.',
+        'Un carnet qui fait les calculs à ta place. QualiReps ne reçoit aucune de tes données.',
         'La balance et le miroir bougent lentement, et pas toujours dans le bon sens. Quand tout semble bloqué, ton carnet montre ce qui a avancé : un max plus haut, un niveau plus dur, une charge plus lourde.',
       ],
     },
@@ -246,7 +246,7 @@ export const fr = {
         'QualiReps suit les principes de la technologie calme : te demander le moins d’attention possible, t’informer sans te pousser.',
       items: [
         'Pas de compte, pas d’e-mail, pas de mot de passe.',
-        'Tes données restent sur ton téléphone, et l’app marche hors connexion.',
+        'QualiReps ne reçoit aucune de tes données, et l’app marche hors connexion.',
         'Pas de publicité, aucun traceur dans l’app.',
         'Pas de badges, pas de jours d’affilée à tenir, pas de messages pour te pousser à en faire plus.',
         'Jamais d’échec demandé, pas même pour mesurer ton max.',
@@ -329,7 +329,7 @@ export const fr = {
         },
         {
           q: 'Quelles données quittent mon appareil ?',
-          a: 'En usage normal, aucune. Tes exercices, tes séries et tes max restent dans le stockage du navigateur, sur l’appareil. L’app n’a ni compte, ni publicité, ni mesure d’audience, ni traceur, ni police de caractères externe. Seule exception, l’achat : l’app charge le paiement de Paddle, où tu saisis ton e-mail ; notre serveur reçoit alors l’identifiant de la transaction Paddle, récupère ton e-mail auprès de Paddle et t’envoie la clé de licence par un service d’envoi d’e-mails, Resend. Ce site, lui, n’est pas l’app : il compte les visites avec GoatCounter, et certaines pages chargent le script de Paddle pour afficher le prix dans ta devise. Détails dans la <a href="/privacy">politique de confidentialité</a>.',
+          a: 'QualiReps ne reçoit aucune de tes données. Tes exercices, tes séries et tes max restent dans le stockage du navigateur, sur l’appareil. L’app n’a ni compte, ni publicité, ni mesure d’audience, ni traceur, ni police de caractères externe. Seule exception, l’achat : l’app charge le paiement de Paddle, où tu saisis ton e-mail ; notre serveur reçoit alors l’identifiant de la transaction Paddle, récupère ton e-mail auprès de Paddle et t’envoie la clé de licence par un service d’envoi d’e-mails, Resend. Ce site, lui, n’est pas l’app : il compte les visites avec GoatCounter, et certaines pages chargent le script de Paddle pour afficher le prix dans ta devise. Détails dans la <a href="/privacy">politique de confidentialité</a>.',
         },
         {
           q: 'Et si je perds mon téléphone, ou que j’en change ?',
@@ -606,7 +606,7 @@ export const fr = {
     privacy: {
       title: 'Politique de confidentialité — QualiReps',
       description:
-        'QualiReps n’a pas de compte et ne collecte aucune donnée vous concernant : vos données d’entraînement restent sur votre appareil. Achats sur ce site et sur Google Play, rappels, sauvegarde Android.',
+        'QualiReps n’a pas de compte et ne reçoit aucune de vos données. Dans l’app Android, Android peut sauvegarder vos données d’entraînement dans votre compte Google ; vous pouvez le désactiver dans les réglages du téléphone. Achats sur ce site et sur Google Play, rappels.',
     },
     refund: {
       title: 'Politique de remboursement — QualiReps',

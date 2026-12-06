@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 16 November 2026
+Last updated: 6 December 2026
 
 ## Operator
 
@@ -16,7 +16,7 @@ This policy is published in English and in French. Both versions have the same v
 
 ## In short
 
-QualiReps has no account and collects no data about you. Your practice data stays on your device. We do not share data with advertisers — there are no advertisers.
+QualiReps has no account, collects no data about you and receives none of your practice data, which is stored on your device. In the Android app, as for your other apps, Android may back up this data to your Google account; you can turn this off in your phone's settings. We do not share data with advertisers — there are no advertisers.
 
 ## What we collect
 
@@ -24,7 +24,7 @@ QualiReps has no account and collects no data about you. Your practice data stay
 
 The app asks for no account, no email, no name and no device identifier. It contains no analytics, no trackers and no third-party fonts.
 
-Your practice data (exercises, sets, maxes, settings) is stored on your device: in your browser's storage (IndexedDB) for the web app, in the app's own storage for the Android app. In normal use, nothing leaves your device.
+Your practice data (exercises, sets, maxes, settings) is stored on your device: in your browser's storage (IndexedDB) for the web app, in the app's own storage for the Android app. We receive none of it: the app sends it to no server. In the Android app, Android's automatic backup may copy it to your Google account (see below).
 
 If you enter a license key, it is checked on your device, without any network connection.
 
@@ -34,7 +34,7 @@ The Android app can remind you to practice. Reminders are off by default. They a
 
 ### Android's automatic backup (Android app)
 
-Android can back up the data of your apps to your Google account. For QualiReps, this backup includes your practice data, so that a new phone signed in to the same Google account can restore it. The backup is made by Android and stored by Google, under Google's privacy policy; we have no access to it. The state of a purchase on Google Play is left out of it.
+When backup is turned on on your phone, Android backs up the data of your apps to your Google account. For QualiReps, this backup includes your practice data, so that a new phone signed in to the same Google account can restore it. The backup is made by Android and stored by Google, under Google's privacy policy; QualiReps receives none of it, and we have no access to it. The state of a purchase on Google Play is left out of it.
 
 You can turn this backup off in your phone's settings (the Backup section of the Google or System settings, depending on the phone).
 
