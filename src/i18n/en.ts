@@ -228,11 +228,13 @@ export const en = {
     train: {
       eyebrow: '04 / Exercises',
       h2: 'What you train.',
-      bodyweightH: 'Bodyweight paths',
-      bodyweightP:
-        'Push-up, pull-up and squat, each a ladder of harder variations — from a push-up against the wall to the one-arm push-up, from a dead hang to the one-arm pull-up, from a split squat to the free pistol. Each level has a passage criterion; you decide when to move.',
-      kbH: 'Kettlebell press',
-      kbP: 'One movement, your bell. Set the weight you own; change it when you choose.',
+      /** The two families of paths, by equipment (lot 5, 2026-12-06). */
+      noEquipH: 'No equipment',
+      noEquipP:
+        'Push-ups and squats, each a ladder of harder variations — from a push-up against the wall to the one-arm push-up, from an assisted squat to the free pistol. A chair or a bench is all you need. Each level has a passage criterion; you decide when to move.',
+      withEquipH: 'With equipment',
+      withEquipP:
+        'Pull-ups on a bar, from a supported hang to the one-arm pull-up, each level with its passage criterion. And the kettlebell press: one movement, your bell. Set the weight you own; change it when you choose.',
       ownH: 'Your own exercises',
       ownP: 'Anything outside the paths, with a load if it has one — dumbbells, a barbell, a machine. Kilograms or pounds.',
       lockup: 'One exercise per path at a time, and as many of your own as you like.',
@@ -560,6 +562,11 @@ export const en = {
       pull: 'Pull-up path',
       squat: 'Squat path',
       kb_press_path: 'Kettlebell press',
+    },
+    /** The two families of paths, by equipment (lot 5): headings of the guide index. */
+    families: {
+      noEquipment: 'No equipment',
+      withEquipment: 'With equipment',
     },
     /** Name of the group of a guide with no path (none today). */
     otherChain: 'Other',

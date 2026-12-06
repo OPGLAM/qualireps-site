@@ -151,7 +151,7 @@ export const fr = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Un exercice gratuit · {price} une fois',
       shotAlt:
-        'Écran d’accueil de QualiReps : six exercices classés selon leur disponibilité, chacun avec son max et ses séries du jour. D’abord les exercices prêts, avec leur prochaine série sous forme de fourchette : un rowing haltère personnalisé à 22 kg (max 12, 6–9 reps par côté), le développé kettlebell à un bras, à 16 kg (max 7, 3–4 reps par côté), une fente statique au niveau 1 (max 8, 4–5 reps par côté) et une pompe stricte au niveau 4 (max 10, 5–7 reps). Puis une tenue en position creuse au repos (« Repos 2 min ») et une traction stricte en récupération de 24 heures.',
+        'Écran d’accueil de QualiReps : six exercices classés selon leur disponibilité, chacun avec son max et ses séries du jour. D’abord les exercices prêts, avec leur prochaine série sous forme de fourchette : un rowing haltère personnalisé à 22 kg (max 12, 6–9 reps par côté), le développé kettlebell à un bras, à 16 kg (max 7, 3–4 reps par côté), un split squat au niveau 1 (max 8, 4–5 reps par côté) et une pompe stricte au niveau 4 (max 10, 5–7 reps). Puis une tenue en position creuse au repos (« Repos 2 min ») et une traction stricte en récupération de 24 heures.',
     },
     ledger: {
       eyebrow: '01 / Le carnet',
@@ -220,11 +220,13 @@ export const fr = {
     train: {
       eyebrow: '04 / Exercices',
       h2: 'Ce que tu travailles.',
-      bodyweightH: 'Parcours au poids du corps',
-      bodyweightP:
-        'Pompes, tractions et squat : pour chacun, une échelle de variantes de plus en plus dures. De la pompe au mur à la pompe à un bras, de la suspension passive à la traction à un bras, de la fente statique au pistol squat libre. Chaque niveau a un critère de passage ; c’est toi qui décides quand changer.',
-      kbH: 'Développé à la kettlebell',
-      kbP: 'Un seul mouvement, ta kettlebell. Indique son poids, et change-le quand tu veux.',
+      /** The two families of paths, by equipment (lot 5, 2026-12-06). */
+      noEquipH: 'Sans matériel',
+      noEquipP:
+        'Pompes et squat : pour chacun, une échelle de variantes de plus en plus dures. De la pompe au mur à la pompe à un bras, du squat assisté au pistol squat libre. Une chaise ou un banc suffisent. Chaque niveau a un critère de passage ; c’est toi qui décides quand changer.',
+      withEquipH: 'Avec matériel',
+      withEquipP:
+        'Les tractions, sur une barre : de la suspension avec appui à la traction à un bras, chaque niveau avec son critère de passage. Et le développé à la kettlebell : un seul mouvement, ta kettlebell. Indique son poids, et change-le quand tu veux.',
       ownH: 'Tes propres exercices',
       ownP: 'Tout ce qui sort des parcours, avec une charge s’il y en a une : haltères, barre, machine. En kilos ou en livres.',
       lockup: 'Un exercice par parcours à la fois, et autant d’exercices personnalisés que tu veux.',
@@ -274,7 +276,7 @@ export const fr = {
       shots: [
         {
           caption: 'Le repos suit ce qu’il te restait',
-          alt: 'Fente statique, parcours squat, niveau 1 sur 10, max 9 à gauche et 8 à droite : une série notée aujourd’hui (4 à gauche, 4 à droite). Prochaine série 4–5 reps par côté, avec un compteur pour chaque côté ; « Au repos · 02:50 », les boutons de réserve 0, 1, 2 et 3+ grisés, « Noter une série passée » toujours disponible',
+          alt: 'Split squat, parcours squat, niveau 1 sur 10, max 9 à gauche et 8 à droite : une série notée aujourd’hui (4 à gauche, 4 à droite). Prochaine série 4–5 reps par côté, avec un compteur pour chaque côté ; « Au repos · 02:50 », les boutons de réserve 0, 1, 2 et 3+ grisés, « Noter une série passée » toujours disponible',
         },
         {
           caption: 'Ta charge, ton choix',
@@ -552,6 +554,11 @@ export const fr = {
       pull: 'Parcours tractions',
       squat: 'Parcours squat',
       kb_press_path: 'Développé à la kettlebell',
+    },
+    /** The two families of paths, by equipment (lot 5): headings of the guide index. */
+    families: {
+      noEquipment: 'Sans matériel',
+      withEquipment: 'Avec matériel',
     },
     /** Name of the group of a guide with no path (none today). */
     otherChain: 'Autres',

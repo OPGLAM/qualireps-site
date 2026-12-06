@@ -135,6 +135,28 @@ export function groupByChain(entries: FormEntry[], lang: Lang = 'en'): ChainGrou
   }).filter((g) => g.fiches.length > 0);
 }
 
+/**
+ * The paths in two families by the equipment they need (lot 5, qualireps-v2
+ * `PATH_FAMILIES`, 2026-12-06): no equipment — push-ups, squats; with
+ * equipment — pull-ups (a bar), the kettlebell press. Both shown alike.
+ */
+export const PATH_FAMILIES: readonly { family: 'noEquipment' | 'withEquipment'; chains: readonly ChainKey[] }[] = [
+  { family: 'noEquipment', chains: ['push', 'squat'] },
+  { family: 'withEquipment', chains: ['pull', 'kb_press_path'] },
+];
+
+/** The chain groups of the guide index, in their two families (empty ones left out). */
+export function groupByFamily(
+  entries: FormEntry[],
+  lang: Lang = 'en'
+): { family: 'noEquipment' | 'withEquipment'; chains: ChainGroup[] }[] {
+  const groups = groupByChain(entries, lang);
+  return PATH_FAMILIES.map(({ family, chains: keys }) => ({
+    family,
+    chains: keys.map((k) => groups.find((g) => g.key === k)).filter((g): g is ChainGroup => g !== undefined),
+  })).filter((f) => f.chains.length > 0);
+}
+
 /** Guide counts, derived from the collection (never written by hand). */
 export function guideCounts(entries: FormEntry[]): {
   total: number;

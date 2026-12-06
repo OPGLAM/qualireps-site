@@ -3,7 +3,7 @@
 // src/pages/[lang]/forms/index.astro). Texts: src/i18n/<lang>.ts, `forms`.
 import Base from '../layouts/Base.astro';
 import FicheCard from '../components/FicheCard.astro';
-import { groupByChain, guideCounts } from '../lib/content';
+import { groupByFamily, guideCounts } from '../lib/content';
 import { getGuides } from '../lib/guides';
 import { SITE_ORIGIN } from '../lib/site';
 import { fmt, localizePath, t, type Lang } from '../i18n';
@@ -15,7 +15,7 @@ const { lang } = Astro.props;
 const d = t(lang);
 
 const entries = await getGuides(lang);
-const chains = groupByChain(entries, lang);
+const families = groupByFamily(entries, lang);
 const counts = guideCounts(entries);
 
 const title = d.forms.index.title;
@@ -52,14 +52,19 @@ const jsonLd = [
   </div>
 
     {
-      chains.map((chain) => (
-        <section class="chain">
-          <h2>{chain.name}</h2>
-          <div class="chain__grid">
-            {chain.fiches.map((entry) => (
-              <FicheCard entry={entry} lang={lang} />
-            ))}
-          </div>
+      families.map((family) => (
+        <section class="family" data-family={family.family}>
+          <h2 class="family__label">{d.forms.families[family.family]}</h2>
+          {family.chains.map((chain) => (
+            <section class="chain">
+              <h3>{chain.name}</h3>
+              <div class="chain__grid">
+                {chain.fiches.map((entry) => (
+                  <FicheCard entry={entry} lang={lang} />
+                ))}
+              </div>
+            </section>
+          ))}
         </section>
       ))
     }
@@ -93,7 +98,19 @@ const jsonLd = [
     padding: 1.5rem 0;
     border-top: 1px solid var(--color-border-subtle);
   }
-  .chain h2 {
+  .family {
+    padding-top: 1.5rem;
+  }
+  /* The family heading: a quiet label over its paths, the same for both. */
+  .family__label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-fg-secondary);
+    margin: 0;
+  }
+  .chain h3 {
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--color-fg);

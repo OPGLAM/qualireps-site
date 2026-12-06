@@ -218,11 +218,13 @@ export const de = {
     train: {
       eyebrow: '04 / Übungen',
       h2: 'Was du trainierst.',
-      bodyweightH: 'Körpergewichts-Progressionen',
-      bodyweightP:
-        'Liegestütze, Klimmzüge und Kniebeugen, jeweils eine Folge immer schwererer Varianten – vom Wandliegestütz bis zum einarmigen Liegestütz, vom Dead Hang bis zum einarmigen Klimmzug, vom Split Squat bis zum freien Pistol Squat. Jede Stufe hat ein Kriterium für den Aufstieg; wann du wechselst, entscheidest du.',
-      kbH: 'Kettlebell-Press',
-      kbP: 'Eine Bewegung, deine Kettlebell. Trag das Gewicht ein, das du hast; wechsle es, wann du willst.',
+      /** The two families of paths, by equipment (lot 5, 2026-12-06). */
+      noEquipH: 'Ohne Equipment',
+      noEquipP:
+        'Liegestütze und Kniebeugen, jeweils eine Folge immer schwererer Varianten – vom Wandliegestütz bis zum einarmigen Liegestütz, von der Kniebeuge mit Halt bis zum freien Pistol Squat. Ein Stuhl oder eine Bank reicht. Jede Stufe hat ein Kriterium für den Aufstieg; wann du wechselst, entscheidest du.',
+      withEquipH: 'Mit Equipment',
+      withEquipP:
+        'Klimmzüge an der Stange – vom unterstützten Hängen bis zum einarmigen Klimmzug, jede Stufe mit ihrem Kriterium für den Aufstieg. Dazu der Kettlebell-Press: eine Bewegung, deine Kettlebell. Trag das Gewicht ein, das du hast; wechsle es, wann du willst.',
       ownH: 'Deine eigenen Übungen',
       ownP: 'Alles, was in keiner Progression vorkommt, auf Wunsch mit Gewicht – Kurzhanteln, Langhantel, Maschine. In kg oder lb.',
       lockup: 'Je eine Übung pro Progression gleichzeitig, dazu so viele eigene, wie du willst.',
@@ -550,6 +552,11 @@ export const de = {
       pull: 'Klimmzug-Progression',
       squat: 'Kniebeugen-Progression',
       kb_press_path: 'Kettlebell-Press',
+    },
+    /** The two families of paths, by equipment (lot 5): headings of the guide index. */
+    families: {
+      noEquipment: 'Ohne Equipment',
+      withEquipment: 'Mit Equipment',
     },
     /** Name of the group of a guide with no path (none today). */
     otherChain: 'Sonstiges',

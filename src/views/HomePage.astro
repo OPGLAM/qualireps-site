@@ -8,7 +8,7 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import PlatformInstall from '../components/PlatformInstall.astro';
 import PaddlePrice from '../components/PaddlePrice.astro';
-import { groupByChain } from '../lib/content';
+import { groupByFamily } from '../lib/content';
 import { getGuides } from '../lib/guides';
 import { SITE_ORIGIN, PRICE_LABEL, priceHtml } from '../lib/site';
 import { fmt, linkTo, localizeLinks, localizePath, t, type Lang } from '../i18n';
@@ -30,7 +30,8 @@ const l = (route: string) => linkTo(route, lang);
 const html = (text: string) => localizeLinks(fmt(text, { price: priceHtml() }), lang);
 
 const entries = await getGuides(lang);
-const chains = groupByChain(entries, lang);
+// In the order of the two families (lot 5): no equipment, then with equipment.
+const chains = groupByFamily(entries, lang).flatMap((f) => f.chains);
 
 // Screenshots gallery — user-controlled strip. `alt` is a fuller description
 // for assistive tech; `caption` is the short visible label. The hero shows 01,
@@ -213,12 +214,12 @@ const faqs = h.faq.items.map((item) => ({ q: item.q, a: html(item.a) }));
 
       <div class="cols cols-3">
         <div class="panel">
-          <h3>{h.train.bodyweightH}</h3>
-          <p>{h.train.bodyweightP}</p>
+          <h3>{h.train.noEquipH}</h3>
+          <p>{h.train.noEquipP}</p>
         </div>
         <div class="panel">
-          <h3>{h.train.kbH}</h3>
-          <p>{h.train.kbP}</p>
+          <h3>{h.train.withEquipH}</h3>
+          <p>{h.train.withEquipP}</p>
         </div>
         <div class="panel">
           <h3>{h.train.ownH}</h3>

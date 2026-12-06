@@ -151,7 +151,7 @@ export const es = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Un ejercicio gratis · {price}, pago único',
       shotAlt:
-        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), una zancada estática en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow que está descansando («Descanso 2 min») y una dominada estricta en recuperación del test («Recup. 24 h»).',
+        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), un split squat en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow que está descansando («Descanso 2 min») y una dominada estricta en recuperación del test («Recup. 24 h»).',
     },
     ledger: {
       eyebrow: '01 / El diario',
@@ -220,11 +220,13 @@ export const es = {
     train: {
       eyebrow: '04 / Ejercicios',
       h2: 'Lo que entrenas.',
-      bodyweightH: 'Progresiones con peso corporal',
-      bodyweightP:
-        'Flexiones, dominadas y sentadillas, cada una con una escalera de variantes cada vez más difíciles: de la flexión en pared a la flexión a una mano, del dead hang a la dominada a una mano, de la zancada estática al pistol squat libre. Cada nivel tiene un criterio para pasar al siguiente; tú decides cuándo avanzar.',
-      kbH: 'Press con kettlebell',
-      kbP: 'Un solo movimiento, con tu kettlebell. Indica el peso de la que tienes; cámbialo cuando quieras.',
+      /** The two families of paths, by equipment (lot 5, 2026-12-06). */
+      noEquipH: 'Sin equipamiento',
+      noEquipP:
+        'Flexiones y sentadillas, cada una con una escalera de variantes cada vez más difíciles: de la flexión en pared a la flexión a una mano, de la sentadilla asistida al pistol squat libre. Basta con una silla o un banco. Cada nivel tiene un criterio para pasar al siguiente; tú decides cuándo avanzar.',
+      withEquipH: 'Con equipamiento',
+      withEquipP:
+        'Dominadas en una barra, de la suspensión asistida a la dominada a una mano, cada nivel con su criterio para pasar al siguiente. Y el press con kettlebell: un solo movimiento, con tu kettlebell. Indica el peso de la que tienes; cámbialo cuando quieras.',
       ownH: 'Tus propios ejercicios',
       ownP: 'Todo lo que no está en las progresiones, con su carga si la lleva: mancuernas, una barra, una máquina. En kilos o en libras.',
       lockup: 'Un ejercicio por progresión a la vez, y tantos ejercicios propios como quieras.',
@@ -274,7 +276,7 @@ export const es = {
       shots: [
         {
           caption: 'El descanso, según lo que te quedaba',
-          alt: 'Zancada estática, progresión de sentadillas, nivel 1 de 10, máx. 9 izquierda y 8 derecha: una serie registrada hoy (4 izquierda, 4 derecha). Siguiente serie: 4–5 reps por lado, con un contador para cada lado; En descanso · 02:50, los botones de reserva 0, 1, 2 y 3+ en gris, «Registrar una serie ya hecha» todavía disponible',
+          alt: 'Split squat, progresión de sentadillas, nivel 1 de 10, máx. 9 izquierda y 8 derecha: una serie registrada hoy (4 izquierda, 4 derecha). Siguiente serie: 4–5 reps por lado, con un contador para cada lado; En descanso · 02:50, los botones de reserva 0, 1, 2 y 3+ en gris, «Registrar una serie ya hecha» todavía disponible',
         },
         {
           caption: 'Tu carga, tu decisión',
@@ -552,6 +554,11 @@ export const es = {
       pull: 'Progresión de dominadas',
       squat: 'Progresión de sentadillas',
       kb_press_path: 'Press con kettlebell',
+    },
+    /** The two families of paths, by equipment (lot 5): headings of the guide index. */
+    families: {
+      noEquipment: 'Sin equipamiento',
+      withEquipment: 'Con equipamiento',
     },
     /** Name of the group of a guide with no path (none today). */
     otherChain: 'Otros',
