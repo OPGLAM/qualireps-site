@@ -425,7 +425,7 @@ export const es = {
         paras: [],
         items: [
           'Cada nivel de una progresión con peso corporal tiene un criterio para pasar al siguiente. Cuando tu máximo lo alcanza, la app te lo dice y te ofrece <em>Cambiar de nivel</em>.',
-          'Tus propios ejercicios con carga tienen un criterio que fijas tú: 10 repeticiones por defecto. El press con kettlebell usa 12, porque las kettlebells suben de peso a saltos grandes. Cuando tu máximo alcanza el criterio, la app te sugiere más carga.',
+          'Tus propios ejercicios con carga, como el press con kettlebell, tienen un criterio que fijas tú: 10 repeticiones por defecto. Cuando tu máximo alcanza el criterio, la app te sugiere más carga.',
           'Cambiar de nivel o de carga supone establecer un nuevo máximo, con una serie de control si quieres (un isométrico de control si el nuevo nivel es un isométrico). Si con más carga tu máximo quedara por debajo de 5, la app te lo dice y te sugiere un salto más pequeño, salvo con las kettlebells, que suben a saltos grandes.',
         ],
       },

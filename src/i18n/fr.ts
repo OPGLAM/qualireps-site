@@ -425,7 +425,7 @@ export const fr = {
         paras: [],
         items: [
           'Chaque niveau d’un parcours au poids du corps a un critère de passage. Quand ton max l’atteint, l’app te le signale et propose <em>Changer de niveau</em>.',
-          'Tes exercices personnalisés avec charge ont un critère que tu fixes : 10 répétitions par défaut. Le développé à la kettlebell a un critère de 12, parce que les kettlebells augmentent par gros paliers. Quand ton max atteint le critère, l’app te propose une charge plus lourde.',
+          'Tes exercices personnalisés avec charge, comme le développé à la kettlebell, ont un critère que tu fixes : 10 répétitions par défaut. Quand ton max atteint le critère, l’app te propose une charge plus lourde.',
           'Changer de niveau ou de charge, c’est fixer un nouveau max, par une série de calibrage si tu veux (une tenue de calibrage quand le nouveau niveau est une tenue). Si une charge plus lourde faisait tomber ton max sous 5, l’app te le dit et propose un palier plus petit, sauf pour les kettlebells, qui augmentent par gros paliers.',
         ],
       },

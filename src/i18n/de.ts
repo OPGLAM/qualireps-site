@@ -423,7 +423,7 @@ export const de = {
         paras: [],
         items: [
           'Jede Stufe einer Körpergewichts-Progression hat ein Kriterium für den Aufstieg. Erreicht dein Max es, sagt die App das und bietet <em>Stufe wechseln</em> an.',
-          'Deine eigenen Übungen mit Gewicht haben ein Kriterium, das du festlegst: standardmäßig 10 Wiederholungen. Beim Kettlebell-Press sind es 12, weil Kettlebells in großen Schritten schwerer werden. Erreicht dein Max das Kriterium, schlägt die App mehr Gewicht vor.',
+          'Deine eigenen Übungen mit Gewicht haben, wie der Kettlebell-Press, ein Kriterium, das du festlegst: standardmäßig 10 Wiederholungen. Erreicht dein Max das Kriterium, schlägt die App mehr Gewicht vor.',
           'Wechselst du Stufe oder Gewicht, legst du ein neues Max fest, auf Wunsch mit einem Kontrollsatz (mit einem Halte-Check, wenn die neue Stufe eine Halteübung ist). Würde dein Max mit einem schwereren Gewicht unter 5 fallen, sagt die App das und schlägt einen kleineren Schritt vor, außer bei Kettlebells, die in großen Schritten schwerer werden.',
         ],
       },

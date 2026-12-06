@@ -433,7 +433,7 @@ export const en = {
         paras: [],
         items: [
           'Each level of a bodyweight path has a passage criterion. When your max reaches it, the app says so and offers <em>Change level</em>.',
-          'Your own exercises with a load have a criterion you set: 10 reps by default. The kettlebell press uses 12, because bells go up in large steps. When your max reaches the criterion, the app suggests a heavier load.',
+          'Your own exercises with a load, like the kettlebell press, have a criterion you set: 10 reps by default. When your max reaches the criterion, the app suggests a heavier load.',
           'Changing level or load means setting a new max, with a check set if you like (a check hold when the new level is a hold). If a heavier load would bring your max below 5, the app says so and suggests a smaller step, except for kettlebells, which go up in large steps.',
         ],
       },
