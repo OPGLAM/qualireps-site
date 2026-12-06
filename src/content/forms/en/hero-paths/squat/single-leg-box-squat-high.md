@@ -1,7 +1,7 @@
 ---
 exercise_id: "single-leg-box-squat-high"
 chain: "squat"
-level: 3
+level: 5
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"

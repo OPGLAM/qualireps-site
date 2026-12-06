@@ -11,6 +11,13 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical · reps per side · unilateral**
 *The endpoint: a full pull-up on one arm, no help — the maximal expression of bodyweight pulling.*
 
+## Your bar first
+- You will put your whole weight on it: it must be fixed very securely.
+- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
+- Before you hang, pull hard on it with your feet on the floor. It must not move.
+- If you can, choose a fixed structure: park bars, a gym.
+- To reach it: a stable chair without wheels.
+
 ## The movement
 From a one-arm dead hang, pull until the chin clears the bar, lower under control to a straight arm. The free hand holds nothing. The whole bodyweight is pulled by one arm while the trunk resists turning. Do the reps on one side, then switch.
 

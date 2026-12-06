@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-light-counterweight"
 chain: "squat"
-level: 8
+level: 10
 kind: "unilateral"
 unit: "reps"
 name_en: "Pistol — Light Counterweight + Heel Flat"
@@ -33,11 +33,11 @@ Inhala al bajar, exhala al subir; puedes contener el aire un instante abajo, con
 - **Intentar mantener el torso demasiado erguido** → con un peso ligero, un torso erguido te hace caer hacia atrás; lo que se busca es inclinarse más hacia delante.
 - **Caer hacia atrás en la posición baja** → te falta inclinación hacia delante, o sigues equilibrándote como si todavía llevaras el contrapeso pesado.
 - **El torso se desploma hacia delante** → demasiada inclinación, o una profundidad que todavía no controlas.
-- **El talón se levanta** → recorrido del tobillo; vuelve al nivel 7 si se repite.
+- **El talón se levanta** → recorrido del tobillo; vuelve al nivel 9 si se repite.
 
 ## Dentro del nivel
 - *Más difícil:* deja el peso del todo (solo los brazos: el nivel siguiente); bajada más lenta; pausa.
-- *Más fácil:* un poco más de contrapeso (hacia el nivel 7); la yema de un dedo para el equilibrio.
+- *Más fácil:* un poco más de contrapeso (hacia el nivel 9); la yema de un dedo para el equilibrio.
 
 ## Dosis
 Establece tu máximo por lado con una serie de control (posible desde un máximo de 3 en cada lado; por debajo, haz un test completo): tantas repeticiones limpias como puedas, dejando 2 en reserva. Después, trabaja dentro de un rango: de la mitad del máximo del lado débil (redondeada hacia abajo) a ese máximo menos 3, dejando siempre al menos 2 repeticiones en reserva, el mismo número en cada lado, primero el lado débil. Cuenta con que te cueste más de lo que sugiere el pequeño cambio de peso: el verdadero salto es perder el efecto de equilibrio del contrapeso pesado.

@@ -1,7 +1,7 @@
 ---
 exercise_id: "split-squat"
 chain: "squat"
-level: 1
+level: 3
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"
@@ -9,7 +9,7 @@ steps_heading: "The rep — rehearse it before you do it"
 
 # Split Squat
 **Squat · reps · unilateral**
-*The accessible entry: a vertical single-leg descent with the back foot down for balance.*
+*The first single-leg level: a vertical descent with the back foot down for balance.*
 
 ## The movement
 Feet staggered, one forward and one back. Bend both knees to lower straight down until the back knee nearly touches the floor, then drive back up mostly through the front leg. The back foot stays on the floor for balance and carries a small share of the load — about a third — so the front leg does most of the work without yet needing single-leg balance.

@@ -1,14 +1,21 @@
 ---
 exercise_id: "dead-hang"
 chain: "pull"
-level: 1
+level: 2
 kind: "bilateral"
 unit: "seconds"
 ---
 
 # Dead Hang
 **Pull vertical (prep) · seconds · bilateral**
-*The base of the path: grip endurance and shoulder-tissue tolerance, built passively.*
+*The full hang, no help: grip endurance and shoulder-tissue tolerance, built passively.*
+
+## Your bar first
+- You will put your whole weight on it: it must be fixed very securely.
+- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
+- Before you hang, pull hard on it with your feet on the floor. It must not move.
+- If you can, choose a fixed structure: park bars, a gym.
+- To reach it: a stable chair without wheels.
 
 ## The movement
 Hang from the bar with arms completely straight and shoulders relaxed, body still, for time. Pure passive suspension — no pulling, no effort beyond the grip.
@@ -16,7 +23,7 @@ Hang from the bar with arms completely straight and shoulders relaxed, body stil
 ## Set-up — and what each part is for
 - **Bar** high enough that your feet hang clear of the floor; use a box or step to reach it.
 - **Grip** pronated (palms forward), a little wider than the shoulders, **thumbs wrapped under** the bar. The wrap is what makes the grip secure; thumb on top slips.
-- **Arms** fully straight; **shoulders relaxed and high**, rising toward the ears — the one level where the shoulders stay passive. → *feel the stretch through forearms, shoulders, and upper back.*
+- **Arms** fully straight; **shoulders relaxed and high**, rising toward the ears — as in the supported hang, the shoulders stay passive. → *feel the stretch through forearms, shoulders, and upper back.*
 - **Body** still; slight pelvic tuck; ankles crossed if you tend to swing.
 - **Head** neutral.
 
@@ -35,7 +42,7 @@ Free and continuous, no holding. If breathing gets labored, the grip is failing 
 
 ## Within the level
 - *Harder:* shift more weight onto one hand (both still on the bar); thicker bar or a towel over the bar for grip.
-- *Easier:* feet lightly on a support to offload weight; shorter holds, more sets.
+- *Easier:* shorter holds, more sets; or go back to the supported hang (level 1), feet on a chair.
 
 ## Dose
 Measure your max with a check hold (from a max of 10 s; below that, a full test): hang until the first sign your position is slipping, then stop — the time held is your max. A full test stays possible. Then hold half of that per set (30 s at most). Stop each hold well before the grip gives.

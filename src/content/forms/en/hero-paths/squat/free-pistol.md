@@ -1,7 +1,7 @@
 ---
 exercise_id: "free-pistol"
 chain: "squat"
-level: 10
+level: 12
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"
@@ -31,16 +31,16 @@ Inhale on the descent, exhale on the drive up; a brief brace at the bottom is na
 ## Watch for
 - **Bouncing or rocking at the bottom** → a controlled pause is the standard, no momentum.
 - **Free leg dropping** → hip flexor fatigue; set is over.
-- **Backward or forward fall** → not fully consolidated; return to level 9, use a fingertip if needed, rebuild, then check your max again.
+- **Backward or forward fall** → not fully consolidated; return to level 11, use a fingertip if needed, rebuild, then check your max again.
 - **Heel lifting** → residual ankle limitation under fatigue.
 
 ## Within the level
 The endpoint stays active after the criterion is met.
 
 - *Harder:* arms by the sides; deficit pistol (stand on a raised surface, free leg drops below the floor); slow tempo. For added load, create a Custom exercise with a load: a path records none.
-- *Easier:* re-introduce arms-forward or a fingertip; drop to the arms-counterweight level (9).
+- *Easier:* re-introduce arms-forward or a fingertip; drop to the arms-counterweight level (11).
 
-> **A note on anatomy.** The strict free pistol is partly a question of body proportions. Longer femurs relative to the shins, or stubborn ankle-mobility limits, can make it mechanically hard regardless of strength. If it stalls after long practice and honest ankle work, that may be anatomy, not a training failure — a lasting practice at the counterweight levels (7–8) is a legitimate strength endpoint in its own right. The strict free pistol is one valid endpoint, not the only one.
+> **A note on anatomy.** The strict free pistol is partly a question of body proportions. Longer femurs relative to the shins, or stubborn ankle-mobility limits, can make it mechanically hard regardless of strength. If it stalls after long practice and honest ankle work, that may be anatomy, not a training failure — a lasting practice at the counterweight levels (9–10) is a legitimate strength endpoint in its own right. The strict free pistol is one valid endpoint, not the only one.
 
 ## Dose
 Set your max per side with a check set (from a max of 3 on each side; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. At a 3-rep criterion, the daily set is typically 1 clean rep per side.

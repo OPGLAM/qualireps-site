@@ -11,6 +11,13 @@ name_en: "One-Arm Lock-Off"
 **Tirage vertical (tenue à un bras) · secondes par côté · unilatéral**
 *La tenue active en haut, sur un bras, et la façon sûre de travailler la descente à un bras.*
 
+## Ta barre, d'abord
+- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
+- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
+- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
+- Pour monter : une chaise stable, sans roulettes.
+
 ## Le mouvement
 Tiens la position haute d'une traction à un bras, le temps prévu : menton au-dessus de la barre, coude de travail plié, main libre hors de la barre, corps de face. C'est le pendant à un bras de la suspension passive : la suspension tient le bas, le blocage tient le haut. Tiens d'un côté, puis change, et fais suivre chaque tenue d'une descente lente et contrôlée.
 

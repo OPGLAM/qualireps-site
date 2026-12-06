@@ -1,16 +1,16 @@
 ---
 exercise_id: "split-squat"
 chain: "squat"
-level: 1
+level: 3
 kind: "unilateral"
 unit: "reps"
 name_en: "Split Squat"
 steps_heading: "La répétition — visualise-la avant de la faire"
 ---
 
-# Fente statique
+# Split squat
 **Squat · reps · unilatéral**
-*Le point de départ accessible : une descente verticale sur une jambe, le pied arrière au sol pour l'équilibre.*
+*Le premier niveau sur une jambe : une descente verticale, le pied arrière au sol pour l'équilibre.*
 
 ## Le mouvement
 Pieds décalés, l'un devant, l'autre derrière. Plie les deux genoux pour descendre bien droit, jusqu'à ce que le genou arrière touche presque le sol, puis remonte en poussant surtout avec la jambe avant. Le pied arrière reste au sol pour l'équilibre et porte une petite part de la charge, environ un tiers. La jambe avant fait ainsi l'essentiel du travail, sans que tu aies encore à tenir en équilibre sur une jambe.

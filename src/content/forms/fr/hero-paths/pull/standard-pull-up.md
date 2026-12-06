@@ -12,6 +12,13 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 **Tirage vertical · reps · bilatéral**
 *La référence : tout le poids du corps, sans aide, le menton nettement au-dessus de la barre, sans élan.*
 
+## Ta barre, d'abord
+- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
+- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
+- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
+- Pour monter : une chaise stable, sans roulettes.
+
 ## Le mouvement
 Depuis une suspension complète, bras tendus, tire jusqu'à ce que le menton passe au-dessus de la barre, puis redescends sous contrôle jusqu'aux bras tendus. Ni appui du pied, ni balancement : le dos et les bras déplacent tout le poids du corps.
 

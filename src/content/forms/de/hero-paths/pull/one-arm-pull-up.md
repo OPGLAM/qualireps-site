@@ -12,6 +12,13 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 **Vertikales Ziehen · Wdh. pro Seite · einseitig**
 *Die letzte Stufe: ein voller Klimmzug an einem Arm, ohne Hilfe – die anspruchsvollste Variante des Ziehens mit Körpergewicht.*
 
+## Zuerst deine Stange
+- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
+- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
+- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
+- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
+- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+
 ## Die Bewegung
 Zieh dich aus dem einarmigen, ganz ausgehängten Hang hoch, bis das Kinn über der Stange ist, und senke dich kontrolliert ab, bis der Arm gestreckt ist. Die freie Hand hält nichts. Ein Arm zieht das ganze Körpergewicht, während der Oberkörper der Drehung widersteht. Mach die Wiederholungen auf einer Seite, dann wechsle.
 

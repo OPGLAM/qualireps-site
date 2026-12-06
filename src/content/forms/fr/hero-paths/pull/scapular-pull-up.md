@@ -1,7 +1,7 @@
 ---
 exercise_id: "scapular-pull-up"
 chain: "pull"
-level: 2
+level: 3
 kind: "bilateral"
 unit: "reps"
 name_en: "Scapular Pull-Up"
@@ -11,6 +11,13 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 # Traction scapulaire
 **Tirage vertical (omoplates actives) · reps · bilatéral**
 *Le premier mouvement actif : abaisser les omoplates, le début de chaque traction.*
+
+## Ta barre, d'abord
+- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
+- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
+- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
+- Pour monter : une chaise stable, sans roulettes.
 
 ## Le mouvement
 Depuis la suspension bras tendus, **sans plier les coudes**, abaisse les épaules loin des oreilles. Le corps monte de quelques centimètres. Marque un temps, puis reviens en suspension relâchée. Les bras ne plient jamais : tout le mouvement vient des omoplates.

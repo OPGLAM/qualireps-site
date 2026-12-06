@@ -1,6 +1,6 @@
 # Guías técnicas — Índice
 
-Lista de referencia de todas las guías de ejercicios de QualiReps V2. 40 guías únicas: 39 niveles de movimiento de las progresiones (17 de flexiones + 12 de dominadas + 10 de sentadillas), más 1 guía para el press con kettlebell (un solo ejercicio, con cualquier carga). Los ejercicios personalizados no tienen guía.
+Lista de referencia de todas las guías de ejercicios de QualiReps V2. 42 guías únicas: 41 niveles de movimiento de las progresiones (17 de flexiones + 12 de dominadas + 12 de sentadillas), más 1 guía para el press con kettlebell (un solo ejercicio, con cualquier carga). Los ejercicios personalizados no tienen guía.
 
 > El concepto de Open Path se retiró (31/05/2026). Se eliminaron las 11 guías exclusivas de Open y la tabla de correspondencias (`_OVERLAPS.md`); los 3 antiguos ejercicios comunes (`standard-push-up`, `standard-pull-up`, `dead-hang`) quedan solo como las guías de nivel de las progresiones que siempre fueron.
 
@@ -34,16 +34,18 @@ Lista de referencia de todas las guías de ejercicios de QualiReps V2. 40 guías
 | 16 | `one-arm-self-assisted-push-up` | `hero-paths/push/one-arm-self-assisted-push-up.md` |
 | 17 | `one-arm-push-up-wide-stance` | `hero-paths/push/one-arm-push-up-wide-stance.md` |
 
+> Lote 5 (06/12/2026): la progresión de dominadas pasa a ser puramente vertical: primero se retira la ayuda, hasta llegar a todo el peso del cuerpo, y después el peso pasa a un solo brazo. Las tres dominadas australianas (antiguos niv. 3–5, una tracción horizontal) salen de la progresión; sus guías quedan aparcadas en `coach-content-parked/rowing/` para una futura progresión de remo. Nuevas: la suspensión asistida (niv. 1), la dominada asistida con un pie (niv. 5) y la dominada negativa (niv. 6); la dominada asistida con el pie (antiguo niv. 6) pasa a ser el niv. 4, con los dos pies, y se reescribió por completo. La progresión de sentadillas gana dos niveles de entrada con las dos piernas (sentadilla asistida, sentadilla con peso corporal): todos los niveles anteriores de sentadillas suben 2 puestos. Todas las guías de dominadas empiezan con «Primero, tu barra». Las guías nuevas y sus criterios esperan la revisión del coach.
+
 ## Progresión de dominadas (12 niveles)
 
 | Nivel | exercise_id | Archivo |
 |---|---|---|
-| 1 | `dead-hang` | `hero-paths/pull/dead-hang.md` |
-| 2 | `scapular-pull-up` | `hero-paths/pull/scapular-pull-up.md` |
-| 3 | `australian-pull-up-high-angle` | `hero-paths/pull/australian-pull-up-high-angle.md` |
-| 4 | `australian-pull-up-mid-angle` | `hero-paths/pull/australian-pull-up-mid-angle.md` |
-| 5 | `australian-pull-up-low-angle` | `hero-paths/pull/australian-pull-up-low-angle.md` |
-| 6 | `foot-assisted-pull-up` | `hero-paths/pull/foot-assisted-pull-up.md` |
+| 1 | `supported-hang` | `hero-paths/pull/supported-hang.md` |
+| 2 | `dead-hang` | `hero-paths/pull/dead-hang.md` |
+| 3 | `scapular-pull-up` | `hero-paths/pull/scapular-pull-up.md` |
+| 4 | `foot-assisted-pull-up` | `hero-paths/pull/foot-assisted-pull-up.md` |
+| 5 | `foot-assisted-pull-up-one-foot` | `hero-paths/pull/foot-assisted-pull-up-one-foot.md` |
+| 6 | `negative-pull-up` | `hero-paths/pull/negative-pull-up.md` |
 | 7 | `standard-pull-up` | `hero-paths/pull/standard-pull-up.md` |
 | 8 | `typewriter-pull-up` | `hero-paths/pull/typewriter-pull-up.md` |
 | 9 | `archer-pull-up` | `hero-paths/pull/archer-pull-up.md` |
@@ -51,20 +53,22 @@ Lista de referencia de todas las guías de ejercicios de QualiReps V2. 40 guías
 | 11 | `one-arm-lock-off` | `hero-paths/pull/one-arm-lock-off.md` |
 | 12 | `one-arm-pull-up` | `hero-paths/pull/one-arm-pull-up.md` |
 
-## Progresión de sentadillas (10 niveles)
+## Progresión de sentadillas (12 niveles)
 
 | Nivel | exercise_id | Archivo |
 |---|---|---|
-| 1 | `split-squat` | `hero-paths/squat/split-squat.md` |
-| 2 | `bulgarian-split-squat` | `hero-paths/squat/bulgarian-split-squat.md` |
-| 3 | `single-leg-box-squat-high` | `hero-paths/squat/single-leg-box-squat-high.md` |
-| 4 | `single-leg-box-squat-chair` | `hero-paths/squat/single-leg-box-squat-chair.md` |
-| 5 | `single-leg-box-squat-low` | `hero-paths/squat/single-leg-box-squat-low.md` |
-| 6 | `pistol-heavy-counterweight-heel-elevated` | `hero-paths/squat/pistol-heavy-counterweight-heel-elevated.md` |
-| 7 | `pistol-heavy-counterweight-heel-flat` | `hero-paths/squat/pistol-heavy-counterweight-heel-flat.md` |
-| 8 | `pistol-light-counterweight` | `hero-paths/squat/pistol-light-counterweight.md` |
-| 9 | `pistol-arms-counterweight` | `hero-paths/squat/pistol-arms-counterweight.md` |
-| 10 | `free-pistol` | `hero-paths/squat/free-pistol.md` |
+| 1 | `assisted-squat` | `hero-paths/squat/assisted-squat.md` |
+| 2 | `bodyweight-squat` | `hero-paths/squat/bodyweight-squat.md` |
+| 3 | `split-squat` | `hero-paths/squat/split-squat.md` |
+| 4 | `bulgarian-split-squat` | `hero-paths/squat/bulgarian-split-squat.md` |
+| 5 | `single-leg-box-squat-high` | `hero-paths/squat/single-leg-box-squat-high.md` |
+| 6 | `single-leg-box-squat-chair` | `hero-paths/squat/single-leg-box-squat-chair.md` |
+| 7 | `single-leg-box-squat-low` | `hero-paths/squat/single-leg-box-squat-low.md` |
+| 8 | `pistol-heavy-counterweight-heel-elevated` | `hero-paths/squat/pistol-heavy-counterweight-heel-elevated.md` |
+| 9 | `pistol-heavy-counterweight-heel-flat` | `hero-paths/squat/pistol-heavy-counterweight-heel-flat.md` |
+| 10 | `pistol-light-counterweight` | `hero-paths/squat/pistol-light-counterweight.md` |
+| 11 | `pistol-arms-counterweight` | `hero-paths/squat/pistol-arms-counterweight.md` |
+| 12 | `free-pistol` | `hero-paths/squat/free-pistol.md` |
 
 ## Press con kettlebell (1 guía, un solo ejercicio con la carga que elijas)
 
@@ -76,9 +80,9 @@ El press con kettlebell es un solo ejercicio, sin niveles: el usuario elige la c
 
 ## Totales
 
-- **Guías de movimiento de las progresiones**: 39 (17 de flexiones + 12 de dominadas + 10 de sentadillas)
+- **Guías de movimiento de las progresiones**: 41 (17 de flexiones + 12 de dominadas + 12 de sentadillas)
 - **Guía del press con kettlebell**: 1 (un solo ejercicio, con cualquier carga)
-- **Archivos Markdown únicos**: 40
+- **Archivos Markdown únicos**: 42
 - **Ejercicios disponibles en la app**: los niveles de las progresiones + el press con kettlebell (los ejercicios personalizados no tienen guía)
 
 ## Convención del encabezado (frontmatter)

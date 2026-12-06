@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-heavy-counterweight-heel-elevated"
 chain: "squat"
-level: 6
+level: 8
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"

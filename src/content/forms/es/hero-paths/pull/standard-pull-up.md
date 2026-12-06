@@ -12,6 +12,13 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 **Tracción vertical · reps · bilateral**
 *La referencia: todo el peso del cuerpo, sin ayuda, la barbilla claramente por encima de la barra, sin balanceo (kipping).*
 
+## Primero, tu barra
+- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
+- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
+- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
+- Para alcanzarla: una silla estable, sin ruedas.
+
 ## El movimiento
 Desde la suspensión completa, tira hasta que la barbilla pase por encima de la barra y baja con control hasta estirar los brazos. Sin pie, sin balanceo: la espalda y los brazos mueven todo el peso del cuerpo.
 

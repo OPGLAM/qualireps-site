@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-arms-counterweight"
 chain: "squat"
-level: 9
+level: 11
 kind: "unilateral"
 unit: "reps"
 name_en: "Pistol — Arms as Counterweight"
@@ -32,12 +32,12 @@ Inspire en descendant, souffle en remontant ; un bref blocage du souffle en bas
 ## À surveiller
 - **Les bras se replient pendant la descente** → le contrepoids disparaît ; garde-les tendus vers l'avant du début à la fin.
 - **Les bras battent l'air pour l'équilibre** → tu ne tiens pas encore ce niveau. Pose légèrement le bout d'un doigt sur un appui vertical (pour l'équilibre, pas pour la charge) : c'est une façon valable d'alléger sans quitter le niveau, le temps que l'équilibre suive.
-- **Tomber en arrière** → penche-toi davantage en avant ; entraîne-toi avec le contrepoids léger (niveau 8), puis reviens.
+- **Tomber en arrière** → penche-toi davantage en avant ; entraîne-toi avec le contrepoids léger (niveau 10), puis reviens.
 - **Le talon se décolle** → ce niveau demande la plus grande mobilité de cheville jusqu'ici ; un talon qui se lève signale qu'une limite de cheville subsiste.
 
 ## Dans le niveau
 - *Plus dur :* bras croisés ou le long du corps (moins de contrepoids, vers le pistol squat libre) ; descente plus lente ; pause.
-- *Plus facile :* un petit poids dans les mains (retour au niveau 8) ; le bout d'un doigt pour l'équilibre.
+- *Plus facile :* un petit poids dans les mains (retour au niveau 10) ; le bout d'un doigt pour l'équilibre.
 
 ## Dosage
 Fixe ton max de chaque côté avec une série de calibrage (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier. Avec un critère de 3 répétitions, la série de tous les jours est en général 1 répétition propre par côté.

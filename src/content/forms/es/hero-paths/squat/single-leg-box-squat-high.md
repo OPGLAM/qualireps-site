@@ -1,7 +1,7 @@
 ---
 exercise_id: "single-leg-box-squat-high"
 chain: "squat"
-level: 3
+level: 5
 kind: "unilateral"
 unit: "reps"
 name_en: "Single-Leg Box Squat — High (~55–60 cm)"

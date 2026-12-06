@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-light-counterweight"
 chain: "squat"
-level: 8
+level: 10
 kind: "unilateral"
 unit: "reps"
 name_en: "Pistol — Light Counterweight + Heel Flat"
@@ -33,11 +33,11 @@ Atme beim Absenken ein, beim Hochdrücken aus; ein kurzes Luftanhalten mit Rumpf
 - **Zu aufrecht bleiben wollen** → mit einem leichten Gegengewicht kippt dich ein aufrechter Oberkörper nach hinten; die stärkere Vorneigung ist gewollt.
 - **Unten nach hinten kippen** → zu wenig Vorneigung, oder du balancierst noch, als wäre das Gegengewicht schwer.
 - **Zusammensacken nach vorn** → zu viel Neigung oder mehr Tiefe, als du im Moment kontrollierst.
-- **Ferse hebt ab** → Beweglichkeit im Sprunggelenk; passiert es immer wieder, geh zurück zu Stufe 7.
+- **Ferse hebt ab** → Beweglichkeit im Sprunggelenk; passiert es immer wieder, geh zurück zu Stufe 9.
 
 ## Innerhalb der Stufe
 - *Schwerer:* das Gegengewicht ganz weglassen (nur die Arme – die nächste Stufe); langsamer absenken; pausieren.
-- *Leichter:* etwas mehr Gegengewicht (Richtung Stufe 7); eine Fingerspitze fürs Gleichgewicht.
+- *Leichter:* etwas mehr Gegengewicht (Richtung Stufe 9); eine Fingerspitze fürs Gleichgewicht.
 
 ## Dosierung
 Leg dein Max für jede Seite mit einem Kontrollsatz fest (möglich ab einem Max von 3 pro Seite; darunter machst du einen Max-Test): so viele saubere Wiederholungen wie möglich, mit 2 in Reserve. Trainiere dann in einem Bereich: von der Hälfte des Max der schwächeren Seite (abgerundet) bis zu diesem Max minus 3, immer mit mindestens 2 Wiederholungen in Reserve, auf beiden Seiten gleich viele, die schwächere Seite zuerst. Rechne damit, dass sich diese Stufe schwerer anfühlt, als der kleine Unterschied beim Gegengewicht vermuten lässt: Der eigentliche Schritt ist, dass die ausbalancierende Wirkung des schweren Gegengewichts wegfällt.

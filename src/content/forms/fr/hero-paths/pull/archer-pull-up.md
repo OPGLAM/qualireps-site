@@ -12,6 +12,13 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 **Tirage vertical · reps par côté · unilatéral**
 *L'entrée dans le tirage à un bras : un bras tire, l'autre reste tendu et ne fait que guider.*
 
+## Ta barre, d'abord
+- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
+- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
+- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
+- Pour monter : une chaise stable, sans roulettes.
+
 ## Le mouvement
 Sur une prise large, monte vers une main pendant que l'autre bras reste tendu le long de la barre et ne prend qu'une petite part du travail. Le bras de travail fait l'essentiel du tirage ; le bras tendu sert à l'équilibre. Fais toutes les répétitions d'un côté, puis change.
 

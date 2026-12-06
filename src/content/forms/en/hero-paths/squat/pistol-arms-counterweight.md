@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-arms-counterweight"
 chain: "squat"
-level: 9
+level: 11
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"
@@ -31,12 +31,12 @@ Inhale on the descent, exhale on the drive up; brief brace at the bottom is fine
 ## Watch for
 - **Arms folding in during the descent** → that removes the counterweight; keep them reaching forward throughout.
 - **Arms flailing for balance** → the level isn't stable yet; a fingertip lightly on a vertical support (balance, not load) is a fair within-level regression while balance catches up.
-- **Falling backward** → more forward lean; rehearse with the light weight (level 8) and return.
+- **Falling backward** → more forward lean; rehearse with the light weight (level 10) and return.
 - **Heel lifting** → this level asks the most ankle range so far; a lifting heel means residual ankle limitation.
 
 ## Within the level
 - *Harder:* arms crossed or by the sides (less counterweight — toward the free pistol); slower descent; pause.
-- *Easier:* a token light weight in the hands (back to level 8); a fingertip for balance.
+- *Easier:* a token light weight in the hands (back to level 10); a fingertip for balance.
 
 ## Dose
 Set your max per side with a check set (from a max of 3 on each side; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. At a 3-rep criterion, the daily set is typically 1 clean rep per side.

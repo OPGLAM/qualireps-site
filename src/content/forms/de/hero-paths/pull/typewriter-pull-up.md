@@ -12,6 +12,13 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 **Vertikales Ziehen · Wdh. pro Seite · einseitig**
 *Der sanfteste Einstieg ins einarmige Ziehen: oben bleiben und die Last von Seite zu Seite verlagern.*
 
+## Zuerst deine Stange
+- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
+- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
+- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
+- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
+- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+
 ## Die Bewegung
 Zieh dich mit weitem Griff nach oben. Bleib oben und schieb das Kinn zu einer Hand hinüber: Dieser Arm beugt sich, der andere streckt sich zur Seite. Gleite durch die Mitte zurück zur anderen Hand. Der gebeugte Arm trägt den größten Teil der Last; der gestreckte stützt nur. Du arbeitest im oberen Teil der Bewegung, beide Hände bleiben an der Stange.
 

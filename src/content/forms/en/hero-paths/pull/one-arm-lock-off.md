@@ -10,6 +10,13 @@ unit: "seconds"
 **Pull vertical (one-arm hold) · seconds per side · unilateral**
 *The active top hold on one arm — and the safe way to build the one-arm descent.*
 
+## Your bar first
+- You will put your whole weight on it: it must be fixed very securely.
+- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
+- Before you hang, pull hard on it with your feet on the floor. It must not move.
+- If you can, choose a fixed structure: park bars, a gym.
+- To reach it: a stable chair without wheels.
+
 ## The movement
 Hold the top of a one-arm pull-up: chin over the bar, working elbow bent, free hand off, body square — for time. It is the one-arm mirror of the dead hang: the dead hang holds the bottom, the lock-off holds the top. Hold on one side, then switch, and pair each hold with a slow, controlled lower.
 

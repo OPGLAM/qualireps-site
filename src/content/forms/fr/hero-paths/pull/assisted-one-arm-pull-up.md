@@ -12,10 +12,17 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 **Tirage vertical · reps par côté · unilatéral**
 *La traction à un bras, avec l'aide de la main libre, une aide que tu réduis au fil des mois. C'est à ce niveau que tu passeras le plus de temps.*
 
+## Ta barre, d'abord
+- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
+- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
+- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
+- Pour monter : une chaise stable, sans roulettes.
+
 ## Le mouvement
 Une traction sur **un bras** ; la main libre t'aide, toujours de la même façon, celle que tu as choisie. C'est le même tirage vertical que la traction stricte, mais le bras de travail porte toute la charge que la main libre ne prend pas. Avec le temps, tu réduis l'aide. Fais toutes les répétitions d'un côté, puis change.
 
-Ce niveau est à la traction à un bras ce que la traction avec appui du pied (niveau 6) est à la traction stricte : une étape intermédiaire, avec une aide fixe que tu allèges peu à peu.
+Ce niveau est à la traction à un bras ce que les tractions avec appui (niveaux 4 et 5) sont à la traction stricte : une étape intermédiaire, avec une aide fixe que tu allèges peu à peu.
 
 ## Mise en place — choisis une aide et garde-la
 - **Main de travail** en pronation sur la barre, pouce enroulé.

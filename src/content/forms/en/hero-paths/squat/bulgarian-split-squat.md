@@ -1,7 +1,7 @@
 ---
 exercise_id: "bulgarian-split-squat"
 chain: "squat"
-level: 2
+level: 4
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"

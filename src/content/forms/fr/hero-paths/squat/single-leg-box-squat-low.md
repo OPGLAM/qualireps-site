@@ -1,7 +1,7 @@
 ---
 exercise_id: "single-leg-box-squat-low"
 chain: "squat"
-level: 5
+level: 7
 kind: "unilateral"
 unit: "reps"
 name_en: "Single-Leg Box Squat — Low (~20 cm)"

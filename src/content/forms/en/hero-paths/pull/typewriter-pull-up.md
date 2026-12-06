@@ -11,6 +11,13 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical · reps per side · unilateral**
 *The gentlest entry to one-arm pulling: stay at the top and shift the load side to side.*
 
+## Your bar first
+- You will put your whole weight on it: it must be fixed very securely.
+- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
+- Before you hang, pull hard on it with your feet on the floor. It must not move.
+- If you can, choose a fixed structure: park bars, a gym.
+- To reach it: a stable chair without wheels.
+
 ## The movement
 Pull up to the top on a wide grip, then — staying up — slide the chin across toward one hand while that arm bends and the other straightens out to the side. Slide back through the centre to the other hand. The bent arm carries most of the load; the straight arm only supports. You work the top range, both hands stay on the bar.
 

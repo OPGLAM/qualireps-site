@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-light-counterweight"
 chain: "squat"
-level: 8
+level: 10
 kind: "unilateral"
 unit: "reps"
 name_en: "Pistol — Light Counterweight + Heel Flat"
@@ -33,11 +33,11 @@ Inspire en descendant, souffle en remontant ; un bref blocage du souffle en bas
 - **Vouloir garder le buste trop droit** → avec un contrepoids léger, un buste droit te fait basculer en arrière ; l'inclinaison plus marquée vers l'avant est voulue.
 - **Tomber en arrière en bas** → pas assez d'inclinaison vers l'avant, ou tu t'équilibres encore comme avec le contrepoids lourd.
 - **Effondrement vers l'avant** → trop d'inclinaison, ou une profondeur que tu ne contrôles pas encore.
-- **Le talon se décolle** → mobilité de la cheville ; reviens au niveau 7 si ça se répète.
+- **Le talon se décolle** → mobilité de la cheville ; reviens au niveau 9 si ça se répète.
 
 ## Dans le niveau
 - *Plus dur :* supprime complètement le contrepoids (les bras seuls : c'est le niveau suivant) ; descente plus lente ; pause.
-- *Plus facile :* un peu plus de contrepoids (vers le niveau 7) ; le bout d'un doigt pour l'équilibre.
+- *Plus facile :* un peu plus de contrepoids (vers le niveau 9) ; le bout d'un doigt pour l'équilibre.
 
 ## Dosage
 Fixe ton max de chaque côté avec une série de calibrage (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier. Ce niveau te paraîtra plus dur que le petit écart de poids ne le laisse penser. Le vrai écart, c'est l'équilibre que t'apportait le contrepoids lourd, et que tu n'as plus.

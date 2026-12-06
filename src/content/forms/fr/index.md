@@ -1,6 +1,6 @@
 # Fiches techniques — Index
 
-La liste de toutes les fiches d'exercice de QualiReps V2. 40 fiches : 39 niveaux répartis sur les trois parcours (17 pompes + 12 tractions + 10 squat), plus 1 fiche pour le développé à la kettlebell (un seul exercice, à n'importe quelle charge). Les exercices personnalisés n'ont pas de fiche.
+La liste de toutes les fiches d'exercice de QualiReps V2. 42 fiches : 41 niveaux répartis sur les trois parcours (17 pompes + 12 tractions + 12 squat), plus 1 fiche pour le développé à la kettlebell (un seul exercice, à n'importe quelle charge). Les exercices personnalisés n'ont pas de fiche.
 
 > Le concept d'Open Path a été retiré (2026-05-31). Les 11 fiches propres à Open et la table de correspondance (`_OVERLAPS.md`) ont été supprimées ; les 3 anciens exercices communs (`standard-push-up`, `standard-pull-up`, `dead-hang`) restent, mais seulement comme fiches de niveau des parcours, ce qu'elles ont toujours été.
 
@@ -34,16 +34,18 @@ La liste de toutes les fiches d'exercice de QualiReps V2. 40 fiches : 39 niveau
 | 16 | `one-arm-self-assisted-push-up` | `hero-paths/push/one-arm-self-assisted-push-up.md` |
 | 17 | `one-arm-push-up-wide-stance` | `hero-paths/push/one-arm-push-up-wide-stance.md` |
 
+> Lot 5 (2026-12-06) : le parcours tractions devient entièrement vertical. On retire d'abord l'aide, jusqu'au poids du corps complet, puis le poids passe sur un bras. Les trois tractions australiennes (anciens N3–N5, un tirage horizontal) quittent le parcours ; leurs fiches sont mises de côté dans `coach-content-parked/rowing/` pour un futur parcours de tirage horizontal (Rowing). Nouveaux niveaux : la suspension avec appui (N1), la traction avec appui sur un pied (N5) et la traction négative (N6) ; la traction avec appui (ancien N6) devient le N4, sur deux pieds, et sa fiche est entièrement réécrite. Le parcours squat gagne deux niveaux d'entrée sur deux jambes (squat assisté, squat au poids du corps) : chaque ancien niveau de squat monte de 2. Chaque fiche du parcours tractions commence par « Ta barre, d'abord ». Les nouvelles fiches et leurs critères attendent la revue du coach.
+
 ## Parcours tractions (12 niveaux)
 
 | Niveau | exercise_id | Fichier |
 |---|---|---|
-| 1 | `dead-hang` | `hero-paths/pull/dead-hang.md` |
-| 2 | `scapular-pull-up` | `hero-paths/pull/scapular-pull-up.md` |
-| 3 | `australian-pull-up-high-angle` | `hero-paths/pull/australian-pull-up-high-angle.md` |
-| 4 | `australian-pull-up-mid-angle` | `hero-paths/pull/australian-pull-up-mid-angle.md` |
-| 5 | `australian-pull-up-low-angle` | `hero-paths/pull/australian-pull-up-low-angle.md` |
-| 6 | `foot-assisted-pull-up` | `hero-paths/pull/foot-assisted-pull-up.md` |
+| 1 | `supported-hang` | `hero-paths/pull/supported-hang.md` |
+| 2 | `dead-hang` | `hero-paths/pull/dead-hang.md` |
+| 3 | `scapular-pull-up` | `hero-paths/pull/scapular-pull-up.md` |
+| 4 | `foot-assisted-pull-up` | `hero-paths/pull/foot-assisted-pull-up.md` |
+| 5 | `foot-assisted-pull-up-one-foot` | `hero-paths/pull/foot-assisted-pull-up-one-foot.md` |
+| 6 | `negative-pull-up` | `hero-paths/pull/negative-pull-up.md` |
 | 7 | `standard-pull-up` | `hero-paths/pull/standard-pull-up.md` |
 | 8 | `typewriter-pull-up` | `hero-paths/pull/typewriter-pull-up.md` |
 | 9 | `archer-pull-up` | `hero-paths/pull/archer-pull-up.md` |
@@ -51,20 +53,22 @@ La liste de toutes les fiches d'exercice de QualiReps V2. 40 fiches : 39 niveau
 | 11 | `one-arm-lock-off` | `hero-paths/pull/one-arm-lock-off.md` |
 | 12 | `one-arm-pull-up` | `hero-paths/pull/one-arm-pull-up.md` |
 
-## Parcours squat (10 niveaux)
+## Parcours squat (12 niveaux)
 
 | Niveau | exercise_id | Fichier |
 |---|---|---|
-| 1 | `split-squat` | `hero-paths/squat/split-squat.md` |
-| 2 | `bulgarian-split-squat` | `hero-paths/squat/bulgarian-split-squat.md` |
-| 3 | `single-leg-box-squat-high` | `hero-paths/squat/single-leg-box-squat-high.md` |
-| 4 | `single-leg-box-squat-chair` | `hero-paths/squat/single-leg-box-squat-chair.md` |
-| 5 | `single-leg-box-squat-low` | `hero-paths/squat/single-leg-box-squat-low.md` |
-| 6 | `pistol-heavy-counterweight-heel-elevated` | `hero-paths/squat/pistol-heavy-counterweight-heel-elevated.md` |
-| 7 | `pistol-heavy-counterweight-heel-flat` | `hero-paths/squat/pistol-heavy-counterweight-heel-flat.md` |
-| 8 | `pistol-light-counterweight` | `hero-paths/squat/pistol-light-counterweight.md` |
-| 9 | `pistol-arms-counterweight` | `hero-paths/squat/pistol-arms-counterweight.md` |
-| 10 | `free-pistol` | `hero-paths/squat/free-pistol.md` |
+| 1 | `assisted-squat` | `hero-paths/squat/assisted-squat.md` |
+| 2 | `bodyweight-squat` | `hero-paths/squat/bodyweight-squat.md` |
+| 3 | `split-squat` | `hero-paths/squat/split-squat.md` |
+| 4 | `bulgarian-split-squat` | `hero-paths/squat/bulgarian-split-squat.md` |
+| 5 | `single-leg-box-squat-high` | `hero-paths/squat/single-leg-box-squat-high.md` |
+| 6 | `single-leg-box-squat-chair` | `hero-paths/squat/single-leg-box-squat-chair.md` |
+| 7 | `single-leg-box-squat-low` | `hero-paths/squat/single-leg-box-squat-low.md` |
+| 8 | `pistol-heavy-counterweight-heel-elevated` | `hero-paths/squat/pistol-heavy-counterweight-heel-elevated.md` |
+| 9 | `pistol-heavy-counterweight-heel-flat` | `hero-paths/squat/pistol-heavy-counterweight-heel-flat.md` |
+| 10 | `pistol-light-counterweight` | `hero-paths/squat/pistol-light-counterweight.md` |
+| 11 | `pistol-arms-counterweight` | `hero-paths/squat/pistol-arms-counterweight.md` |
+| 12 | `free-pistol` | `hero-paths/squat/free-pistol.md` |
 
 ## Développé à la kettlebell (1 fiche, un seul exercice à une charge au choix)
 
@@ -76,9 +80,9 @@ Le développé à la kettlebell est un seul exercice, sans niveaux : l'utilisat
 
 ## Totaux
 
-- **Fiches de mouvement des parcours** : 39 (17 pompes + 12 tractions + 10 squat)
+- **Fiches de mouvement des parcours** : 41 (17 pompes + 12 tractions + 12 squat)
 - **Fiche du développé à la kettlebell** : 1 (un seul exercice, à n'importe quelle charge)
-- **Fichiers markdown uniques** : 40
+- **Fichiers markdown uniques** : 42
 - **Exercices accessibles dans l'app** : les niveaux des parcours + le développé à la kettlebell (les exercices personnalisés n'ont pas de fiche)
 
 ## Convention d'en-tête

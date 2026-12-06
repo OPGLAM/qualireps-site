@@ -12,10 +12,17 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 **Vertikales Ziehen · Wdh. pro Seite · einseitig**
 *Der einarmige Klimmzug, bei dem die freie Hand hilft – eine Hilfe, die du über Monate verringerst. Auf dieser Stufe verbringst du den größten Teil der Progression.*
 
+## Zuerst deine Stange
+- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
+- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
+- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
+- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
+- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+
 ## Die Bewegung
 Ein Klimmzug an **einem Arm**; die freie Hand hilft gleichbleibend, so viel, wie du selbst festlegst. Derselbe vertikale Zug wie beim klassischen Klimmzug, aber der arbeitende Arm trägt die ganze Last, die die freie Hand nicht übernimmt. Mit der Zeit verringerst du die Hilfe. Mach alle Wiederholungen auf einer Seite, dann wechsle.
 
-Diese Stufe ist für den einarmigen Klimmzug, was der Klimmzug mit Fußunterstützung (Stufe 6) für den klassischen Klimmzug ist: eine Brücke mit fester Hilfe, die du nach und nach abbaust.
+Diese Stufe ist für den einarmigen Klimmzug, was die Klimmzüge mit Fußunterstützung (Stufen 4 und 5) für den klassischen Klimmzug sind: eine Brücke mit fester Hilfe, die du nach und nach abbaust.
 
 ## Ausgangsposition — wähle eine Hilfe und bleib dabei
 - **Arbeitende Hand** im Obergriff an der Stange, Daumen um die Stange.

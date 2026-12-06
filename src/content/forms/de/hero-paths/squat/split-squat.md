@@ -1,7 +1,7 @@
 ---
 exercise_id: "split-squat"
 chain: "squat"
-level: 1
+level: 3
 kind: "unilateral"
 unit: "reps"
 name_en: "Split Squat"
@@ -10,7 +10,7 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 
 # Split Squat
 **Kniebeuge · Wdh. · einseitig**
-*Der leichte Einstieg: ein senkrechtes Absenken auf einem Bein, der hintere Fuß bleibt fürs Gleichgewicht am Boden.*
+*Die erste einbeinige Stufe: ein senkrechtes Absenken, der hintere Fuß bleibt fürs Gleichgewicht am Boden.*
 
 ## Die Bewegung
 Die Füße stehen versetzt, einer vorn, einer hinten. Beuge beide Knie und senke dich senkrecht ab, bis das hintere Knie fast den Boden berührt, dann drücke dich vor allem mit dem vorderen Bein wieder hoch. Der hintere Fuß bleibt fürs Gleichgewicht am Boden und trägt einen kleinen Teil der Last, etwa ein Drittel. So macht das vordere Bein den Großteil der Arbeit, ohne dass du schon auf einem Bein balancieren musst.

@@ -1,7 +1,7 @@
 ---
 exercise_id: "bulgarian-split-squat"
 chain: "squat"
-level: 2
+level: 4
 kind: "unilateral"
 unit: "reps"
 name_en: "Bulgarian Split Squat"
@@ -10,15 +10,15 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 
 # Squat bulgare
 **Squat · reps · unilatéral**
-*La fente statique avec le pied arrière surélevé : plus de charge sur la jambe avant, moins d'aide de la jambe arrière.*
+*Le split squat avec le pied arrière surélevé : plus de charge sur la jambe avant, moins d'aide de la jambe arrière.*
 
 ## Le mouvement
-Une fente statique avec le pied arrière posé sur un banc ou une chaise derrière toi. Surélever le pied arrière met l'essentiel du poids sur la jambe avant et laisse au pied arrière moins d'appui pour pousser. La jambe avant travaille donc davantage, et tu restes stable, sans basculer d'avant en arrière.
+Un split squat avec le pied arrière posé sur un banc ou une chaise derrière toi. Surélever le pied arrière met l'essentiel du poids sur la jambe avant et laisse au pied arrière moins d'appui pour pousser. La jambe avant travaille donc davantage, et tu restes stable, sans basculer d'avant en arrière.
 
 ## Mise en place — et à quoi sert chaque point
 - **Derrière toi**, un banc ou une chaise stable de ~40–50 cm de haut.
 - **Pied avant** à plat, talon à ~70–80 cm devant le support, bien ancré : c'est la jambe qui pousse.
-- **Pied arrière :** le dessus du pied posé sur le bord du banc, lacets vers le bas. Il ne sert qu'à l'équilibre et porte bien moins de poids que dans la fente statique. → *sens presque tout le poids dans la jambe avant.*
+- **Pied arrière :** le dessus du pied posé sur le bord du banc, lacets vers le bas. Il ne sert qu'à l'équilibre et porte bien moins de poids que dans le split squat. → *sens presque tout le poids dans la jambe avant.*
 - **Buste** droit ou légèrement penché en avant, regard devant ; mains libres ou devant toi.
 
 ## La répétition — visualise-la avant de la faire
@@ -38,7 +38,7 @@ Inspire en descendant, souffle en remontant.
 
 ## Dans le niveau
 - *Plus dur :* descente plus lente ; pause en bas ; bras croisés (moins de contrepoids). Ça prépare au squat à une jambe sur box.
-- *Plus facile :* abaisse le support arrière vers la hauteur du sol (retour à la fente statique) ; le bout d'un doigt contre un mur.
+- *Plus facile :* abaisse le support arrière vers la hauteur du sol (retour au split squat) ; le bout d'un doigt contre un mur.
 
 ## Dosage
 Fixe ton max de chaque côté avec une série de calibrage (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier.

@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-light-counterweight"
 chain: "squat"
-level: 8
+level: 10
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"
@@ -32,11 +32,11 @@ Inhale on the descent, exhale on the drive up; brief brace at the bottom is fine
 - **Trying to stay too upright** → with a light weight, an upright torso tips you backward; the deeper forward lean is intended.
 - **Falling backward at the bottom** → not enough forward lean, or still balancing as if the weight were heavy.
 - **Forward collapse** → too much lean / depth beyond current control.
-- **Heel lifting** → ankle range; drop back to level 7 if it recurs.
+- **Heel lifting** → ankle range; drop back to level 9 if it recurs.
 
 ## Within the level
 - *Harder:* drop the weight entirely (arms only — the next level); slower descent; pause.
-- *Easier:* a bit more counterweight (toward level 7); a fingertip for balance.
+- *Easier:* a bit more counterweight (toward level 9); a fingertip for balance.
 
 ## Dose
 Set your max per side with a check set (from a max of 3 on each side; below that, a full test): as many clean reps as you can, keeping 2 in reserve. Then practice in a range: from half of the weaker side (rounded down) to its max minus 3, always leaving at least 2 reps in reserve, same count both sides, weaker side first. Expect this to feel harder than the small weight change suggests — losing the heavy weight's balancing effect is the real step.

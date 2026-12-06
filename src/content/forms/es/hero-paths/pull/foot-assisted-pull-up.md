@@ -1,42 +1,51 @@
 ---
 exercise_id: "foot-assisted-pull-up"
 chain: "pull"
-level: 6
+level: 4
 kind: "bilateral"
 unit: "reps"
-name_en: "Foot-Assisted Pull-Up"
+name_en: "Foot-Assisted Pull-Up — Both Feet"
 steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
-# Dominada asistida con el pie
+# Dominada asistida — con los dos pies
 **Tracción vertical · reps · bilateral**
-*El puente hacia la dominada completa: suspensión vertical, con un pie que asume una parte fija de la carga.*
+*Tu primera dominada de recorrido completo: los dos pies en una silla, las piernas ayudan mucho, pero el trabajo lo llevan los brazos y la espalda.*
+
+## Primero, tu barra
+- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
+- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
+- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
+- Para alcanzarla: una silla estable, sin ruedas.
 
 ## El movimiento
-Cuélgate de la barra con un pie apoyado en una silla o un banco colocado debajo. Lleva el pecho hacia arriba hasta que la barbilla pase por encima de la barra; el pie soporta una parte fija del peso corporal (tu ajuste), la misma en cada repetición. Baja hasta la suspensión completa. Es la primera tracción vertical de la progresión.
+Cuélgate de la barra con los dos pies en una silla colocada debajo. Tira hasta que la barbilla pase por encima de la barra mientras las piernas empujan de forma constante para ayudarte, y baja hasta estirar los brazos. El recorrido ya es el de verdad, vertical y completo; las piernas solo te quitan una parte del peso. Esa parte es tu ajuste, y es la misma en cada repetición.
 
-## Colocación — elige un ajuste de apoyo del pie y mantenlo
+## Colocación — elige la ayuda de las piernas y mantenla
+- **Silla** estable, sin ruedas, o un escalón o un banco, debajo de la barra o un poco por delante. Altura: al colgarte con los brazos estirados, tienes las rodillas bien dobladas y los pies apoyados enteros en el asiento.
 - **Barra** por encima de la cabeza; **agarre** prono, pulgares rodeando la barra, un poco más ancho que los hombros.
-- **Silla o banco** bajo la barra, a una altura que deje el muslo de la pierna de apoyo más o menos horizontal cuando el pie descansa encima.
-- **Pie** apoyado por la parte delantera en el borde, **cuádriceps pasivo**: es un punto de apoyo que reparte la carga, no un motor. → *siente que no estás subiendo con la pierna; el pie solo toma una parte constante del peso.*
-- La otra pierna cruzada por detrás, o colgando.
+- **Pies** apoyados enteros en el asiento, separados a la anchura de la cadera.
+- **Ayuda de las piernas:** es tu ajuste, cuánto empujan las piernas. Elígela en la primera sesión y mantenla, repetición tras repetición y cada vez que establezcas tu máximo. → *siente que los brazos y la espalda arrancan cada repetición; las piernas acompañan con una presión constante.*
 
 ## La repetición — visualízala antes de hacerla
-- **Coloca** los omóplatos y luego **lleva el pecho hacia la barra**, codos hacia atrás y hacia abajo, con la **barbilla claramente por encima** de la barra. → *siente que tiran los dorsales; la presión del pie es exactamente la misma que en la primera repetición.*
-- **Baja** en 2 s hasta la suspensión completa, brazos estirados, antes de la siguiente repetición.
+- **Coloca** los omóplatos (baja los hombros) y luego **lleva el pecho hacia la barra**, codos hacia atrás y hacia abajo. Las piernas se estiran mientras subes, empujando con la misma presión constante. → *siente que tiran los dorsales; las piernas nunca dan un impulso.*
+- **Arriba:** la barbilla claramente por encima de la barra, cabeza neutra.
+- **Baja** en 2 s hasta estirar los brazos, con las rodillas volviendo a doblarse, antes de la siguiente repetición.
 
 ## Respiración
 Exhala al subir, inhala al bajar. No contengas la respiración.
 
 ## Qué vigilar
-- **Subir empujando con el pie** → si el cuádriceps se contrae y te empuja, estás subiendo un escalón, no tirando. El pie sigue pasivo.
-- **Empujar más con el pie cuando llega la fatiga** → te sales del ajuste que elegiste; la misma presión en la repetición 1 y en la 10.
-- **Balanceo (kipping)** → cada repetición empieza desde una suspensión quieta.
-- **La barbilla no pasa** → con los ojos a la altura de la barra no basta; la barbilla, claramente por encima.
+- **Saltar o impulsarte desde la silla** → las piernas empujan de forma constante, nunca te lanzan; con un salto es otro ejercicio.
+- **Empujar más con las piernas cuando llega la fatiga** → ya no puedes comparar con tu máximo; la misma presión en la primera repetición y en la última.
+- **La barbilla no pasa** → con los ojos a la altura de la barra no basta; la barbilla, claramente por encima, con la cabeza neutra.
+- **Una silla que se desliza o se tambalea** → para y busca una estable.
 
 ## Dentro del nivel
-- *Más difícil:* menos presión del pie (un ajuste más ligero); bajada más lenta; pausa arriba.
-- *Más fácil:* más presión del pie; o una banda elástica pasada por la barra, que sujetas con una mano para que se lleve parte de la carga.
+- *Más difícil:* las piernas empujan menos; bajada más lenta (3 s); una pausa corta arriba.
+- *Más fácil:* las piernas empujan más; un recorrido más corto arriba, que recuperas poco a poco.
+- Cuando las piernas ya solo te ayudan un poco, puedes pasar al nivel siguiente: un solo pie en la silla.
 
 ## Dosis
-Elige tu ajuste de apoyo del pie en la primera sesión y mantenlo, tanto en tus series diarias como cada vez que establezcas tu máximo. Establece tu máximo con una serie de control (posible desde un máximo de 3; por debajo, haz un test completo): tantas repeticiones limpias como puedas, dejando 2 en reserva. Después, trabaja dentro de un rango: de la mitad de ese máximo (redondeada hacia abajo) a tu máximo menos 3, dejando siempre al menos 2 repeticiones en reserva.
+Elige la ayuda de las piernas en la primera sesión y mantenla, tanto en tus series diarias como cada vez que establezcas tu máximo. Establece tu máximo con una serie de control (posible desde un máximo de 3; por debajo, haz un test completo): tantas repeticiones limpias como puedas, dejando 2 en reserva. Después, trabaja dentro de un rango: de la mitad de ese máximo (redondeada hacia abajo) a tu máximo menos 3, dejando siempre al menos 2 repeticiones en reserva.

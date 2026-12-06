@@ -1,7 +1,7 @@
 ---
 exercise_id: "free-pistol"
 chain: "squat"
-level: 10
+level: 12
 kind: "unilateral"
 unit: "reps"
 name_en: "Free Pistol"
@@ -32,16 +32,16 @@ Inspire en descendant, souffle en remontant ; à cet effort, un bref blocage du
 ## À surveiller
 - **Rebondir ou se balancer en bas** → la norme, c'est une pause contrôlée, sans élan.
 - **La jambe libre retombe** → les fléchisseurs de hanche se fatiguent ; la série est finie.
-- **Chute en arrière ou en avant** → le niveau n'est pas encore acquis ; reviens au niveau 9 (avec le bout d'un doigt si besoin), consolide-le, puis mesure de nouveau ton max.
+- **Chute en arrière ou en avant** → le niveau n'est pas encore acquis ; reviens au niveau 11 (avec le bout d'un doigt si besoin), consolide-le, puis mesure de nouveau ton max.
 - **Le talon se décolle** → une limite de cheville subsiste, et se montre avec la fatigue.
 
 ## Dans le niveau
 Une fois le critère atteint, tu continues de travailler ce dernier niveau.
 
 - *Plus dur :* bras le long du corps ; pistol squat en déficit (debout sur un support surélevé, la jambe libre descend plus bas que ton pied d'appui) ; tempo lent. Pour ajouter une charge, crée un exercice personnalisé avec charge : les parcours n'enregistrent pas de charge.
-- *Plus facile :* remets les bras devant, ou le bout d'un doigt ; reviens au niveau bras en contrepoids (9).
+- *Plus facile :* remets les bras devant, ou le bout d'un doigt ; reviens au niveau bras en contrepoids (11).
 
-> **Une remarque sur l'anatomie.** Le pistol squat libre strict dépend en partie des proportions du corps. Des fémurs longs par rapport aux tibias, ou une mobilité de cheville qui résiste, peuvent le rendre mécaniquement difficile, quelle que soit la force. Si tu stagnes après une longue pratique et un vrai travail de la cheville, c'est peut-être l'anatomie, pas un échec de l'entraînement. Une pratique durable aux niveaux avec contrepoids (7–8) est en soi un point d'arrivée légitime en force. Le pistol squat libre strict en est un, pas le seul.
+> **Une remarque sur l'anatomie.** Le pistol squat libre strict dépend en partie des proportions du corps. Des fémurs longs par rapport aux tibias, ou une mobilité de cheville qui résiste, peuvent le rendre mécaniquement difficile, quelle que soit la force. Si tu stagnes après une longue pratique et un vrai travail de la cheville, c'est peut-être l'anatomie, pas un échec de l'entraînement. Une pratique durable aux niveaux avec contrepoids (9–10) est en soi un point d'arrivée légitime en force. Le pistol squat libre strict en est un, pas le seul.
 
 ## Dosage
 Fixe ton max de chaque côté avec une série de calibrage (possible dès un max de 3 de chaque côté ; en dessous, fais un test complet) : autant de répétitions propres que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié du max du côté faible (arrondie à l'inférieur) à ce max moins 3, en laissant toujours au moins 2 répétitions en réserve. Fais le même nombre de chaque côté, le côté faible en premier. Avec un critère de 3 répétitions, la série de tous les jours est en général 1 répétition propre par côté.

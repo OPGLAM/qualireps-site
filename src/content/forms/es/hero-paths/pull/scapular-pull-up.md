@@ -1,7 +1,7 @@
 ---
 exercise_id: "scapular-pull-up"
 chain: "pull"
-level: 2
+level: 3
 kind: "bilateral"
 unit: "reps"
 name_en: "Scapular Pull-Up"
@@ -11,6 +11,13 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 # Dominada escapular
 **Tracción vertical (omóplatos activos) · reps · bilateral**
 *El primer patrón activo: llevar los omóplatos hacia abajo, el inicio de toda dominada.*
+
+## Primero, tu barra
+- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
+- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
+- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
+- Para alcanzarla: una silla estable, sin ruedas.
 
 ## El movimiento
 Desde la suspensión con los brazos estirados, **sin doblar los codos**, baja los hombros alejándolos de las orejas. El cuerpo sube unos centímetros. Aguanta un momento y vuelve a la suspensión relajada. Los brazos no se doblan nunca: todo el movimiento sale de los omóplatos.

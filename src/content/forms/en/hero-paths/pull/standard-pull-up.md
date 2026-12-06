@@ -11,6 +11,13 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical · reps · bilateral**
 *The benchmark: full bodyweight, no assist, chin clearly over the bar, no kip.*
 
+## Your bar first
+- You will put your whole weight on it: it must be fixed very securely.
+- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
+- Before you hang, pull hard on it with your feet on the floor. It must not move.
+- If you can, choose a fixed structure: park bars, a gym.
+- To reach it: a stable chair without wheels.
+
 ## The movement
 From a full dead hang, pull until the chin clears the bar, then lower under control to straight arms. No foot, no swing — the back and arms move the whole bodyweight.
 

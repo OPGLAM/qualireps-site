@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-arms-counterweight"
 chain: "squat"
-level: 9
+level: 11
 kind: "unilateral"
 unit: "reps"
 name_en: "Pistol — Arms as Counterweight"
@@ -32,12 +32,12 @@ Atme beim Absenken ein, beim Hochdrücken aus; ein kurzes Luftanhalten mit Rumpf
 ## Worauf du achten solltest
 - **Arme werden beim Absenken angezogen** → damit fällt das Gegengewicht weg; halte sie die ganze Zeit nach vorn gestreckt.
 - **Arme rudern fürs Gleichgewicht** → die Stufe ist noch nicht stabil; eine Fingerspitze leicht an einer senkrechten Stütze (fürs Gleichgewicht, nicht um Last abzugeben) ist eine zulässige Erleichterung innerhalb der Stufe, bis das Gleichgewicht nachkommt.
-- **Nach hinten kippen** → mehr Vorneigung; übe mit dem leichten Gegengewicht (Stufe 8) und komm zurück.
+- **Nach hinten kippen** → mehr Vorneigung; übe mit dem leichten Gegengewicht (Stufe 10) und komm zurück.
 - **Ferse hebt ab** → diese Stufe verlangt bisher am meisten Beweglichkeit im Sprunggelenk; hebt die Ferse ab, ist das Sprunggelenk noch nicht beweglich genug.
 
 ## Innerhalb der Stufe
 - *Schwerer:* Arme verschränkt oder seitlich am Körper (weniger Gegengewicht – Richtung freier Pistol Squat); langsamer absenken; pausieren.
-- *Leichter:* ein kleines, leichtes Gegengewicht in den Händen (zurück zu Stufe 8); eine Fingerspitze fürs Gleichgewicht.
+- *Leichter:* ein kleines, leichtes Gegengewicht in den Händen (zurück zu Stufe 10); eine Fingerspitze fürs Gleichgewicht.
 
 ## Dosierung
 Leg dein Max für jede Seite mit einem Kontrollsatz fest (möglich ab einem Max von 3 pro Seite; darunter machst du einen Max-Test): so viele saubere Wiederholungen wie möglich, mit 2 in Reserve. Trainiere dann in einem Bereich: von der Hälfte des Max der schwächeren Seite (abgerundet) bis zu diesem Max minus 3, immer mit mindestens 2 Wiederholungen in Reserve, auf beiden Seiten gleich viele, die schwächere Seite zuerst. Bei einem Kriterium von 3 Wiederholungen ist der tägliche Satz meist 1 saubere Wiederholung pro Seite.

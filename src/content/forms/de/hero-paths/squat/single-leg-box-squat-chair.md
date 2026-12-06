@@ -1,7 +1,7 @@
 ---
 exercise_id: "single-leg-box-squat-chair"
 chain: "squat"
-level: 4
+level: 6
 kind: "unilateral"
 unit: "reps"
 name_en: "Single-Leg Box Squat — Chair (~45 cm)"

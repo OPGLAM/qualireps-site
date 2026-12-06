@@ -1,16 +1,16 @@
 ---
 exercise_id: "split-squat"
 chain: "squat"
-level: 1
+level: 3
 kind: "unilateral"
 unit: "reps"
 name_en: "Split Squat"
 steps_heading: "La repetición — visualízala antes de hacerla"
 ---
 
-# Zancada estática
+# Split squat
 **Sentadilla · reps · unilateral**
-*El punto de partida accesible: una bajada vertical sobre una pierna, con el pie de atrás en el suelo para el equilibrio.*
+*El primer nivel a una pierna: una bajada vertical, con el pie de atrás en el suelo para el equilibrio.*
 
 ## El movimiento
 Pies escalonados, uno delante y otro detrás. Dobla las dos rodillas para bajar en vertical hasta que la rodilla de atrás casi toque el suelo, y vuelve a subir empujando sobre todo con la pierna delantera. El pie de atrás se queda en el suelo para el equilibrio y soporta una pequeña parte de la carga, más o menos un tercio. Así la pierna delantera hace casi todo el trabajo sin que todavía haga falta equilibrio sobre una sola pierna.

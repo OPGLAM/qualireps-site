@@ -1,7 +1,7 @@
 ---
 exercise_id: "pistol-heavy-counterweight-heel-elevated"
 chain: "squat"
-level: 6
+level: 8
 kind: "unilateral"
 unit: "reps"
 name_en: "Pistol — Heavy Counterweight + Heel Elevated"

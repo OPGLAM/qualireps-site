@@ -1,7 +1,7 @@
 ---
 exercise_id: "single-leg-box-squat-chair"
 chain: "squat"
-level: 4
+level: 6
 kind: "unilateral"
 unit: "reps"
 steps_heading: "The rep — rehearse it before you do it"

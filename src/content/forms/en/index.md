@@ -1,6 +1,6 @@
 # Perfect Form Sheets — Index
 
-Master registry of all exercise content for QualiReps V2. 40 unique fiches: 39 Hero Path movement levels (17 push + 12 pull + 10 squat) plus 1 fiche for the kettlebell press (one exercise, any load). Custom exercises carry no fiche.
+Master registry of all exercise content for QualiReps V2. 42 unique fiches: 41 Hero Path movement levels (17 push + 12 pull + 12 squat) plus 1 fiche for the kettlebell press (one exercise, any load). Custom exercises carry no fiche.
 
 > The Open Path concept was removed (2026-05-31). The 11 Open-only fiches and the overlap mapping (`_OVERLAPS.md`) were deleted; the 3 former overlap exercises (`standard-push-up`, `standard-pull-up`, `dead-hang`) remain solely as the Hero Path level fiches they always were.
 
@@ -34,16 +34,18 @@ Master registry of all exercise content for QualiReps V2. 40 unique fiches: 39 H
 | 16 | `one-arm-self-assisted-push-up` | `hero-paths/push/one-arm-self-assisted-push-up.md` |
 | 17 | `one-arm-push-up-wide-stance` | `hero-paths/push/one-arm-push-up-wide-stance.md` |
 
+> Lot 5 (2026-12-06): the pull-up path becomes purely vertical — the help is taken away first, down to the full bodyweight, then the weight moves onto one arm. The three Australian pull-ups (former L3–L5, a horizontal pull) left the path; their fiches are parked in `coach-content-parked/rowing/` for a future Rowing path. New: the supported hang (L1), the foot-assisted pull-up on one foot (L5) and the negative pull-up (L6); the foot-assisted pull-up (former L6) becomes L4, on both feet, fully rewritten. The squat path gains two bilateral entry levels (assisted squat, bodyweight squat): every former squat level moves up by 2. Every pull-up fiche opens with "Your bar first". The new fiches and their criteria await coach review.
+
 ## Pull-up path (12 levels)
 
 | Level | exercise_id | File |
 |---|---|---|
-| 1 | `dead-hang` | `hero-paths/pull/dead-hang.md` |
-| 2 | `scapular-pull-up` | `hero-paths/pull/scapular-pull-up.md` |
-| 3 | `australian-pull-up-high-angle` | `hero-paths/pull/australian-pull-up-high-angle.md` |
-| 4 | `australian-pull-up-mid-angle` | `hero-paths/pull/australian-pull-up-mid-angle.md` |
-| 5 | `australian-pull-up-low-angle` | `hero-paths/pull/australian-pull-up-low-angle.md` |
-| 6 | `foot-assisted-pull-up` | `hero-paths/pull/foot-assisted-pull-up.md` |
+| 1 | `supported-hang` | `hero-paths/pull/supported-hang.md` |
+| 2 | `dead-hang` | `hero-paths/pull/dead-hang.md` |
+| 3 | `scapular-pull-up` | `hero-paths/pull/scapular-pull-up.md` |
+| 4 | `foot-assisted-pull-up` | `hero-paths/pull/foot-assisted-pull-up.md` |
+| 5 | `foot-assisted-pull-up-one-foot` | `hero-paths/pull/foot-assisted-pull-up-one-foot.md` |
+| 6 | `negative-pull-up` | `hero-paths/pull/negative-pull-up.md` |
 | 7 | `standard-pull-up` | `hero-paths/pull/standard-pull-up.md` |
 | 8 | `typewriter-pull-up` | `hero-paths/pull/typewriter-pull-up.md` |
 | 9 | `archer-pull-up` | `hero-paths/pull/archer-pull-up.md` |
@@ -51,20 +53,22 @@ Master registry of all exercise content for QualiReps V2. 40 unique fiches: 39 H
 | 11 | `one-arm-lock-off` | `hero-paths/pull/one-arm-lock-off.md` |
 | 12 | `one-arm-pull-up` | `hero-paths/pull/one-arm-pull-up.md` |
 
-## Squat path (10 levels)
+## Squat path (12 levels)
 
 | Level | exercise_id | File |
 |---|---|---|
-| 1 | `split-squat` | `hero-paths/squat/split-squat.md` |
-| 2 | `bulgarian-split-squat` | `hero-paths/squat/bulgarian-split-squat.md` |
-| 3 | `single-leg-box-squat-high` | `hero-paths/squat/single-leg-box-squat-high.md` |
-| 4 | `single-leg-box-squat-chair` | `hero-paths/squat/single-leg-box-squat-chair.md` |
-| 5 | `single-leg-box-squat-low` | `hero-paths/squat/single-leg-box-squat-low.md` |
-| 6 | `pistol-heavy-counterweight-heel-elevated` | `hero-paths/squat/pistol-heavy-counterweight-heel-elevated.md` |
-| 7 | `pistol-heavy-counterweight-heel-flat` | `hero-paths/squat/pistol-heavy-counterweight-heel-flat.md` |
-| 8 | `pistol-light-counterweight` | `hero-paths/squat/pistol-light-counterweight.md` |
-| 9 | `pistol-arms-counterweight` | `hero-paths/squat/pistol-arms-counterweight.md` |
-| 10 | `free-pistol` | `hero-paths/squat/free-pistol.md` |
+| 1 | `assisted-squat` | `hero-paths/squat/assisted-squat.md` |
+| 2 | `bodyweight-squat` | `hero-paths/squat/bodyweight-squat.md` |
+| 3 | `split-squat` | `hero-paths/squat/split-squat.md` |
+| 4 | `bulgarian-split-squat` | `hero-paths/squat/bulgarian-split-squat.md` |
+| 5 | `single-leg-box-squat-high` | `hero-paths/squat/single-leg-box-squat-high.md` |
+| 6 | `single-leg-box-squat-chair` | `hero-paths/squat/single-leg-box-squat-chair.md` |
+| 7 | `single-leg-box-squat-low` | `hero-paths/squat/single-leg-box-squat-low.md` |
+| 8 | `pistol-heavy-counterweight-heel-elevated` | `hero-paths/squat/pistol-heavy-counterweight-heel-elevated.md` |
+| 9 | `pistol-heavy-counterweight-heel-flat` | `hero-paths/squat/pistol-heavy-counterweight-heel-flat.md` |
+| 10 | `pistol-light-counterweight` | `hero-paths/squat/pistol-light-counterweight.md` |
+| 11 | `pistol-arms-counterweight` | `hero-paths/squat/pistol-arms-counterweight.md` |
+| 12 | `free-pistol` | `hero-paths/squat/free-pistol.md` |
 
 ## Kettlebell press (1 fiche, one exercise at a load you choose)
 
@@ -76,9 +80,9 @@ The kettlebell press is one exercise with no levels: the user chooses the load (
 
 ## Totals
 
-- **Hero Path movement fiches**: 39 (17 push + 12 pull + 10 squat)
+- **Hero Path movement fiches**: 41 (17 push + 12 pull + 12 squat)
 - **KB press fiche**: 1 (one exercise, any load)
-- **Unique markdown files**: 40
+- **Unique markdown files**: 42
 - **Exercises accessible in the app**: Hero Path levels + the kettlebell press (Custom exercises carry no fiche)
 
 ## Frontmatter convention
