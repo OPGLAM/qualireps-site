@@ -81,7 +81,7 @@ export const en = {
       'All form guides',
     ],
     paid: [
-      'One exercise on every path, at the same time',
+      'As many exercises as you want on the paths, at the same time',
       'Unlimited exercises of your own',
       'Loads in kg or lb on your own exercises',
       'One license key for your other devices',
@@ -237,7 +237,7 @@ export const en = {
         'Pull-ups on a bar, from a supported hang to the one-arm pull-up, each level with its passage criterion. And the kettlebell press: one movement, your bell. Set the weight you own; change it when you choose.',
       ownH: 'Your own exercises',
       ownP: 'Anything outside the paths, with a load if it has one — dumbbells, a barbell, a machine. Kilograms or pounds.',
-      lockup: 'One exercise per path at a time, and as many of your own as you like.',
+      lockup: 'With a license, as many exercises as you like, on the paths and of your own.',
     },
     practice: {
       eyebrow: '05 / Practice',
@@ -325,7 +325,7 @@ export const en = {
         },
         {
           q: 'What does the purchase add?',
-          a: 'One exercise on every path at the same time, and as many exercises of your own as you want, with loads. {price} once: a lifetime license, no subscription, no ads.',
+          a: 'As many exercises as you want at the same time, on the paths and of your own, with loads. {price} once: a lifetime license, no subscription, no ads.',
         },
         {
           q: 'How do I pay, and use my other devices?',
@@ -386,7 +386,7 @@ export const en = {
         items: [
           'Every exercise starts from a max: your best clean reps, or your best clean seconds for a hold.',
           'You set your max in one of four ways. A check set, the recommended one: as many clean reps as you can while keeping 2 in reserve; your max becomes those reps plus 2, higher or lower than before, with no 24-hour rest. A full test, to your last clean rep, followed by 24 hours of recovery. A test you have already done. Or an estimate, marked as such, which the app suggests confirming with a check set. When you start an exercise, pick a level or load where you can do 5 to 10 clean reps: that is where sets size best. A hold has its own check, the check hold, also recommended: hold until the first sign your position is slipping (hips sag, grip slips, or shaking changes your position), then stop; the time held becomes your max, marked estimated, with no 24-hour rest. Maxes under 3 reps, or under 10 seconds for a hold, use a full test: a check set needs room for at least one rep with 2 left.',
-          'Your max also rises when a set shows you can do more: the reps you did plus the reps you had left, marked estimated. Between full tests, your max can rise by up to 2 reps above your last full test, or above the max you started the level or load with; beyond that, the app asks for a full test. A check hold can raise the max of a hold by up to 15 % above that point (at least 5 seconds). Only a check set, a check hold or a test can lower it.',
+          'Your max also rises when a set shows you can do more: the reps you did plus the reps you had left, marked estimated. Only a check set, a check hold or a test can lower it.',
         ],
       },
       {
@@ -424,7 +424,7 @@ export const en = {
         h: 'After a break',
         paras: [],
         items: [
-          'After 2 weeks without a set on an exercise, its sets are sized from 90% of your max, and from 80% after 4 weeks, until you record a new max.',
+          'After 2 weeks without a set on an exercise, the sets proposed on the day you return to it are a little lighter: sized from 90% of your max, or 80% after 4 weeks. From the next day they are sized from your max again; your max itself never changes.',
           'After 4 weeks, a check set is recommended (a check hold for a hold; a full test for small maxes). Nothing is blocked.',
         ],
       },
@@ -449,7 +449,7 @@ export const en = {
         h: 'Rest days',
         paras: [],
         items: [
-          'Under Settings → <em>Active days</em>, you choose the days you train. Sunday is off by default.',
+          'Under Settings → <em>Active days</em>, you choose the days you train. All seven days are active by default.',
           'On a rest day, no set can be logged live. Past sets can still be added.',
         ],
       },
@@ -469,11 +469,11 @@ export const en = {
   pricing: {
     title: 'Pricing — QualiReps',
     description:
-      'One exercise free, with every level of its path. 9,99 € once adds one exercise on every path at the same time, unlimited exercises of your own and loads in kg or lb. Paid through Paddle; no subscription, no ads.',
+      'One exercise free, with every level of its path. 9,99 € once adds unlimited exercises, on the paths and of your own, and loads in kg or lb. Paid through Paddle; no subscription, no ads.',
     eyebrow: 'Pricing',
     /** HTML: `{price}` is the price element. */
     h1Html: 'One exercise free. Every path for {price}.',
-    lead: 'Install free from your browser and use the whole ledger on one exercise, for as long as you like. Pay once for one exercise on every path and as many exercises of your own as you want, with loads. No subscription.',
+    lead: 'Install free from your browser and use the whole ledger on one exercise, for as long as you like. Pay once for as many exercises as you want, on the paths and of your own, with loads. No subscription.',
     freeLabel: 'Free',
     freeH: 'Free',
     freeAmount: '0 €',
@@ -500,7 +500,7 @@ export const en = {
       },
       {
         q: 'Is there a limit on the number of exercises?',
-        a: 'With a license: one exercise on every path at the same time, and as many exercises of your own as you want, with loads in kg or lb. The free version keeps one active exercise; archive it to start another.',
+        a: 'With a license, no: as many exercises as you want, on the paths and of your own, with loads in kg or lb. The free version keeps one active exercise; archive it to start another.',
       },
       {
         q: 'Does one license cover all my devices?',
@@ -598,7 +598,7 @@ export const en = {
       ctaLead: 'Get QualiReps and put this guide to work.',
       /** HTML: `{price}` is the price element; the link goes to /pricing. */
       ctaAltHtml:
-        'Installs from your browser on Android, iOS, and desktop. One exercise free; <a href="/pricing">{price} once</a> adds one exercise on every path and your own exercises, with loads.',
+        'Installs from your browser on Android, iOS, and desktop. One exercise free; <a href="/pricing">{price} once</a> adds unlimited exercises, on the paths and of your own, with loads.',
       /** Label before the English name of a translated guide (screen readers). */
       nameEnLabel: 'English name:',
     },

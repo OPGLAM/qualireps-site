@@ -73,7 +73,7 @@ export const es = {
       'Todas las guías técnicas',
     ],
     paid: [
-      'Un ejercicio en cada progresión, a la vez',
+      'Tantos ejercicios de las progresiones como quieras, a la vez',
       'Ejercicios propios ilimitados',
       'Cargas en kg o lb en tus propios ejercicios',
       'Una clave de licencia para tus otros dispositivos',
@@ -229,7 +229,7 @@ export const es = {
         'Dominadas en una barra, de la suspensión asistida a la dominada a una mano, cada nivel con su criterio para pasar al siguiente. Y el press con kettlebell: un solo movimiento, con tu kettlebell. Indica el peso de la que tienes; cámbialo cuando quieras.',
       ownH: 'Tus propios ejercicios',
       ownP: 'Todo lo que no está en las progresiones, con su carga si la lleva: mancuernas, una barra, una máquina. En kilos o en libras.',
-      lockup: 'Un ejercicio por progresión a la vez, y tantos ejercicios propios como quieras.',
+      lockup: 'Con licencia, tantos ejercicios como quieras, de las progresiones y propios.',
     },
     practice: {
       eyebrow: '05 / Práctica',
@@ -317,7 +317,7 @@ export const es = {
         },
         {
           q: '¿Qué añade la compra?',
-          a: 'Un ejercicio en cada progresión a la vez, y tantos ejercicios propios como quieras, con carga. {price}, una sola vez: una licencia de por vida, sin suscripción ni anuncios.',
+          a: 'Tantos ejercicios como quieras a la vez, de las progresiones y propios, con carga. {price}, una sola vez: una licencia de por vida, sin suscripción ni anuncios.',
         },
         {
           q: '¿Cómo pago y cómo la uso en mis otros dispositivos?',
@@ -378,7 +378,7 @@ export const es = {
         items: [
           'Cada ejercicio parte de un máximo: tus mejores repeticiones limpias, o tus mejores segundos limpios en un isométrico.',
           'Puedes establecer tu máximo de cuatro maneras. Una serie de control, la recomendada: tantas repeticiones limpias como puedas, dejando 2 en reserva; tu máximo pasa a ser esas repeticiones más 2, más alto o más bajo que antes, y no hace falta descansar 24 horas. Un test completo, hasta tu última repetición limpia, seguido de 24 horas de recuperación. Un test que ya hiciste. O una estimación, marcada como tal, que la app te sugiere confirmar con una serie de control. Al empezar un ejercicio, elige un nivel o una carga con los que puedas hacer de 5 a 10 repeticiones limpias: ahí es donde mejor se ajustan las series. Un isométrico tiene su propio control, el isométrico de control, también recomendado: aguanta hasta la primera señal de que pierdes la posición (la cadera se hunde, el agarre cede o el temblor te desestabiliza) y entonces detente; el tiempo aguantado pasa a ser tu máximo, marcado como estimado, y no hace falta descansar 24 horas. Con un máximo de menos de 3 repeticiones, o de menos de 10 segundos en un isométrico, se hace un test completo: una serie de control necesita margen para al menos una repetición con 2 en reserva.',
-          'Tu máximo también sube cuando una serie muestra que puedes hacer más: las repeticiones que hiciste más las que te quedaban, marcado como estimado. Entre dos tests completos, tu máximo puede subir como mucho 2 repeticiones por encima de tu último test completo, o del máximo con el que empezaste el nivel o la carga; más allá, la app te pide un test completo. Un isométrico de control puede subir el máximo de un isométrico hasta un 15 % por encima de ese punto (al menos 5 segundos). Solo una serie de control, un isométrico de control o un test pueden bajarlo.',
+          'Tu máximo también sube cuando una serie muestra que puedes hacer más: las repeticiones que hiciste más las que te quedaban, marcado como estimado. Solo una serie de control, un isométrico de control o un test pueden bajarlo.',
         ],
       },
       {
@@ -416,7 +416,7 @@ export const es = {
         h: 'Tras una pausa',
         paras: [],
         items: [
-          'Tras 2 semanas sin ninguna serie de un ejercicio, sus series se calculan con el 90 % de tu máximo, y con el 80 % tras 4 semanas, hasta que registres un nuevo máximo.',
+          'Tras 2 semanas sin ninguna serie de un ejercicio, las series que te propone la app el día que lo retomas son algo más ligeras: se calculan con el 90 % de tu máximo, o con el 80 % tras 4 semanas. Desde el día siguiente vuelven a calcularse con tu máximo; tu máximo en sí no cambia nunca.',
           'Tras 4 semanas, se recomienda una serie de control (un isométrico de control en un isométrico; un test completo con un máximo pequeño). No se bloquea nada.',
         ],
       },
@@ -441,7 +441,7 @@ export const es = {
         h: 'Días de descanso',
         paras: [],
         items: [
-          'En Ajustes → <em>Días de entrenamiento</em>, eliges los días en que entrenas. Por defecto, el domingo es día de descanso.',
+          'En Ajustes → <em>Días de entrenamiento</em>, eliges los días en que entrenas. Por defecto, los siete días están activos.',
           'En un día de descanso no se puede registrar ninguna serie en el momento. Las series ya hechas se pueden seguir añadiendo.',
         ],
       },
@@ -461,11 +461,11 @@ export const es = {
   pricing: {
     title: 'Precios — QualiReps',
     description:
-      'Un ejercicio gratis, con todos los niveles de su progresión. Por 9,99 €, una sola vez, añades un ejercicio en cada progresión a la vez, ejercicios propios ilimitados y cargas en kg o lb. Pago a través de Paddle; sin suscripción ni anuncios.',
+      'Un ejercicio gratis, con todos los niveles de su progresión. Por 9,99 €, una sola vez, añades ejercicios ilimitados, de las progresiones y propios, y cargas en kg o lb. Pago a través de Paddle; sin suscripción ni anuncios.',
     eyebrow: 'Precios',
     /** HTML: `{price}` is the price element. */
     h1Html: 'Un ejercicio gratis. Todas las progresiones por {price}.',
-    lead: 'Instálala gratis desde tu navegador y usa el diario completo con un ejercicio, todo el tiempo que quieras. Paga una vez por un ejercicio en cada progresión y tantos ejercicios propios como quieras, con carga. Sin suscripción.',
+    lead: 'Instálala gratis desde tu navegador y usa el diario completo con un ejercicio, todo el tiempo que quieras. Paga una vez por tantos ejercicios como quieras, de las progresiones y propios, con carga. Sin suscripción.',
     freeLabel: 'Gratis',
     freeH: 'Gratis',
     freeAmount: '0 €',
@@ -492,7 +492,7 @@ export const es = {
       },
       {
         q: '¿Hay un límite de ejercicios?',
-        a: 'Con licencia: un ejercicio en cada progresión a la vez, y tantos ejercicios propios como quieras, con cargas en kg o lb. La versión gratuita mantiene un ejercicio activo; archívalo para empezar otro.',
+        a: 'Con licencia, no: tantos ejercicios como quieras, de las progresiones y propios, con cargas en kg o lb. La versión gratuita mantiene un ejercicio activo; archívalo para empezar otro.',
       },
       {
         q: '¿Una licencia sirve para todos mis dispositivos?',
@@ -590,7 +590,7 @@ export const es = {
       ctaLead: 'Consigue QualiReps y pon en práctica esta guía.',
       /** HTML: `{price}` is the price element; the link goes to /pricing. */
       ctaAltHtml:
-        'Se instala desde el navegador en Android, iOS y escritorio. Un ejercicio gratis; por <a href="/pricing">{price}, una sola vez</a>, añades un ejercicio en cada progresión y tus propios ejercicios, con carga.',
+        'Se instala desde el navegador en Android, iOS y escritorio. Un ejercicio gratis; por <a href="/pricing">{price}, una sola vez</a>, añades ejercicios ilimitados, de las progresiones y propios, con carga.',
       /** Label before the English name of a translated guide (screen readers). */
       nameEnLabel: 'Nombre en inglés:',
     },

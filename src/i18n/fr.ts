@@ -73,7 +73,7 @@ export const fr = {
       'Toutes les fiches techniques',
     ],
     paid: [
-      'Un exercice sur chaque parcours, en même temps',
+      'Autant d’exercices que tu veux sur les parcours, en même temps',
       'Autant d’exercices personnalisés que tu veux',
       'Des charges en kg ou en lb sur tes exercices personnalisés',
       'La même clé de licence sur tous tes appareils',
@@ -229,7 +229,7 @@ export const fr = {
         'Les tractions, sur une barre : de la suspension avec appui à la traction à un bras, chaque niveau avec son critère de passage. Et le développé à la kettlebell : un seul mouvement, ta kettlebell. Indique son poids, et change-le quand tu veux.',
       ownH: 'Tes propres exercices',
       ownP: 'Tout ce qui sort des parcours, avec une charge s’il y en a une : haltères, barre, machine. En kilos ou en livres.',
-      lockup: 'Un exercice par parcours à la fois, et autant d’exercices personnalisés que tu veux.',
+      lockup: 'Avec une licence, autant d’exercices que tu veux, sur les parcours comme personnalisés.',
     },
     practice: {
       eyebrow: '05 / Pratique',
@@ -317,7 +317,7 @@ export const fr = {
         },
         {
           q: 'Qu’est-ce que l’achat ajoute ?',
-          a: 'Un exercice sur chaque parcours en même temps, et autant d’exercices personnalisés que tu veux, avec charge. {price} une fois : une licence à vie, sans abonnement ni publicité.',
+          a: 'Autant d’exercices que tu veux en même temps, sur les parcours comme personnalisés, avec charge. {price} une fois : une licence à vie, sans abonnement ni publicité.',
         },
         {
           q: 'Comment payer, et utiliser mes autres appareils ?',
@@ -378,7 +378,7 @@ export const fr = {
         items: [
           'Chaque exercice part d’un max : tes meilleures répétitions propres, ou tes meilleures secondes propres pour une tenue.',
           'Il y a quatre façons de fixer ton max. La série de calibrage, celle que l’app conseille : le plus de répétitions propres possible, en gardant 2 en réserve. Ton max devient ces répétitions plus 2, qu’il monte ou qu’il baisse, sans récupération de 24 heures. Le test complet, jusqu’à ta dernière répétition propre, suivi de 24 heures de récupération. Un test que tu as déjà fait. Ou une estimation, signalée comme telle, que l’app te propose de confirmer par une série de calibrage. Pour commencer un exercice, choisis un niveau ou une charge où tu fais 5 à 10 répétitions propres : c’est là que les séries se calculent le mieux. Pour une tenue, c’est la tenue de calibrage, elle aussi conseillée. Tiens jusqu’au premier signe que ta position commence à lâcher (le bassin s’affaisse, la prise glisse, ou des tremblements te font bouger), puis arrête-toi. Le temps tenu devient ton max, marqué estimé, sans récupération de 24 heures. Sous 3 répétitions, ou sous 10 secondes pour une tenue, le max se fixe par un test complet : pour une série de calibrage, il faut pouvoir faire au moins une répétition et en garder encore 2.',
-          'Ton max monte aussi quand une série montre que tu peux faire plus : il devient les répétitions faites plus celles qu’il te restait, et il est marqué estimé. Entre deux tests complets, il peut monter jusqu’à 2 répétitions au-dessus de ton dernier test complet, ou du max avec lequel tu as commencé le niveau ou la charge ; au-delà, l’app demande un test complet. Une tenue de calibrage peut faire monter le max d’une tenue jusqu’à 15 % au-dessus de ce point (au moins 5 secondes). Seuls une série de calibrage, une tenue de calibrage ou un test peuvent le faire baisser.',
+          'Ton max monte aussi quand une série montre que tu peux faire plus : il devient les répétitions faites plus celles qu’il te restait, et il est marqué estimé. Seuls une série de calibrage, une tenue de calibrage ou un test peuvent le faire baisser.',
         ],
       },
       {
@@ -416,7 +416,7 @@ export const fr = {
         h: 'Après une pause',
         paras: [],
         items: [
-          'Après 2 semaines sans série sur un exercice, ses séries sont calculées sur 90 % de ton max, puis sur 80 % après 4 semaines, jusqu’à ce que tu enregistres un nouveau max.',
+          'Après 2 semaines sans série sur un exercice, les séries proposées le jour où tu le reprends sont un peu allégées : calculées sur 90 % de ton max, ou sur 80 % après 4 semaines. Dès le lendemain, elles repartent de ton max ; ton max lui-même ne change jamais.',
           'Après 4 semaines, une série de calibrage est conseillée (une tenue de calibrage pour une tenue ; un test complet pour les petits max). Rien n’est bloqué.',
         ],
       },
@@ -441,7 +441,7 @@ export const fr = {
         h: 'Jours de repos',
         paras: [],
         items: [
-          'Dans Réglages → <em>Jours actifs</em>, tu choisis les jours où tu t’entraînes. Par défaut, le dimanche est un jour de repos.',
+          'Dans Réglages → <em>Jours actifs</em>, tu choisis les jours où tu t’entraînes. Par défaut, les sept jours sont actifs.',
           'Un jour de repos, impossible de noter une série en direct. Tu peux toujours ajouter des séries passées.',
         ],
       },
@@ -461,11 +461,11 @@ export const fr = {
   pricing: {
     title: 'Tarifs — QualiReps',
     description:
-      'Un exercice gratuit, avec tous les niveaux de son parcours. Pour 9,99 € une fois : un exercice sur chaque parcours en même temps, des exercices personnalisés illimités et des charges en kg ou en lb. Paiement via Paddle ; pas d’abonnement, pas de publicité.',
+      'Un exercice gratuit, avec tous les niveaux de son parcours. Pour 9,99 € une fois : des exercices illimités, sur les parcours comme personnalisés, et des charges en kg ou en lb. Paiement via Paddle ; pas d’abonnement, pas de publicité.',
     eyebrow: 'Tarifs',
     /** HTML: `{price}` is the price element. */
     h1Html: 'Un exercice gratuit. Tous les parcours pour {price}.',
-    lead: 'Installe l’app gratuitement depuis ton navigateur et utilise tout le carnet sur un exercice, aussi longtemps que tu veux. Paie une fois pour avoir un exercice sur chaque parcours et autant d’exercices personnalisés que tu veux, avec charge. Pas d’abonnement.',
+    lead: 'Installe l’app gratuitement depuis ton navigateur et utilise tout le carnet sur un exercice, aussi longtemps que tu veux. Paie une fois pour avoir autant d’exercices que tu veux, sur les parcours comme personnalisés, avec charge. Pas d’abonnement.',
     freeLabel: 'Gratuit',
     freeH: 'Gratuit',
     freeAmount: '0 €',
@@ -492,7 +492,7 @@ export const fr = {
       },
       {
         q: 'Il y a une limite au nombre d’exercices ?',
-        a: 'Avec une licence : un exercice sur chaque parcours en même temps, et autant d’exercices personnalisés que tu veux, avec des charges en kg ou en lb. La version gratuite garde un exercice actif ; archive-le pour en lancer un autre.',
+        a: 'Pas avec une licence : autant d’exercices que tu veux, sur les parcours comme personnalisés, avec des charges en kg ou en lb. La version gratuite garde un exercice actif ; archive-le pour en lancer un autre.',
       },
       {
         q: 'Une licence suffit pour tous mes appareils ?',
@@ -590,7 +590,7 @@ export const fr = {
       ctaLead: 'Installe QualiReps et mets cette fiche en pratique.',
       /** HTML: `{price}` is the price element; the link goes to /pricing. */
       ctaAltHtml:
-        'S’installe depuis ton navigateur sur Android, iOS et ordinateur. Un exercice gratuit ; <a href="/pricing">{price} une fois</a> pour ajouter un exercice sur chaque parcours et tes propres exercices, avec charge.',
+        'S’installe depuis ton navigateur sur Android, iOS et ordinateur. Un exercice gratuit ; <a href="/pricing">{price} une fois</a> pour des exercices illimités, sur les parcours comme personnalisés, avec charge.',
       /** Label before the English name of a translated guide (screen readers). */
       nameEnLabel: 'Nom anglais :',
     },

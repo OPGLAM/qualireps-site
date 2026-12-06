@@ -71,7 +71,7 @@ export const de = {
       'Alle Übungsanleitungen',
     ],
     paid: [
-      'Je eine Übung pro Progression, gleichzeitig',
+      'So viele Übungen aus den Progressionen, wie du willst, gleichzeitig',
       'Unbegrenzt viele eigene Übungen',
       'Eigene Übungen mit Gewicht, in kg oder lb',
       'Ein Lizenzschlüssel für deine anderen Geräte',
@@ -227,7 +227,7 @@ export const de = {
         'Klimmzüge an der Stange – vom unterstützten Hängen bis zum einarmigen Klimmzug, jede Stufe mit ihrem Kriterium für den Aufstieg. Dazu der Kettlebell-Press: eine Bewegung, deine Kettlebell. Trag das Gewicht ein, das du hast; wechsle es, wann du willst.',
       ownH: 'Deine eigenen Übungen',
       ownP: 'Alles, was in keiner Progression vorkommt, auf Wunsch mit Gewicht – Kurzhanteln, Langhantel, Maschine. In kg oder lb.',
-      lockup: 'Je eine Übung pro Progression gleichzeitig, dazu so viele eigene, wie du willst.',
+      lockup: 'Mit Lizenz so viele Übungen, wie du willst – aus den Progressionen und eigene.',
     },
     practice: {
       eyebrow: '05 / Training',
@@ -315,7 +315,7 @@ export const de = {
         },
         {
           q: 'Was bringt der Kauf?',
-          a: 'Je eine Übung pro Progression gleichzeitig und so viele eigene Übungen, wie du willst, auch mit Gewicht. {price} einmalig: eine unbefristete Lizenz, kein Abo, keine Werbung.',
+          a: 'So viele Übungen gleichzeitig, wie du willst – aus den Progressionen und eigene, auch mit Gewicht. {price} einmalig: eine unbefristete Lizenz, kein Abo, keine Werbung.',
         },
         {
           q: 'Wie bezahle ich, und wie nutze ich meine anderen Geräte?',
@@ -376,7 +376,7 @@ export const de = {
         items: [
           'Jede Übung beginnt mit einem Max: so vielen sauberen Wiederholungen, wie du am Stück schaffst – bei einer Halteübung der längsten sauberen Haltezeit.',
           'Du legst dein Max auf eine von vier Arten fest. Empfohlen ist der Kontrollsatz: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve; dein Max ist dann diese Zahl plus 2, höher oder niedriger als vorher, ohne 24 Stunden Erholung. Ein Max-Test bis zur letzten sauberen Wiederholung; danach erholt sich die Übung 24 Stunden. Ein Test, den du schon gemacht hast. Oder eine Schätzung, als solche markiert; die App schlägt dir vor, sie mit einem Kontrollsatz zu bestätigen. Wenn du eine Übung beginnst, wähle eine Stufe oder ein Gewicht, bei dem du 5 bis 10 saubere Wiederholungen schaffst: Dort lassen sich die Sätze am besten bemessen. Eine Halteübung hat ihre eigene Kontrolle, den Halte-Check, ebenfalls empfohlen: Halte bis zum ersten Anzeichen, dass deine Position nachgibt (die Hüfte hängt durch, der Griff rutscht oder Zittern bringt dich aus der Position), dann hör auf; die gehaltene Zeit wird dein Max, als geschätzt markiert, ohne 24 Stunden Erholung. Liegt dein Max unter 3 Wiederholungen, bei einer Halteübung unter 10 Sekunden, machst du einen Max-Test: Ein Kontrollsatz braucht Platz für mindestens eine Wiederholung mit 2 in Reserve.',
-          'Dein Max steigt auch, wenn ein Satz zeigt, dass mehr geht: auf die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Zwischen zwei Max-Tests liegt dein Max höchstens 2 Wiederholungen über deinem letzten Max-Test – oder über dem Max, mit dem du die Stufe oder das Gewicht begonnen hast; für mehr bittet dich die App um einen Max-Test. Bei einer Halteübung kann ein Halte-Check das Max höchstens 15 % über diesen Wert heben (mindestens 5 Sekunden). Senken können es nur ein Kontrollsatz, ein Halte-Check oder ein Test.',
+          'Dein Max steigt auch, wenn ein Satz zeigt, dass mehr geht: auf die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Senken können es nur ein Kontrollsatz, ein Halte-Check oder ein Test.',
         ],
       },
       {
@@ -414,7 +414,7 @@ export const de = {
         h: 'Nach einer Trainingspause',
         paras: [],
         items: [
-          'Nach 2 Wochen ohne Satz bei einer Übung bemisst die App ihre Sätze nach 90 % deines Max (nach 4 Wochen: 80 %), bis du ein neues Max einträgst.',
+          'Nach 2 Wochen ohne Satz bei einer Übung schlägt dir die App an dem Tag, an dem du sie wieder aufnimmst, etwas leichtere Sätze vor: nach 90 % deines Max bemessen (nach 4 Wochen: 80 %). Ab dem nächsten Tag zählt wieder dein Max; dein Max selbst ändert sich nie.',
           'Nach 4 Wochen wird ein Kontrollsatz empfohlen (bei einer Halteübung ein Halte-Check, bei kleinem Max ein Max-Test). Nichts wird gesperrt.',
         ],
       },
@@ -439,7 +439,7 @@ export const de = {
         h: 'Ruhetage',
         paras: [],
         items: [
-          'Unter Einstellungen → <em>Trainingstage</em> wählst du die Tage, an denen du trainierst. Sonntag ist standardmäßig frei.',
+          'Unter Einstellungen → <em>Trainingstage</em> wählst du die Tage, an denen du trainierst. Standardmäßig sind alle sieben Tage aktiv.',
           'An einem Ruhetag lässt sich kein Satz live eintragen. Nachtragen geht weiterhin.',
         ],
       },
@@ -459,11 +459,11 @@ export const de = {
   pricing: {
     title: 'Preise – QualiReps',
     description:
-      'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für 9,99 € einmalig kommen dazu: je eine Übung pro Progression gleichzeitig, unbegrenzt viele eigene Übungen und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
+      'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für 9,99 € einmalig kommen dazu: unbegrenzt viele Übungen, aus den Progressionen und eigene, und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
     eyebrow: 'Preise',
     /** HTML: `{price}` is the price element. */
     h1Html: 'Eine Übung kostenlos. Alle Progressionen für {price}.',
-    lead: 'Installiere die App kostenlos aus dem Browser und nutze das ganze Trainingstagebuch mit einer Übung, so lange du willst. Zahlst du einmal, bekommst du je eine Übung pro Progression und so viele eigene Übungen, wie du willst, auch mit Gewicht. Kein Abo.',
+    lead: 'Installiere die App kostenlos aus dem Browser und nutze das ganze Trainingstagebuch mit einer Übung, so lange du willst. Zahlst du einmal, bekommst du so viele Übungen, wie du willst, aus den Progressionen und eigene, auch mit Gewicht. Kein Abo.',
     freeLabel: 'Kostenlos',
     freeH: 'Kostenlos',
     freeAmount: '0 €',
@@ -490,7 +490,7 @@ export const de = {
       },
       {
         q: 'Ist die Zahl der Übungen begrenzt?',
-        a: 'Mit Lizenz: je eine Übung pro Progression gleichzeitig und so viele eigene Übungen, wie du willst, mit Gewicht in kg oder lb. Die kostenlose Version hat eine aktive Übung; archiviere sie, um eine andere zu beginnen.',
+        a: 'Mit Lizenz nicht: so viele Übungen, wie du willst, aus den Progressionen und eigene, mit Gewicht in kg oder lb. Die kostenlose Version hat eine aktive Übung; archiviere sie, um eine andere zu beginnen.',
       },
       {
         q: 'Gilt eine Lizenz für alle meine Geräte?',
@@ -589,7 +589,7 @@ export const de = {
       ctaLead: 'Hol dir QualiReps und setz diese Anleitung in die Praxis um.',
       /** HTML: `{price}` is the price element; the link goes to /pricing. */
       ctaAltHtml:
-        'Installation über den Browser auf Android, iOS und Desktop. Eine Übung kostenlos; <a href="/pricing">{price} einmalig</a> bringt je eine Übung pro Progression und deine eigenen Übungen, mit Gewicht.',
+        'Installation über den Browser auf Android, iOS und Desktop. Eine Übung kostenlos; <a href="/pricing">{price} einmalig</a> bringt unbegrenzt viele Übungen, aus den Progressionen und eigene, mit Gewicht.',
       /** Label before the English name of a translated guide (screen readers). */
       nameEnLabel: 'Englischer Name:',
     },
