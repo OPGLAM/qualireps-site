@@ -18,14 +18,14 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 - Steig auf einen stabilen Stuhl ohne Rollen, um an die Stange zu kommen.
 
 ## Die Bewegung
-Komm in die obere Position, das Kinn über der Stange: Steig von einem Stuhl hoch oder spring leicht hinauf. Dann nimm die Füße weg und lass dich kontrolliert ab, in 3 bis 5 Sekunden, bis die Arme ganz gestreckt sind. Eine Wiederholung ist ein Absenken.
+Steig auf einen Stuhl und komm so in die obere Position, das Kinn über der Stange. Dann nimm die Füße weg und lass dich kontrolliert ab, in 3 bis 5 Sekunden, bis die Arme ganz gestreckt sind. Eine Wiederholung ist ein Absenken.
 
 > **Warum das funktioniert:** Jeder ist beim Absenken einer Last stärker als beim Heben. Das Absenken eines Klimmzugs kannst du kontrollieren, lange bevor du dich hochziehen kannst – und dieses Absenken trainiert dieselben Muskeln auf derselben Bahn. Deshalb sind negative Klimmzüge die Brücke zum ersten vollen Klimmzug.
 
 ## Ausgangsposition — und wozu jeder Punkt dient
 - **Stuhl** stabil, ohne Rollen, oder ein Tritt oder eine Bank, unter der Stange: so hoch, dass dein Kinn über der Stange ist, wenn du darauf stehst und die Arme gebeugt sind.
 - **Stange** über dir; **Obergriff**, Daumen um die Stange, etwas breiter als schulterbreit.
-- **Hochkommen:** Steig vom Stuhl hoch, oder spring nur so hoch, wie du ohne Ruck abfangen kannst. Der Weg nach oben zählt nicht; er muss nur sicher sein.
+- **Hochkommen:** vom Stuhl aus in die obere Position. Der Weg nach oben zählt nicht; er muss nur sicher sein.
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
 - **Oben:** Kinn über der Stange, Ellbogen gebeugt und nah am Körper, Schultern weg von den Ohren nach unten gezogen. Nimm die Füße vom Stuhl. → *du spürst dein ganzes Gewicht in Händen und Rücken.*
@@ -38,7 +38,6 @@ Atme beim Absenken langsam aus; atme ein, während du wieder nach oben kommst.
 ## Worauf du achten solltest
 - **Im letzten Drittel durchsacken** → die Wiederholung endet dort, wo du die Kontrolle verlierst; bremse beim nächsten Mal früher.
 - **Ein Absenken schneller als 3 s** → es zählt nicht mehr als Wiederholung; beende den Satz dort.
-- **Zu hoch springen und mit einem Ruck abfangen** → steig lieber vom Stuhl hoch.
 - **Unten mit lockeren Schultern loslassen** → erst die Füße wieder auf die Unterlage, dann loslassen.
 
 ## Innerhalb der Stufe

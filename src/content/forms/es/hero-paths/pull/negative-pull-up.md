@@ -18,14 +18,14 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 - Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
-Ponte en la posición de arriba, con la barbilla por encima de la barra, subiéndote a una silla o con un pequeño salto. Después retira los pies y baja con control, en 3 a 5 segundos, hasta estirar del todo los brazos. Cada bajada es una repetición.
+Súbete a una silla para ponerte en la posición de arriba, con la barbilla por encima de la barra. Después retira los pies y baja con control, en 3 a 5 segundos, hasta estirar del todo los brazos. Cada bajada es una repetición.
 
 > **Por qué funciona:** todos somos más fuertes bajando un peso que subiéndolo. Puedes controlar la bajada de una dominada mucho antes de poder subir sin ayuda, y esa bajada trabaja los mismos músculos en el mismo recorrido. Por eso la negativa es el puente hacia la primera dominada completa.
 
 ## Colocación — y para qué sirve cada punto
 - **Silla** estable, sin ruedas, o un escalón o un banco, debajo de la barra: lo bastante alta para que, de pie encima, tengas la barbilla por encima de la barra con los brazos doblados.
 - **Barra** por encima de la cabeza; **agarre** prono, pulgares rodeando la barra, un poco más ancho que los hombros.
-- **Para subir:** súbete desde la silla, o salta solo hasta donde puedas sujetarte sin un tirón. La subida no cuenta; solo tiene que ser segura.
+- **Para subir:** desde la silla, hasta la posición de arriba. La subida no cuenta; solo tiene que ser segura.
 
 ## La repetición — visualízala antes de hacerla
 - **Arriba:** la barbilla por encima de la barra, codos doblados y pegados al cuerpo, hombros abajo, lejos de las orejas. Retira los pies de la silla. → *siente todo tu peso en las manos y la espalda.*
@@ -38,7 +38,6 @@ Suelta el aire despacio mientras bajas; toma aire al volver a subir.
 ## Qué vigilar
 - **Caer de golpe en el último tercio** → la repetición termina donde pierdes el control; la próxima vez, frena antes.
 - **Una bajada de menos de 3 s** → ya no cuenta como repetición; termina la serie ahí.
-- **Saltar demasiado alto y agarrarte con un tirón** → mejor súbete desde la silla.
 - **Soltarte abajo con los hombros relajados** → primero los pies en el apoyo, después suelta.
 
 ## Dentro del nivel

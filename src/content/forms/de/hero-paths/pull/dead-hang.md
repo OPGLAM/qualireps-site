@@ -44,4 +44,4 @@ Frei und gleichmäßig, ohne die Luft anzuhalten. Wird das Atmen mühsam, lässt
 - *Leichter:* kürzere Haltezeiten, mehr Sätze; oder zurück zum unterstützten Hängen (Stufe 1), die Füße auf einem Stuhl.
 
 ## Dosierung
-Miss dein Max mit einem Halte-Check (möglich ab einem Max von 10 s; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte danach pro Satz die Hälfte davon (höchstens 30 s). Beende jedes Halten deutlich, bevor der Griff nachgibt.
+Miss dein Max mit einer Haltekontrolle (möglich ab einem Max von 10 s; darunter machst du einen Max-Test): Halte bis zum ersten Anzeichen, dass deine Position nachgibt, dann hör auf. Die gehaltene Zeit ist dann dein Max. Ein Max-Test bleibt möglich. Halte danach pro Satz die Hälfte davon (höchstens 30 s). Beende jedes Halten deutlich, bevor der Griff nachgibt.

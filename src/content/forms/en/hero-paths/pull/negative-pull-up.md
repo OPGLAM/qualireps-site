@@ -17,14 +17,14 @@ steps_heading: "The rep — rehearse it before you do it"
 - To get up to it, use a stable chair without wheels.
 
 ## The movement
-Get to the top position, chin above the bar, by stepping up from a chair or with a small jump. Then take your feet away and lower yourself under control, in 3 to 5 seconds, all the way to straight arms. One rep is one lowering.
+Step up from a chair into the top position, chin above the bar. Then take your feet away and lower yourself under control, in 3 to 5 seconds, all the way to straight arms. One rep is one lowering.
 
 > **Why it works:** everyone is stronger lowering a weight than lifting it. You can control the descent of a pull-up well before you can pull yourself up, and that descent trains the same muscles along the same path. That is what makes the negative the bridge to the first full pull-up.
 
 ## Set-up — and what each part is for
 - **Chair** stable, without wheels, or a step or bench, under the bar: high enough that, standing on it, your chin is above the bar with bent arms.
 - **Bar** overhead; **grip** pronated, thumbs wrapped, a little wider than the shoulders.
-- **Getting up:** step up from the chair, or jump only as high as you can catch without a jolt. The way up does not count; it only has to be safe.
+- **Getting up:** from the chair, into the top position. The way up does not count; it only has to be safe.
 
 ## The rep — rehearse it before you do it
 - **Top:** chin above the bar, elbows bent and close to the body, shoulders down away from the ears. Take your feet off the chair. → *feel your whole weight in your hands and back.*
@@ -37,7 +37,6 @@ Breathe out slowly as you lower; breathe in on the way back up.
 ## Watch for
 - **Dropping through the last third** → the rep ends where you lose control; next time, slow down earlier.
 - **A lowering faster than 3 s** → it no longer counts as a rep; stop the set there.
-- **Jumping too high and catching with a jolt** → step up from the chair instead.
 - **Letting go at the bottom with relaxed shoulders** → feet back on the support first, then release.
 
 ## Within the level

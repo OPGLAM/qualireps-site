@@ -18,12 +18,12 @@ Feet staggered, one forward and one back. Bend both knees to lower straight down
 - **Stance** one foot forward, one back, set from the bottom position: kneel in a 90-90 (front knee and hip at ~90°, back knee under the hip), then stand up without moving the feet — about 70–85 cm apart. → *feel stable front-to-back before you move.*
 - **Front foot** flat, heel anchored — the leg that drives. **Back foot** on the ball, heel up — balance and a light share of load, not a motor.
 - **Weight** mostly on the front leg (~two-thirds), pressed through the front heel. → *feel the load sit in the front thigh, not the back foot.*
-- **Torso** vertical, gaze forward; hands on hips or forward for counterbalance.
+- **Torso** leaning slightly forward, back straight. Gaze forward; hands on hips or forward for counterbalance.
 
 ## The rep — rehearse it before you do it
-- **Top:** both legs nearly straight — knees soft, not locked; back heel up, on the ball of the back foot; torso upright.
-- **Descend** in 1–2 s, both knees bending together, hips and torso going straight down (not forward). → *feel the front quadriceps (front-thigh muscle) and glute (buttock muscle that extends the hip) take the weight.*
-- **Bottom:** both knees at ~90°; front thigh ~parallel, front shin vertical or nearly; torso upright, shoulder, hip and back knee stacked in one vertical line; back knee within a couple cm of the floor (light touch, no weight on it).
+- **Top:** both legs nearly straight — knees soft, not locked; back heel up, on the ball of the back foot; torso leaning slightly forward, back straight.
+- **Descend** in 1–2 s, both knees bending together, hips going straight down (not forward), the torso keeping its slight lean. → *feel the front quadriceps (front-thigh muscle) and glute (buttock muscle that extends the hip) take the weight.*
+- **Bottom:** both knees at ~90°; front thigh ~parallel, front shin vertical or nearly; torso still slightly forward, back straight, hip stacked over the back knee; back knee within a couple cm of the floor (light touch, no weight on it).
 - **Drive up** through the front heel to standing.
 - **Switch sides** after all reps on one side.
 
@@ -31,8 +31,8 @@ Feet staggered, one forward and one back. Bend both knees to lower straight down
 Inhale on the descent, exhale on the drive up.
 
 ## Watch for
-- **Front heel lifting or weight drifting onto the toes** → stance too short or leaning forward; step the front foot out, descend straight down.
-- **Torso leaning forward** → shifts load to the back leg; stay vertical, that's the point.
+- **Front heel lifting or weight drifting onto the toes** → stance too short or leaning too far forward; step the front foot out, descend straight down.
+- **Torso tipping well forward or back rounding** → keep the lean slight and the back straight; the hips go straight down.
 - **Knee caving inward** → track it over the foot (joint safety).
 
 ## Within the level

@@ -19,12 +19,12 @@ Die Füße stehen versetzt, einer vorn, einer hinten. Beuge beide Knie und senke
 - **Schrittstellung**, ein Fuß vorn, einer hinten, aus der tiefen Position eingerichtet: Knie dich in eine 90-90-Position (vorderes Knie und Hüfte bei ~90°, hinteres Knie unter der Hüfte), dann steh auf, ohne die Füße zu bewegen. Sie stehen dann etwa 70–85 cm auseinander. → *du spürst, dass du von vorn nach hinten stabil stehst, bevor du dich bewegst.*
 - **Vorderer Fuß** flach, die Ferse fest am Boden: Das ist das Bein, das drückt. **Hinterer Fuß** auf dem Fußballen, die Ferse oben: Er sorgt für Gleichgewicht und trägt etwas Last, er ist kein Antrieb.
 - **Körpergewicht** vor allem auf dem vorderen Bein (etwa zwei Drittel), über die vordere Ferse in den Boden gedrückt. → *du spürst die Last im vorderen Oberschenkel, nicht im hinteren Fuß.*
-- **Oberkörper** senkrecht, Blick nach vorn; Hände an der Hüfte oder als Gegengewicht nach vorn.
+- **Oberkörper** leicht nach vorn geneigt, Rücken gerade. Blick nach vorn; Hände an der Hüfte oder als Gegengewicht nach vorn.
 
 ## Die Wiederholung — geh sie im Kopf durch, bevor du sie machst
-- **Oben:** beide Beine fast gestreckt, die Knie weich, nicht durchgestreckt; hintere Ferse oben, auf dem Ballen des hinteren Fußes; Oberkörper aufrecht.
-- **Senke dich** in 1–2 s ab: Beide Knie beugen sich gleichzeitig, Hüfte und Oberkörper gehen senkrecht nach unten (nicht nach vorn). → *du spürst, wie der Quadrizeps (der vordere Oberschenkelmuskel) und der Gesäßmuskel (er streckt die Hüfte) die Last übernehmen.*
-- **Unten:** beide Knie bei ~90°; vorderer Oberschenkel etwa parallel zum Boden, vorderes Schienbein senkrecht oder fast; Oberkörper aufrecht, Schulter, Hüfte und hinteres Knie senkrecht übereinander; das hintere Knie höchstens ein, zwei Zentimeter über dem Boden (es darf ihn leicht berühren, aber ohne Last darauf).
+- **Oben:** beide Beine fast gestreckt, die Knie weich, nicht durchgestreckt; hintere Ferse oben, auf dem Ballen des hinteren Fußes; Oberkörper leicht nach vorn geneigt, Rücken gerade.
+- **Senke dich** in 1–2 s ab: Beide Knie beugen sich gleichzeitig, die Hüfte geht senkrecht nach unten (nicht nach vorn), der Oberkörper behält seine leichte Neigung. → *du spürst, wie der Quadrizeps (der vordere Oberschenkelmuskel) und der Gesäßmuskel (er streckt die Hüfte) die Last übernehmen.*
+- **Unten:** beide Knie bei ~90°; vorderer Oberschenkel etwa parallel zum Boden, vorderes Schienbein senkrecht oder fast; Oberkörper weiter leicht nach vorn geneigt, Rücken gerade, die Hüfte senkrecht über dem hinteren Knie; das hintere Knie höchstens ein, zwei Zentimeter über dem Boden (es darf ihn leicht berühren, aber ohne Last darauf).
 - **Drücke dich hoch** über die vordere Ferse, bis du stehst.
 - **Wechsle die Seite**, wenn alle Wiederholungen einer Seite gemacht sind.
 
@@ -32,8 +32,8 @@ Die Füße stehen versetzt, einer vorn, einer hinten. Beuge beide Knie und senke
 Atme beim Absenken ein, beim Hochdrücken aus.
 
 ## Worauf du achten solltest
-- **Vordere Ferse hebt ab oder das Körpergewicht wandert auf die Zehen** → Schrittstellung zu kurz oder Oberkörper nach vorn geneigt; setze den vorderen Fuß weiter vor und senke dich senkrecht ab.
-- **Oberkörper neigt sich nach vorn** → das verlagert die Last auf das hintere Bein; bleib senkrecht, genau darum geht es.
+- **Vordere Ferse hebt ab oder das Körpergewicht wandert auf die Zehen** → Schrittstellung zu kurz oder Oberkörper zu weit nach vorn geneigt; setze den vorderen Fuß weiter vor und senke dich senkrecht ab.
+- **Oberkörper kippt weit nach vorn oder der Rücken rundet sich** → nur leicht neigen, Rücken gerade; die Hüfte geht senkrecht nach unten.
 - **Knie knickt nach innen ein** → lass das Knie in Richtung Fußspitze zeigen (schont das Gelenk).
 
 ## Innerhalb der Stufe
