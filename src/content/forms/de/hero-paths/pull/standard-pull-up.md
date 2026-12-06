@@ -12,12 +12,10 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 **Vertikales Ziehen · Wdh. · beidseitig**
 *Der Maßstab: volles Körpergewicht, keine Hilfe, Kinn deutlich über der Stange, kein Schwung.*
 
-## Zuerst deine Stange
-- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
-- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
-- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
-- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
-- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+## Prüfe, ob deine Klimmzugstange sicher befestigt ist
+- Du hängst dich mit deinem ganzen Gewicht daran. Stangen im Türrahmen, die nur durch Klemmdruck halten, können verrutschen.
+- Zieh vor dem Hängen kräftig an der Stange, die Füße am Boden: Sie darf sich nicht bewegen.
+- Steig auf einen stabilen Stuhl ohne Rollen, um an die Stange zu kommen.
 
 ## Die Bewegung
 Zieh dich aus dem ganz ausgehängten Hang hoch, bis das Kinn über der Stange ist, dann senke dich kontrolliert ab, bis die Arme gestreckt sind. Kein Fuß, kein Schwung: Rücken und Arme bewegen das ganze Körpergewicht.

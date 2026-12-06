@@ -12,12 +12,10 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 **Tirage vertical · reps · bilatéral**
 *La même traction avec un seul pied sur la chaise : la jambe t'aide moins, les bras et le dos en prennent davantage.*
 
-## Ta barre, d'abord
-- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
-- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
-- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
-- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
-- Pour monter : une chaise stable, sans roulettes.
+## Vérifie que ta barre de traction est solidement fixée
+- Tu vas y mettre tout ton poids. Les barres de porte qui tiennent par simple pression peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol : elle ne doit pas bouger.
+- Pour monter, prends une chaise stable, sans roulettes.
 
 ## Le mouvement
 Suspends-toi à la barre, un pied sur une chaise placée dessous, l'autre jambe libre. Tire jusqu'à ce que le menton passe au-dessus de la barre, pendant que le pied posé sur la chaise pousse de façon régulière, puis redescends jusqu'aux bras tendus. Une jambe ne peut pas aider autant que deux : l'essentiel du poids repose maintenant sur tes bras et ton dos.

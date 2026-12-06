@@ -12,12 +12,10 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 **Tirage vertical · reps par côté · unilatéral**
 *Le dernier niveau : une traction complète sur un bras, sans aide, la version la plus exigeante du tirage au poids du corps.*
 
-## Ta barre, d'abord
-- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
-- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
-- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
-- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
-- Pour monter : une chaise stable, sans roulettes.
+## Vérifie que ta barre de traction est solidement fixée
+- Tu vas y mettre tout ton poids. Les barres de porte qui tiennent par simple pression peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol : elle ne doit pas bouger.
+- Pour monter, prends une chaise stable, sans roulettes.
 
 ## Le mouvement
 Depuis une suspension complète à un bras, tire jusqu'à ce que le menton passe au-dessus de la barre, puis redescends sous contrôle jusqu'au bras tendu. La main libre ne tient rien. Un seul bras tire tout le poids du corps, pendant que le buste résiste à la rotation. Fais les répétitions d'un côté, puis change.

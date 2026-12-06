@@ -4,19 +4,17 @@ chain: "pull"
 level: 1
 kind: "bilateral"
 unit: "seconds"
-name_en: "Supported Hang — Feet on a Chair"
+name_en: "Supported Hang"
 ---
 
-# Unterstütztes Hängen — Füße auf einem Stuhl
+# Unterstütztes Hängen
 **Vertikales Ziehen (Vorbereitung) · Sekunden · beidseitig**
 *Der erste Kontakt mit der Stange: Du hängst, und deine Beine tragen so viel von deinem Gewicht, wie du festlegst.*
 
-## Zuerst deine Stange
-- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
-- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
-- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
-- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
-- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+## Prüfe, ob deine Klimmzugstange sicher befestigt ist
+- Du hängst dich mit deinem ganzen Gewicht daran. Stangen im Türrahmen, die nur durch Klemmdruck halten, können verrutschen.
+- Zieh vor dem Hängen kräftig an der Stange, die Füße am Boden: Sie darf sich nicht bewegen.
+- Steig auf einen stabilen Stuhl ohne Rollen, um an die Stange zu kommen.
 
 ## Die Bewegung
 Hänge dich mit gestreckten Armen an die Stange, die Füße auf einem Stuhl darunter. Gib so lange Gewicht an die Hände ab, bis die Beine nur noch den Anteil tragen, den du gewählt hast, und halte dann ruhig und locker. Je weniger die Beine tragen, desto mehr übernehmen Griff und Schultern: Diese eine Stufe trainiert deinen Griff und gewöhnt dich zugleich daran, dein eigenes Körpergewicht zu tragen.

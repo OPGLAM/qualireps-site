@@ -12,12 +12,10 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 **Tracción vertical · reps por lado · unilateral**
 *La dominada a una mano con ayuda de la mano libre, una ayuda que vas reduciendo durante meses. En este nivel está la mayor parte del camino.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Una dominada con **un brazo**, con la mano libre dando una ayuda fija que tú eliges. Es la misma tracción vertical que la dominada estricta, pero el brazo que trabaja carga con todo el peso que no toma la mano libre. Con el tiempo, reduces la ayuda. Haz todas las repeticiones de un lado y luego cambia.

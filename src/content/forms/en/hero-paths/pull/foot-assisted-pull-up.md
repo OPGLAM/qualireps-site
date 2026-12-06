@@ -11,12 +11,10 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical · reps · bilateral**
 *Your first full-range pull-up: both feet on a chair, the legs give a lot of help, the arms and back lead.*
 
-## Your bar first
-- You will put your whole weight on it: it must be fixed very securely.
-- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
-- Before you hang, pull hard on it with your feet on the floor. It must not move.
-- If you can, choose a fixed structure: park bars, a gym.
-- To reach it: a stable chair without wheels.
+## Check that your pull-up bar is firmly fixed
+- You will put your whole weight on it. Doorway bars held only by pressure can slip.
+- Before you hang, pull hard on it with your feet on the floor: it must not move.
+- To get up to it, use a stable chair without wheels.
 
 ## The movement
 Hang from the bar, both feet on a chair under it. Pull until the chin clears the bar while the legs push steadily to help, then lower to straight arms. The path is already the real one, vertical and full range; only part of the weight is taken off by the legs. That share is your setting, and it stays the same on every rep.

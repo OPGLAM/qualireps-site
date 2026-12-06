@@ -12,12 +12,10 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 **Vertikales Ziehen · Wdh. · beidseitig**
 *Derselbe Klimmzug mit nur einem Fuß auf dem Stuhl: Das Bein hilft weniger, Arme und Rücken übernehmen mehr.*
 
-## Zuerst deine Stange
-- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
-- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
-- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
-- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
-- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+## Prüfe, ob deine Klimmzugstange sicher befestigt ist
+- Du hängst dich mit deinem ganzen Gewicht daran. Stangen im Türrahmen, die nur durch Klemmdruck halten, können verrutschen.
+- Zieh vor dem Hängen kräftig an der Stange, die Füße am Boden: Sie darf sich nicht bewegen.
+- Steig auf einen stabilen Stuhl ohne Rollen, um an die Stange zu kommen.
 
 ## Die Bewegung
 Hänge dich an die Stange, ein Fuß auf einem Stuhl darunter, das andere Bein frei. Zieh dich hoch, bis das Kinn über der Stange ist, während der Fuß auf dem Stuhl gleichmäßig mitdrückt, dann senke dich ab, bis die Arme gestreckt sind. Ein Bein kann nicht so viel helfen wie zwei: Der Großteil des Gewichts liegt jetzt auf Armen und Rücken.

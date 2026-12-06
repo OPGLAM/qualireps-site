@@ -12,12 +12,10 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 **Tracción vertical · reps · bilateral**
 *Tu primera dominada de recorrido completo: los dos pies en una silla, las piernas ayudan mucho, pero el trabajo lo llevan los brazos y la espalda.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Cuélgate de la barra con los dos pies en una silla colocada debajo. Tira hasta que la barbilla pase por encima de la barra mientras las piernas empujan de forma constante para ayudarte, y baja hasta estirar los brazos. El recorrido ya es el de verdad, vertical y completo; las piernas solo te quitan una parte del peso. Esa parte es tu ajuste, y es la misma en cada repetición.

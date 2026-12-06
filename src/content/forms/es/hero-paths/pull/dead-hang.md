@@ -11,12 +11,10 @@ name_en: "Dead Hang"
 **Tracción vertical (preparación) · segundos · bilateral**
 *La suspensión completa, sin ayuda: resistencia del agarre y tolerancia de los tejidos del hombro, trabajadas de forma pasiva.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Cuélgate de la barra durante el tiempo previsto, con los brazos completamente estirados, los hombros relajados y el cuerpo quieto. Es una suspensión puramente pasiva: no tiras, y el único esfuerzo es el del agarre.

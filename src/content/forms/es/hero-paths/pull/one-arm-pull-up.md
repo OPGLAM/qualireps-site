@@ -12,12 +12,10 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 **Tracción vertical · reps por lado · unilateral**
 *El último nivel: una dominada completa con un brazo, sin ayuda. La versión más exigente de la tracción con el peso del cuerpo.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Desde la suspensión completa a una mano, tira hasta que la barbilla pase por encima de la barra y baja con control hasta estirar el brazo. La mano libre no agarra nada. Un solo brazo sube todo el peso del cuerpo mientras el tronco resiste el giro. Haz las repeticiones de un lado y luego cambia.

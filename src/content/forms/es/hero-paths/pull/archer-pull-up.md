@@ -12,12 +12,10 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 **Tracción vertical · reps por lado · unilateral**
 *El primer paso hacia la dominada a una mano: un brazo tira, el otro se queda estirado y solo guía.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Con agarre ancho, sube hacia una mano mientras el otro brazo se queda estirado a lo largo de la barra y apenas comparte el trabajo. El brazo que trabaja hace la mayor parte del esfuerzo; el brazo estirado solo ayuda a mantener el equilibrio. Haz todas las repeticiones de un lado y luego cambia.

@@ -11,12 +11,10 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical · reps per side · unilateral**
 *The one-arm pull-up with the free hand helping — the help dialed down over months. This level is most of the journey.*
 
-## Your bar first
-- You will put your whole weight on it: it must be fixed very securely.
-- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
-- Before you hang, pull hard on it with your feet on the floor. It must not move.
-- If you can, choose a fixed structure: park bars, a gym.
-- To reach it: a stable chair without wheels.
+## Check that your pull-up bar is firmly fixed
+- You will put your whole weight on it. Doorway bars held only by pressure can slip.
+- Before you hang, pull hard on it with your feet on the floor: it must not move.
+- To get up to it, use a stable chair without wheels.
 
 ## The movement
 A pull-up on **one arm**, the free hand giving a fixed, chosen amount of help. Same vertical pull as the standard pull-up, but the working arm carries the load the free hand doesn't. Over time you reduce the help. Do all reps on one side, then switch.

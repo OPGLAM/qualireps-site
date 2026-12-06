@@ -11,12 +11,10 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical · reps · bilateral**
 *The same pull-up with one foot on the chair: the leg helps less, the arms and back take more.*
 
-## Your bar first
-- You will put your whole weight on it: it must be fixed very securely.
-- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
-- Before you hang, pull hard on it with your feet on the floor. It must not move.
-- If you can, choose a fixed structure: park bars, a gym.
-- To reach it: a stable chair without wheels.
+## Check that your pull-up bar is firmly fixed
+- You will put your whole weight on it. Doorway bars held only by pressure can slip.
+- Before you hang, pull hard on it with your feet on the floor: it must not move.
+- To get up to it, use a stable chair without wheels.
 
 ## The movement
 Hang from the bar, one foot on a chair under it, the other leg free. Pull until the chin clears the bar, the foot on the chair giving a steady push, then lower to straight arms. One leg cannot help as much as two: most of the weight is now on your arms and back.

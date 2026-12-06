@@ -4,19 +4,17 @@ chain: "pull"
 level: 1
 kind: "bilateral"
 unit: "seconds"
-name_en: "Supported Hang — Feet on a Chair"
+name_en: "Supported Hang"
 ---
 
-# Suspensión asistida — pies en una silla
+# Suspensión asistida
 **Tracción vertical (preparación) · segundos · bilateral**
 *El primer contacto con la barra: te cuelgas y las piernas sostienen la parte de tu peso que tú elijas.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Cuélgate de la barra con los brazos estirados y los pies apoyados en una silla colocada debajo. Pasa poco a poco el peso a las manos hasta que las piernas sostengan solo la parte que elegiste, y aguanta así, sin moverte y sin tensión. Cuanto menos sostienen las piernas, más trabajan el agarre y los hombros: en este nivel entrenas a la vez el agarre y la tolerancia a tu propio peso.

@@ -12,12 +12,10 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 **Tirage vertical (descente) · reps · bilatéral**
 *L'étape avant ta première traction : tu pars d'en haut et tu redescends lentement, sans aide.*
 
-## Ta barre, d'abord
-- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
-- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
-- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
-- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
-- Pour monter : une chaise stable, sans roulettes.
+## Vérifie que ta barre de traction est solidement fixée
+- Tu vas y mettre tout ton poids. Les barres de porte qui tiennent par simple pression peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol : elle ne doit pas bouger.
+- Pour monter, prends une chaise stable, sans roulettes.
 
 ## Le mouvement
 Mets-toi en position haute, menton au-dessus de la barre, en montant depuis une chaise ou avec un petit saut. Retire ensuite les pieds et redescends sous contrôle, en 3 à 5 secondes, jusqu'aux bras complètement tendus. Une répétition, c'est une descente.
@@ -48,4 +46,4 @@ Souffle lentement pendant la descente ; inspire en remontant.
 - *Plus facile :* descente en 3 s ; ou garde le bout des pieds légèrement posé sur la chaise pour la dernière partie.
 
 ## Dosage
-Fixe ton max avec une série de calibrage (possible dès un max de 3 ; en dessous, fais un test complet) : autant de descentes contrôlées (3 s au moins) que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Garde des séries courtes : les descentes laissent souvent plus de courbatures le lendemain que les autres répétitions, alors reste en bas de ta fourchette la première semaine.
+Fixe ton max avec une série de calibrage (possible dès un max de 3 ; en dessous, fais un test complet) : autant de descentes contrôlées (3 s au moins) que possible, en gardant 2 répétitions en réserve. Travaille ensuite dans une fourchette : de la moitié de ce max (arrondie à l'inférieur) à ton max moins 3, en laissant toujours au moins 2 répétitions en réserve. Les premiers jours, attends-toi à des courbatures. Elles passent vite.

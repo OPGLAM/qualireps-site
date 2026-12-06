@@ -11,12 +11,10 @@ name_en: "One-Arm Lock-Off"
 **Tracción vertical (isométrico a una mano) · segundos por lado · unilateral**
 *El isométrico activo arriba, con un brazo, y la forma segura de trabajar la bajada a una mano.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Aguanta durante el tiempo previsto la posición alta de una dominada a una mano: barbilla por encima de la barra, codo que trabaja doblado, mano libre fuera de la barra, cuerpo de frente. Es el espejo a una mano del dead hang: el dead hang aguanta abajo, este isométrico aguanta arriba. Aguanta con un brazo y luego cambia; después de cada isométrico, haz una bajada lenta y controlada.

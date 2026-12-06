@@ -4,19 +4,17 @@ chain: "pull"
 level: 1
 kind: "bilateral"
 unit: "seconds"
-name_en: "Supported Hang — Feet on a Chair"
+name_en: "Supported Hang"
 ---
 
-# Suspension avec appui — pieds sur une chaise
+# Suspension avec appui
 **Tirage vertical (préparation) · secondes · bilatéral**
 *Le premier contact avec la barre : tu te suspends, et tes jambes portent la part de ton poids que tu choisis.*
 
-## Ta barre, d'abord
-- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
-- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
-- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
-- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
-- Pour monter : une chaise stable, sans roulettes.
+## Vérifie que ta barre de traction est solidement fixée
+- Tu vas y mettre tout ton poids. Les barres de porte qui tiennent par simple pression peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol : elle ne doit pas bouger.
+- Pour monter, prends une chaise stable, sans roulettes.
 
 ## Le mouvement
 Suspends-toi à la barre, bras tendus, les pieds posés sur une chaise placée dessous. Laisse ton poids passer dans tes mains jusqu'à ce que tes jambes ne portent plus que la part que tu as choisie, puis tiens sans bouger, épaules et bras relâchés. Moins tes jambes portent, plus la prise et les épaules travaillent : ce seul niveau habitue à la fois ta prise et tes épaules à porter ton propre poids.

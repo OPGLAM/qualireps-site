@@ -11,12 +11,10 @@ name_en: "Dead Hang"
 **Vertikales Ziehen (Vorbereitung) · Sekunden · beidseitig**
 *Dein ganzes Gewicht an der Stange, ohne Hilfe: Griffausdauer und Belastbarkeit des Gewebes in der Schulter, passiv aufgebaut.*
 
-## Zuerst deine Stange
-- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
-- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
-- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
-- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
-- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+## Prüfe, ob deine Klimmzugstange sicher befestigt ist
+- Du hängst dich mit deinem ganzen Gewicht daran. Stangen im Türrahmen, die nur durch Klemmdruck halten, können verrutschen.
+- Zieh vor dem Hängen kräftig an der Stange, die Füße am Boden: Sie darf sich nicht bewegen.
+- Steig auf einen stabilen Stuhl ohne Rollen, um an die Stange zu kommen.
 
 ## Die Bewegung
 Hänge dich an die Stange und halte die vorgesehene Zeit: Arme ganz gestreckt, Schultern locker, Körper ruhig. Das ist reines passives Hängen. Du ziehst nicht, die einzige Anstrengung ist der Griff.

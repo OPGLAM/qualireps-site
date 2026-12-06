@@ -12,12 +12,10 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 **Tracción vertical · reps · bilateral**
 *La misma dominada con un solo pie en la silla: la pierna ayuda menos, los brazos y la espalda hacen más.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Cuélgate de la barra con un pie en una silla colocada debajo y la otra pierna libre. Tira hasta que la barbilla pase por encima de la barra, con el pie de la silla empujando de forma constante, y baja hasta estirar los brazos. Una pierna no puede ayudar tanto como dos: ahora la mayor parte del peso recae en los brazos y la espalda.

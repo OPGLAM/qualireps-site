@@ -12,12 +12,10 @@ steps_heading: "Die Wiederholung — geh sie im Kopf durch, bevor du sie machst"
 **Vertikales Ziehen (Absenken) · Wdh. · beidseitig**
 *Die Brücke zu deinem ersten Klimmzug: Du startest oben und lässt dich langsam ab, ganz ohne Hilfe.*
 
-## Zuerst deine Stange
-- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
-- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
-- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
-- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
-- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+## Prüfe, ob deine Klimmzugstange sicher befestigt ist
+- Du hängst dich mit deinem ganzen Gewicht daran. Stangen im Türrahmen, die nur durch Klemmdruck halten, können verrutschen.
+- Zieh vor dem Hängen kräftig an der Stange, die Füße am Boden: Sie darf sich nicht bewegen.
+- Steig auf einen stabilen Stuhl ohne Rollen, um an die Stange zu kommen.
 
 ## Die Bewegung
 Komm in die obere Position, das Kinn über der Stange: Steig von einem Stuhl hoch oder spring leicht hinauf. Dann nimm die Füße weg und lass dich kontrolliert ab, in 3 bis 5 Sekunden, bis die Arme ganz gestreckt sind. Eine Wiederholung ist ein Absenken.
@@ -48,4 +46,4 @@ Atme beim Absenken langsam aus; atme ein, während du wieder nach oben kommst.
 - *Leichter:* 3 s absenken; oder auf dem letzten Stück die Zehenspitzen leicht auf dem Stuhl lassen.
 
 ## Dosierung
-Leg dein Max mit einem Kontrollsatz fest (möglich ab einem Max von 3; darunter machst du einen Max-Test): so viele kontrollierte Absenkbewegungen (mindestens 3 s) wie möglich, mit 2 in Reserve. Trainiere dann in einem Bereich: von der Hälfte davon (abgerundet) bis zu deinem Max minus 3, immer mit mindestens 2 Wiederholungen in Reserve. Halte die Wiederholungszahlen niedrig: Absenken hinterlässt am nächsten Tag meist mehr Muskelkater als andere Wiederholungen, bleib deshalb in der ersten Woche am unteren Ende deines Bereichs.
+Leg dein Max mit einem Kontrollsatz fest (möglich ab einem Max von 3; darunter machst du einen Max-Test): so viele kontrollierte Absenkbewegungen (mindestens 3 s) wie möglich, mit 2 in Reserve. Trainiere dann in einem Bereich: von der Hälfte davon (abgerundet) bis zu deinem Max minus 3, immer mit mindestens 2 Wiederholungen in Reserve. Rechne in den ersten Tagen mit Muskelkater. Er vergeht schnell.

@@ -11,12 +11,10 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical (active scapula) · reps · bilateral**
 *The first active pattern: driving the shoulder blades down — the start of every pull-up.*
 
-## Your bar first
-- You will put your whole weight on it: it must be fixed very securely.
-- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
-- Before you hang, pull hard on it with your feet on the floor. It must not move.
-- If you can, choose a fixed structure: park bars, a gym.
-- To reach it: a stable chair without wheels.
+## Check that your pull-up bar is firmly fixed
+- You will put your whole weight on it. Doorway bars held only by pressure can slip.
+- Before you hang, pull hard on it with your feet on the floor: it must not move.
+- To get up to it, use a stable chair without wheels.
 
 ## The movement
 From a straight-arm dead hang, **without bending the elbows**, pack the shoulders down away from the ears. The body rises a few centimetres. Hold, then lower to the relaxed hang. The arms never bend — all the motion comes from the shoulder blades.

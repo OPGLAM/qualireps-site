@@ -6,16 +6,14 @@ kind: "bilateral"
 unit: "seconds"
 ---
 
-# Supported Hang — Feet on a Chair
+# Supported Hang
 **Pull vertical (prep) · seconds · bilateral**
 *The first contact with the bar: you hang, and your legs carry the share of your weight you choose.*
 
-## Your bar first
-- You will put your whole weight on it: it must be fixed very securely.
-- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
-- Before you hang, pull hard on it with your feet on the floor. It must not move.
-- If you can, choose a fixed structure: park bars, a gym.
-- To reach it: a stable chair without wheels.
+## Check that your pull-up bar is firmly fixed
+- You will put your whole weight on it. Doorway bars held only by pressure can slip.
+- Before you hang, pull hard on it with your feet on the floor: it must not move.
+- To get up to it, use a stable chair without wheels.
 
 ## The movement
 Hang from the bar with straight arms, feet resting on a chair under it. Lower your weight into your hands until the legs carry only the share you chose, then hold, still and relaxed. The less the legs carry, the more the grip and the shoulders take: this one level trains both your grip and your tolerance to your own bodyweight.

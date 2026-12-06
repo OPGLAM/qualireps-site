@@ -12,12 +12,10 @@ steps_heading: "La répétition — visualise-la avant de la faire"
 **Tirage vertical · reps · bilatéral**
 *Ta première traction en amplitude complète : les deux pieds sur une chaise, les jambes t'aident beaucoup, les bras et le dos mènent.*
 
-## Ta barre, d'abord
-- Tu vas y mettre tout ton poids : elle doit être fixée très solidement.
-- Méfie-toi des barres de porte qui tiennent par simple pression ou appui : elles peuvent glisser.
-- Avant de te suspendre, tire fort dessus, pieds au sol. Elle ne doit pas bouger.
-- Si tu peux, préfère une structure fixe : barres de parc, salle de sport.
-- Pour monter : une chaise stable, sans roulettes.
+## Vérifie que ta barre de traction est solidement fixée
+- Tu vas y mettre tout ton poids. Les barres de porte qui tiennent par simple pression peuvent glisser.
+- Avant de te suspendre, tire fort dessus, pieds au sol : elle ne doit pas bouger.
+- Pour monter, prends une chaise stable, sans roulettes.
 
 ## Le mouvement
 Suspends-toi à la barre, les deux pieds sur une chaise placée dessous. Tire jusqu'à ce que le menton passe au-dessus de la barre, pendant que les jambes poussent de façon régulière pour t'aider, puis redescends jusqu'aux bras tendus. Le trajet est déjà celui de la vraie traction, vertical et complet ; seule une partie du poids est reprise par les jambes. Cette part, c'est ton réglage, et elle reste la même à chaque répétition.

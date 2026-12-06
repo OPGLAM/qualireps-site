@@ -11,12 +11,10 @@ steps_heading: "The rep — rehearse it before you do it"
 **Pull vertical (lowering) · reps · bilateral**
 *The bridge to your first pull-up: you start at the top and lower yourself slowly, with no help.*
 
-## Your bar first
-- You will put your whole weight on it: it must be fixed very securely.
-- Be wary of doorway bars that hold by pressure or by resting on the frame: they can slip.
-- Before you hang, pull hard on it with your feet on the floor. It must not move.
-- If you can, choose a fixed structure: park bars, a gym.
-- To reach it: a stable chair without wheels.
+## Check that your pull-up bar is firmly fixed
+- You will put your whole weight on it. Doorway bars held only by pressure can slip.
+- Before you hang, pull hard on it with your feet on the floor: it must not move.
+- To get up to it, use a stable chair without wheels.
 
 ## The movement
 Get to the top position, chin above the bar, by stepping up from a chair or with a small jump. Then take your feet away and lower yourself under control, in 3 to 5 seconds, all the way to straight arms. One rep is one lowering.
@@ -47,4 +45,4 @@ Breathe out slowly as you lower; breathe in on the way back up.
 - *Easier:* a 3 s lowering; or keep the toes lightly on the chair for the last part.
 
 ## Dose
-Set your max with a check set (from a max of 3; below that, a full test): as many controlled lowerings (3 s at least) as you can, keeping 2 in reserve. Then practice in a range: from half of it (rounded down) to your max minus 3, always leaving at least 2 reps in reserve. Keep the counts small: lowering work tends to leave more soreness the next day than other reps, so stay at the low end of your range for the first week.
+Set your max with a check set (from a max of 3; below that, a full test): as many controlled lowerings (3 s at least) as you can, keeping 2 in reserve. Then practice in a range: from half of it (rounded down) to your max minus 3, always leaving at least 2 reps in reserve. For the first few days, expect some soreness. It passes quickly.

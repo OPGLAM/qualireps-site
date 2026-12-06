@@ -11,12 +11,10 @@ name_en: "One-Arm Lock-Off"
 **Vertikales Ziehen (einarmiges Halten) · Sekunden pro Seite · einseitig**
 *Das aktive Halten oben an einem Arm – und der sichere Weg, das einarmige Absenken aufzubauen.*
 
-## Zuerst deine Stange
-- Du hängst dich mit deinem ganzen Gewicht daran: Sie muss sehr fest sitzen.
-- Vorsicht bei Türrahmen-Stangen, die nur klemmen oder auf dem Rahmen aufliegen: Sie können verrutschen.
-- Bevor du dich dranhängst, zieh kräftig daran, die Füße am Boden. Sie darf sich nicht bewegen.
-- Wenn möglich, nimm lieber eine fest montierte Stange: im Park oder im Fitnessstudio.
-- Zum Hochkommen: ein stabiler Stuhl ohne Rollen.
+## Prüfe, ob deine Klimmzugstange sicher befestigt ist
+- Du hängst dich mit deinem ganzen Gewicht daran. Stangen im Türrahmen, die nur durch Klemmdruck halten, können verrutschen.
+- Zieh vor dem Hängen kräftig an der Stange, die Füße am Boden: Sie darf sich nicht bewegen.
+- Steig auf einen stabilen Stuhl ohne Rollen, um an die Stange zu kommen.
 
 ## Die Bewegung
 Halte die obere Position eines einarmigen Klimmzugs für die vorgesehene Zeit: Kinn über der Stange, arbeitender Ellbogen gebeugt, freie Hand nicht an der Stange, Oberkörper frontal zur Stange. Es ist das einarmige Spiegelbild des Dead Hang: Der Dead Hang hält unten, das Blockieren hält oben. Halte auf einer Seite, dann wechsle, und hänge an jedes Halten ein langsames, kontrolliertes Absenken an.

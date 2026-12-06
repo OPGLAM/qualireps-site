@@ -12,12 +12,10 @@ steps_heading: "La repetición — visualízala antes de hacerla"
 **Tracción vertical (omóplatos activos) · reps · bilateral**
 *El primer patrón activo: llevar los omóplatos hacia abajo, el inicio de toda dominada.*
 
-## Primero, tu barra
-- Vas a colgarte de ella con todo tu peso: tiene que estar muy bien fijada.
-- Ten cuidado con las barras para puerta que se sostienen solo a presión o apoyadas en el marco: pueden deslizarse.
-- Antes de colgarte, tira fuerte de ella con los pies en el suelo. No debe moverse.
-- Si puedes, mejor una estructura fija: las barras de un parque o de un gimnasio.
-- Para alcanzarla: una silla estable, sin ruedas.
+## Comprueba que tu barra de dominadas esté bien fija
+- Va a sostener todo tu peso. Las barras para puerta que se fijan solo a presión pueden deslizarse.
+- Antes de colgarte, tira fuerte de ella con los pies en el suelo: no debe moverse.
+- Para alcanzarla, usa una silla estable, sin ruedas.
 
 ## El movimiento
 Desde la suspensión con los brazos estirados, **sin doblar los codos**, baja los hombros alejándolos de las orejas. El cuerpo sube unos centímetros. Aguanta un momento y vuelve a la suspensión relajada. Los brazos no se doblan nunca: todo el movimiento sale de los omóplatos.
