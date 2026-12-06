@@ -19,6 +19,10 @@ Diese Datenschutzerklärung wird auf Englisch und auf Französisch veröffentlic
 
 QualiReps hat kein Konto, erhebt keine Daten über Sie und erhält keine Ihrer Trainingsdaten; diese werden auf Ihrem Gerät gespeichert. In der Android-App kann Android diese Daten, wie bei Ihren anderen Apps, in Ihrem Google-Konto sichern; Sie können das in den Einstellungen Ihres Telefons ausschalten. Wir geben keine Daten an Werbetreibende weiter – es gibt keine Werbetreibenden.
 
+<!-- web-only -->
+Bei einem Kauf auf dieser Website (Web-App) erhält Paddle, das die Zahlung abwickelt, Ihre E-Mail-Adresse.
+<!-- /web-only -->
+
 ## Was wir erheben
 
 ### Die App, auf Ihrem Gerät
@@ -40,7 +44,7 @@ Wenn die Sicherung auf Ihrem Telefon eingeschaltet ist, sichert Android die Date
 Sie können diese Sicherung in den Einstellungen Ihres Telefons ausschalten (im Bereich für die Sicherung in den Google- oder System-Einstellungen, je nach Telefon).
 
 <!-- web-only -->
-### Wenn Sie auf dieser Website kaufen
+### Wenn Sie auf dieser Website kaufen (Web-App)
 
 Ein Kauf auf dieser Website ist der einzige Moment, in dem Daten die Web-App verlassen.
 

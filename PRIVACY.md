@@ -18,6 +18,10 @@ This policy is published in English and in French. Both versions have the same v
 
 QualiReps has no account, collects no data about you and receives none of your practice data, which is stored on your device. In the Android app, as for your other apps, Android may back up this data to your Google account; you can turn this off in your phone's settings. We do not share data with advertisers — there are no advertisers.
 
+<!-- web-only -->
+For a purchase on this website (web app), Paddle, which handles the payment, receives your email.
+<!-- /web-only -->
+
 ## What we collect
 
 ### The app, on your device
@@ -39,7 +43,7 @@ When backup is turned on on your phone, Android backs up the data of your apps t
 You can turn this backup off in your phone's settings (the Backup section of the Google or System settings, depending on the phone).
 
 <!-- web-only -->
-### When you buy on this website
+### When you buy on this website (web app)
 
 Buying on this website is the one time data leaves the web app.
 

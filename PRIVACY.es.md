@@ -19,6 +19,10 @@ Esta política se publica en inglés y en francés. Ambas versiones tienen el mi
 
 QualiReps no tiene cuentas, no recoge ningún dato sobre usted y no recibe ninguno de sus datos de entrenamiento, que se guardan en su dispositivo. En la aplicación Android, como en sus demás aplicaciones, Android puede hacer una copia de seguridad de estos datos en su cuenta de Google; puede desactivarla en los ajustes de su teléfono. No compartimos datos con anunciantes: no hay anunciantes.
 
+<!-- web-only -->
+Si compra en este sitio web (aplicación web), Paddle, que gestiona el pago, recibe su correo electrónico.
+<!-- /web-only -->
+
 ## Qué datos recogemos
 
 ### La aplicación, en su dispositivo
@@ -40,7 +44,7 @@ Cuando la copia de seguridad está activada en su teléfono, Android hace una co
 Puede desactivar esta copia de seguridad en los ajustes de su teléfono (la sección Copia de seguridad de los ajustes de Google o de Sistema, según el teléfono).
 
 <!-- web-only -->
-### Cuando compra en este sitio web
+### Cuando compra en este sitio web (aplicación web)
 
 Comprar en este sitio web es el único momento en que salen datos de la aplicación web.
 

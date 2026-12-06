@@ -18,6 +18,10 @@ Cette politique est publiée en anglais et en français. Les deux versions ont l
 
 QualiReps n'a pas de compte, ne collecte aucune donnée vous concernant et ne reçoit aucune de vos données d'entraînement, qui sont enregistrées sur votre appareil. Dans l'application Android, comme pour vos autres applications, Android peut sauvegarder ces données dans votre compte Google ; vous pouvez le désactiver dans les réglages de votre téléphone. Nous ne partageons aucune donnée avec des annonceurs : il n'y en a pas.
 
+<!-- web-only -->
+Pour un achat sur ce site (application web), Paddle, qui gère le paiement, reçoit votre e-mail.
+<!-- /web-only -->
+
 ## Ce que nous collectons
 
 ### L'application, sur votre appareil
@@ -39,7 +43,7 @@ Lorsque la sauvegarde est activée sur votre téléphone, Android sauvegarde les
 Vous pouvez désactiver cette sauvegarde dans les réglages de votre téléphone (rubrique Sauvegarde des réglages Google ou Système, selon le téléphone).
 
 <!-- web-only -->
-### Quand vous achetez sur ce site
+### Quand vous achetez sur ce site (application web)
 
 L'achat sur ce site est le seul moment où des données quittent l'application web.
 
