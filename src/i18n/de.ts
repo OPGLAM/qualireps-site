@@ -174,7 +174,7 @@ export const de = {
         },
         {
           t: 'Dein Max.',
-          d: 'Du legst es mit einem Kontrollsatz fest: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve. Bei einer Halteübung mit einem Halte-Check: Hör beim ersten Anzeichen auf, dass deine Position nachgibt. Beides ohne 24 Stunden Erholung. Einen Max-Test kannst du trotzdem machen, wenn du willst; danach erholt sich die Übung 24 Stunden.',
+          d: 'Du legst es mit einem Kontrollsatz fest: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve. Bei einer Halteübung mit einer Haltekontrolle: Hör beim ersten Anzeichen auf, dass deine Position nachgibt. Beides ohne 24 Stunden Erholung. Einen Max-Test kannst du trotzdem machen, wenn du willst; danach erholt sich die Übung 24 Stunden.',
         },
       ],
       /** HTML: the link to the Science page. */
@@ -349,7 +349,7 @@ export const de = {
   howItWorks: {
     title: 'So funktioniert’s: Sätze, Pausen, Max – QualiReps',
     description:
-      'Wie Kraft entsteht – erst im Nervensystem, dann im Muskel – und die genauen Regeln von QualiReps: wie jeder Satz bemessen wird, Reserve und Pause, Kontrollsatz und Halte-Check, Max-Test, Trainingspausen.',
+      'Wie Kraft entsteht – erst im Nervensystem, dann im Muskel – und die genauen Regeln von QualiReps: wie jeder Satz bemessen wird, Reserve und Pause, Kontrollsatz und Haltekontrolle, Max-Test, Trainingspausen.',
     breadcrumb: 'So funktioniert’s',
     eyebrow: 'So funktioniert’s',
     h1: 'Die Regeln, schwarz auf weiß.',
@@ -375,8 +375,8 @@ export const de = {
         paras: [],
         items: [
           'Jede Übung beginnt mit einem Max: so vielen sauberen Wiederholungen, wie du am Stück schaffst – bei einer Halteübung der längsten sauberen Haltezeit.',
-          'Du legst dein Max auf eine von vier Arten fest. Empfohlen ist der Kontrollsatz: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve; dein Max ist dann diese Zahl plus 2, höher oder niedriger als vorher, ohne 24 Stunden Erholung. Ein Max-Test bis zur letzten sauberen Wiederholung; danach erholt sich die Übung 24 Stunden. Ein Test, den du schon gemacht hast. Oder eine Schätzung, als solche markiert; die App schlägt dir vor, sie mit einem Kontrollsatz zu bestätigen. Wenn du eine Übung beginnst, wähle eine Stufe oder ein Gewicht, bei dem du 5 bis 10 saubere Wiederholungen schaffst: Dort lassen sich die Sätze am besten bemessen. Eine Halteübung hat ihre eigene Kontrolle, den Halte-Check, ebenfalls empfohlen: Halte bis zum ersten Anzeichen, dass deine Position nachgibt (die Hüfte hängt durch, der Griff rutscht oder Zittern bringt dich aus der Position), dann hör auf; die gehaltene Zeit wird dein Max, als geschätzt markiert, ohne 24 Stunden Erholung. Liegt dein Max unter 3 Wiederholungen, bei einer Halteübung unter 10 Sekunden, machst du einen Max-Test: Ein Kontrollsatz braucht Platz für mindestens eine Wiederholung mit 2 in Reserve.',
-          'Dein Max steigt auch, wenn ein Satz zeigt, dass mehr geht: auf die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Senken können es nur ein Kontrollsatz, ein Halte-Check oder ein Test.',
+          'Du legst dein Max auf eine von vier Arten fest. Empfohlen ist der Kontrollsatz: so viele saubere Wiederholungen wie möglich, 2 bleiben in Reserve; dein Max ist dann diese Zahl plus 2, höher oder niedriger als vorher, ohne 24 Stunden Erholung. Ein Max-Test bis zur letzten sauberen Wiederholung; danach erholt sich die Übung 24 Stunden. Ein Test, den du schon gemacht hast. Oder eine Schätzung, als solche markiert; die App schlägt dir vor, sie mit einem Kontrollsatz zu bestätigen. Wenn du eine Übung beginnst, wähle eine Stufe oder ein Gewicht, bei dem du 5 bis 10 saubere Wiederholungen schaffst: Dort lassen sich die Sätze am besten bemessen. Eine Halteübung hat ihre eigene Kontrolle, die Haltekontrolle, ebenfalls empfohlen: Halte bis zum ersten Anzeichen, dass deine Position nachgibt (die Hüfte hängt durch, der Griff rutscht oder Zittern bringt dich aus der Position), dann hör auf; die gehaltene Zeit wird dein Max, als geschätzt markiert, ohne 24 Stunden Erholung. Liegt dein Max unter 3 Wiederholungen, bei einer Halteübung unter 10 Sekunden, machst du einen Max-Test: Ein Kontrollsatz braucht Platz für mindestens eine Wiederholung mit 2 in Reserve.',
+          'Dein Max steigt auch, wenn ein Satz zeigt, dass mehr geht: auf die Wiederholungen, die du gemacht hast, plus die, die noch gegangen wären, als geschätzt markiert. Senken können es nur ein Kontrollsatz, eine Haltekontrolle oder ein Test.',
         ],
       },
       {
@@ -404,10 +404,10 @@ export const de = {
         paras: [],
         items: [
           'Wärm dich vor einem Max-Test auf: ein paar Minuten locker bewegen, dann 2 oder 3 kurze Sätze, die schwerer werden, eine kurze Pause, dann der Test.',
-          'Nach einem Max-Test erholt sich die Übung 24 Stunden (<em>Erholung 24 h</em>). Ein Kontrollsatz oder Halte-Check tut das nicht: Nach einem Kontrollsatz folgen 3 Minuten Pause, wie nach einem Satz mit 2 in Reserve; nach einem Halte-Check 5 Minuten, wie mit 1 in Reserve. Deine anderen Übungen sind nicht betroffen.',
+          'Nach einem Max-Test erholt sich die Übung 24 Stunden (<em>Erholung 24 h</em>). Ein Kontrollsatz oder eine Haltekontrolle tut das nicht: Nach einem Kontrollsatz folgen 3 Minuten Pause, wie nach einem Satz mit 2 in Reserve; nach einer Haltekontrolle 5 Minuten, wie mit 1 in Reserve. Deine anderen Übungen sind nicht betroffen.',
           'Ein neuer Max-Test auf derselben Stufe ist erst nach 48 Stunden möglich.',
-          'Ein Kontrollsatz, ein Halte-Check oder ein geschätztes Max löst keine 24 Stunden Erholung aus.',
-          'Etwa alle drei Wochen oder nach einer ordentlichen Trainingsmenge schlägt dir die App einen Kontrollsatz vor, damit dein Max aktuell bleibt (bei einer Halteübung einen Halte-Check, bei kleinem Max einen Max-Test) – frühestens eine Woche nach dem letzten.',
+          'Ein Kontrollsatz, eine Haltekontrolle oder ein geschätztes Max löst keine 24 Stunden Erholung aus.',
+          'Etwa alle drei Wochen oder nach einer ordentlichen Trainingsmenge schlägt dir die App einen Kontrollsatz vor, damit dein Max aktuell bleibt (bei einer Halteübung eine Haltekontrolle, bei kleinem Max einen Max-Test) – frühestens eine Woche nach dem letzten.',
         ],
       },
       {
@@ -415,7 +415,7 @@ export const de = {
         paras: [],
         items: [
           'Nach 2 Wochen ohne Satz bei einer Übung schlägt dir die App an dem Tag, an dem du sie wieder aufnimmst, etwas leichtere Sätze vor: nach 90 % deines Max bemessen (nach 4 Wochen: 80 %). Ab dem nächsten Tag zählt wieder dein Max; dein Max selbst ändert sich nie.',
-          'Nach 4 Wochen wird ein Kontrollsatz empfohlen (bei einer Halteübung ein Halte-Check, bei kleinem Max ein Max-Test). Nichts wird gesperrt.',
+          'Nach 4 Wochen wird ein Kontrollsatz empfohlen (bei einer Halteübung eine Haltekontrolle, bei kleinem Max ein Max-Test). Nichts wird gesperrt.',
         ],
       },
       {
@@ -424,7 +424,7 @@ export const de = {
         items: [
           'Jede Stufe einer Körpergewichts-Progression hat ein Kriterium für den Aufstieg. Erreicht dein Max es, sagt die App das und bietet <em>Stufe wechseln</em> an.',
           'Deine eigenen Übungen mit Gewicht haben, wie der Kettlebell-Press, ein Kriterium, das du festlegst: standardmäßig 10 Wiederholungen. Erreicht dein Max das Kriterium, schlägt die App mehr Gewicht vor.',
-          'Wechselst du Stufe oder Gewicht, legst du ein neues Max fest, auf Wunsch mit einem Kontrollsatz (mit einem Halte-Check, wenn die neue Stufe eine Halteübung ist). Würde dein Max mit einem schwereren Gewicht unter 5 fallen, sagt die App das und schlägt einen kleineren Schritt vor, außer bei Kettlebells, die in großen Schritten schwerer werden.',
+          'Wechselst du Stufe oder Gewicht, legst du ein neues Max fest, auf Wunsch mit einem Kontrollsatz (mit einer Haltekontrolle, wenn die neue Stufe eine Halteübung ist). Würde dein Max mit einem schwereren Gewicht unter 5 fallen, sagt die App das und schlägt einen kleineren Schritt vor, außer bei Kettlebells, die in großen Schritten schwerer werden.',
         ],
       },
       {
@@ -432,7 +432,7 @@ export const de = {
         paras: [],
         items: [
           'Mit <em>Satz nachtragen</em> speicherst du einen Satz, den du vergessen hast. Er zählt zu deiner Trainingsmenge und wird nie abgelehnt: nicht in der Pause, nicht in der Erholung, nicht an einem Ruhetag.',
-          'Ein nachgetragener Satz kann nicht in der Zukunft liegen und nicht vor deinem letzten Kontrollsatz, Halte-Check oder Max-Test.',
+          'Ein nachgetragener Satz kann nicht in der Zukunft liegen und nicht vor deinem letzten Kontrollsatz, deiner letzten Haltekontrolle oder deinem letzten Max-Test.',
         ],
       },
       {

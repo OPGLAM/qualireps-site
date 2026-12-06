@@ -84,7 +84,7 @@ export const de: ScienceContent = {
           ul: [
             'Jeder Satz wird nach deinem Max bemessen und bleibt mindestens zwei Wiederholungen darunter.',
             'Nach jedem Satz trägst du ein, wie viele Wiederholungen noch gegangen wären: 0, 1, 2 oder 3+. Je härter der Satz war, desto länger die Pause: 2, 3 oder 5 Minuten.',
-            'Um dein Max zu aktualisieren, ohne bis zum Versagen zu gehen, endet ein Kontrollsatz mit zwei Wiederholungen in Reserve und ein Halte-Check beim ersten Anzeichen, dass deine Position nachgibt. Beide kommen ohne 24 Stunden Erholung aus.',
+            'Um dein Max zu aktualisieren, ohne bis zum Versagen zu gehen, endet ein Kontrollsatz mit zwei Wiederholungen in Reserve und eine Haltekontrolle beim ersten Anzeichen, dass deine Position nachgibt. Beide kommen ohne 24 Stunden Erholung aus.',
             'Nach einem Max-Test oder einem Satz ohne Reserve erholt sich diese Übung 24 Stunden. Deine anderen Übungen sind nicht betroffen.',
             'Wenn Muskelmasse dein Hauptziel ist, peile das obere Ende jedes Bereichs an: Es bringt die Sätze näher an dein Max, weiterhin mit Spielraum.',
           ],
