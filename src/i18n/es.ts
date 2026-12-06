@@ -158,7 +158,7 @@ export const es = {
       h2: 'Lo que guarda.',
       paras: [
         'Tu máximo en cada ejercicio y la fecha en que lo estableciste. Cada serie que registras, con sus repeticiones o segundos, su carga y su hora, incluidas las que olvidaste registrar y añades después. Cada máximo que estableces, en cada nivel y con cada carga. Historial por ejercicio y por día, una curva de tus máximos, exportación CSV y un archivo de copia de seguridad completo.',
-        'Es un cuaderno que hace las cuentas. QualiReps no recibe ninguno de tus datos.',
+        'Es un cuaderno que hace las cuentas. QualiReps no recibe ninguno de tus datos de entrenamiento. Si compras en la web, Paddle, que gestiona el pago, recibe tu correo electrónico.',
         'La báscula y el espejo cambian despacio, y no siempre en el sentido que quieres. Cuando todo parece estancado, tu diario muestra lo que sí ha avanzado: un máximo más alto, un nivel más difícil, más carga.',
       ],
     },
@@ -246,7 +246,7 @@ export const es = {
         'QualiReps sigue los principios de la tecnología calmada: pedir la menor atención posible, informar sin presionar.',
       items: [
         'Sin cuenta, sin correo, sin contraseña.',
-        'QualiReps no recibe ninguno de tus datos, y la app funciona sin conexión.',
+        'QualiReps no recibe ninguno de tus datos de entrenamiento, y la app funciona sin conexión. Si compras en la web, Paddle, que gestiona el pago, recibe tu correo electrónico.',
         'Sin anuncios ni rastreadores en la app.',
         'Sin insignias, sin rachas, sin mensajes que te pidan hacer más.',
         'Nunca te pide entrenar al fallo.',
@@ -329,7 +329,7 @@ export const es = {
         },
         {
           q: '¿Qué datos salen de mi dispositivo?',
-          a: 'QualiReps no recibe ninguno de tus datos. Tus ejercicios, series y máximos se quedan en el almacenamiento del navegador, en tu dispositivo. La app no tiene cuenta, ni anuncios, ni analítica, ni rastreadores, ni fuentes de terceros. La única excepción es la compra: la app carga el pago de Paddle, donde escribes tu correo; nuestro servidor recibe entonces el identificador de la transacción de Paddle, obtiene tu correo de Paddle y te envía la clave de licencia a través de un proveedor de correo, Resend. Este sitio web es distinto de la app: cuenta las visitas con GoatCounter, y algunas páginas cargan el script de Paddle para mostrar el precio en tu moneda. Consulta la <a href="/privacy">política de privacidad</a>.',
+          a: 'QualiReps no recibe ninguno de tus datos de entrenamiento. Tus ejercicios, series y máximos se quedan en el almacenamiento del navegador, en tu dispositivo. La app no tiene cuenta, ni anuncios, ni analítica, ni rastreadores, ni fuentes de terceros. La única excepción es la compra: la app carga el pago de Paddle, donde escribes tu correo; nuestro servidor recibe entonces el identificador de la transacción de Paddle, obtiene tu correo de Paddle y te envía la clave de licencia a través de un proveedor de correo, Resend. Este sitio web es distinto de la app: cuenta las visitas con GoatCounter, y algunas páginas cargan el script de Paddle para mostrar el precio en tu moneda. Consulta la <a href="/privacy">política de privacidad</a>.',
         },
         {
           q: '¿Y si pierdo o cambio de teléfono?',
@@ -606,7 +606,7 @@ export const es = {
     privacy: {
       title: 'Política de privacidad — QualiReps',
       description:
-        'QualiReps no tiene cuenta y no recibe ninguno de sus datos. En la aplicación Android, Android puede hacer una copia de seguridad de sus datos de entrenamiento en su cuenta de Google; puede desactivarla en los ajustes de su teléfono. Compras en este sitio web y en Google Play, recordatorios.',
+        'QualiReps no tiene cuenta y no recibe ninguno de sus datos de entrenamiento. Si compra en la web, Paddle, que gestiona el pago, recibe su correo electrónico. En la aplicación Android, Android puede hacer una copia de seguridad de sus datos de entrenamiento en su cuenta de Google; puede desactivarla en los ajustes de su teléfono. Compras en este sitio web y en Google Play, recordatorios.',
     },
     refund: {
       title: 'Política de reembolso — QualiReps',
