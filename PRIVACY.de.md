@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Zuletzt aktualisiert: 6. Dezember 2026
+Zuletzt aktualisiert: 7. Dezember 2026
 
 ## Betreiber
 
@@ -17,11 +17,13 @@ Diese Datenschutzerklärung wird auf Englisch und auf Französisch veröffentlic
 
 ## Kurz gesagt
 
-QualiReps hat kein Konto, erhebt keine Daten über Sie und erhält keine Ihrer Trainingsdaten; diese werden auf Ihrem Gerät gespeichert. In der Android-App kann Android diese Daten, wie bei Ihren anderen Apps, in Ihrem Google-Konto sichern; Sie können das in den Einstellungen Ihres Telefons ausschalten. Wir geben keine Daten an Werbetreibende weiter – es gibt keine Werbetreibenden.
+QualiReps erhebt keine Ihrer Trainingsdaten. Sie bleiben auf Ihrem Gerät gespeichert, und die App hat kein Konto.
 
 <!-- web-only -->
-Bei einem Kauf auf dieser Website (Web-App) erhält Paddle, das die Zahlung abwickelt, Ihre E-Mail-Adresse.
+Bei einem Kauf im Web erhält Paddle, das die Zahlung abwickelt, Ihre E-Mail-Adresse.
 <!-- /web-only -->
+
+In der Android-App kann Android Ihre Trainingsdaten, wie bei Ihren anderen Apps, in Ihrem Google-Konto sichern; Sie können das in den Einstellungen Ihres Telefons ausschalten. Wir geben keine Daten an Werbetreibende weiter – es gibt keine Werbetreibenden.
 
 ## Was wir erheben
 

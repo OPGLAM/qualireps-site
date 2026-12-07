@@ -1,6 +1,6 @@
 # Política de privacidad
 
-Última actualización: 6 de diciembre de 2026
+Última actualización: 7 de diciembre de 2026
 
 ## Titular
 
@@ -17,11 +17,13 @@ Esta política se publica en inglés y en francés. Ambas versiones tienen el mi
 
 ## En resumen
 
-QualiReps no tiene cuentas, no recoge ningún dato sobre usted y no recibe ninguno de sus datos de entrenamiento, que se guardan en su dispositivo. En la aplicación Android, como en sus demás aplicaciones, Android puede hacer una copia de seguridad de estos datos en su cuenta de Google; puede desactivarla en los ajustes de su teléfono. No compartimos datos con anunciantes: no hay anunciantes.
+QualiReps no recoge ninguno de sus datos de entrenamiento. Se quedan en su dispositivo, y la aplicación no usa cuentas de usuario.
 
 <!-- web-only -->
-Si compra en este sitio web (aplicación web), Paddle, que gestiona el pago, recibe su correo electrónico.
+Si compra en la web, Paddle, que gestiona el pago, recibe su correo electrónico.
 <!-- /web-only -->
+
+En la aplicación Android, como en sus demás aplicaciones, Android puede hacer una copia de seguridad de sus datos de entrenamiento en su cuenta de Google; puede desactivarla en los ajustes de su teléfono. No compartimos datos con anunciantes: no hay anunciantes.
 
 ## Qué datos recogemos
 

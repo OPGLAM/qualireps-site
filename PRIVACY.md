@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 6 December 2026
+Last updated: 7 December 2026
 
 ## Operator
 
@@ -16,11 +16,13 @@ This policy is published in English and in French. Both versions have the same v
 
 ## In short
 
-QualiReps has no account, collects no data about you and receives none of your practice data, which is stored on your device. In the Android app, as for your other apps, Android may back up this data to your Google account; you can turn this off in your phone's settings. We do not share data with advertisers — there are no advertisers.
+QualiReps collects none of your training data. It stays on your device, and the app has no account.
 
 <!-- web-only -->
-For a purchase on this website (web app), Paddle, which handles the payment, receives your email.
+For a purchase on the web, Paddle, which handles the payment, receives your email.
 <!-- /web-only -->
+
+In the Android app, as for your other apps, Android may back up your training data to your Google account; you can turn this off in your phone's settings. We do not share data with advertisers — there are no advertisers.
 
 ## What we collect
 
