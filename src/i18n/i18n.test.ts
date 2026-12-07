@@ -68,6 +68,13 @@ describe('dictionaries', () => {
       }
     });
 
+    it(`${lang}: no text writes a price — it is the {price} placeholder (src/lib/site.ts)`, () => {
+      for (const [key, value] of leaves(t(lang))) {
+        if (key.endsWith('freeAmount')) continue; // "0 €", the free tier
+        expect(value as string, key).not.toMatch(/\d+[.,]\d{2}\s?€|€\s?\d/);
+      }
+    });
+
     it(`${lang}: the same placeholders as English in every text`, () => {
       const ref = new Map(leaves(en));
       for (const [key, value] of leaves(t(lang))) {
