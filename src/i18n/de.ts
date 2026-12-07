@@ -463,7 +463,7 @@ export const de = {
       'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für {price} einmalig kommen dazu: unbegrenzt viele Übungen, aus den Progressionen und eigene, und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
     eyebrow: 'Preise',
     /** HTML: `{price}` is the price element. */
-    h1Html: 'Eine Übung kostenlos. Alle Progressionen für {price}.',
+    h1OfferHtml: 'Eine Übung kostenlos. So viele du willst für {price}.',
     lead: 'Installiere die App kostenlos aus dem Browser und nutze das ganze Trainingstagebuch mit einer Übung, so lange du willst. Zahlst du einmal, bekommst du so viele Übungen, wie du willst, aus den Progressionen und eigene, auch mit Gewicht. Kein Abo.',
     freeLabel: 'Kostenlos',
     freeH: 'Kostenlos',
@@ -474,7 +474,7 @@ export const de = {
     paidLabel: 'Unbefristet',
     paidH: 'Unbefristet',
     paidPeriod: 'einmalig',
-    paidSub: 'Alle Progressionen, eigene Übungen.',
+    paidSubOffer: 'Unbegrenzt viele Übungen, aus den Progressionen und eigene.',
     ctaInstall: 'Kostenlos installieren',
     reassure:
       'Installiere kostenlos und kaufe in der App, wenn du so weit bist. Das Gerät wird dann von selbst freigeschaltet, ohne dass du einen Schlüssel kopieren musst.',

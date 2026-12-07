@@ -474,7 +474,7 @@ export const en = {
       'One exercise free, with every level of its path. {price} once adds unlimited exercises, on the paths and of your own, and loads in kg or lb. Paid through Paddle; no subscription, no ads.',
     eyebrow: 'Pricing',
     /** HTML: `{price}` is the price element. */
-    h1Html: 'One exercise free. Every path for {price}.',
+    h1OfferHtml: 'One exercise free. As many as you want for {price}.',
     lead: 'Install free from your browser and use the whole ledger on one exercise, for as long as you like. Pay once for as many exercises as you want, on the paths and of your own, with loads. No subscription.',
     freeLabel: 'Free',
     freeH: 'Free',
@@ -485,7 +485,7 @@ export const en = {
     paidLabel: 'Lifetime',
     paidH: 'Lifetime',
     paidPeriod: 'one-time',
-    paidSub: 'Every path, your own exercises.',
+    paidSubOffer: 'Unlimited exercises, on the paths and your own.',
     ctaInstall: 'Install free — unlock in the app',
     reassure:
       "Install free, then buy from inside the app when you're ready. That device activates on its own; there is no key to copy there.",

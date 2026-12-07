@@ -465,7 +465,7 @@ export const es = {
       'Un ejercicio gratis, con todos los niveles de su progresión. Por {price}, una sola vez, añades ejercicios ilimitados, de las progresiones y propios, y cargas en kg o lb. Pago a través de Paddle; sin suscripción ni anuncios.',
     eyebrow: 'Precios',
     /** HTML: `{price}` is the price element. */
-    h1Html: 'Un ejercicio gratis. Todas las progresiones por {price}.',
+    h1OfferHtml: 'Un ejercicio gratis. Todos los que quieras por {price}.',
     lead: 'Instálala gratis desde tu navegador y usa el diario completo con un ejercicio, todo el tiempo que quieras. Paga una vez por tantos ejercicios como quieras, de las progresiones y propios, con carga. Sin suscripción.',
     freeLabel: 'Gratis',
     freeH: 'Gratis',
@@ -476,7 +476,7 @@ export const es = {
     paidLabel: 'De por vida',
     paidH: 'De por vida',
     paidPeriod: 'pago único',
-    paidSub: 'Todas las progresiones, tus propios ejercicios.',
+    paidSubOffer: 'Ejercicios ilimitados, de las progresiones y propios.',
     ctaInstall: 'Instalar gratis',
     reassure:
       'Instálala gratis y compra desde la app cuando quieras. Ese dispositivo se activa solo; no hay ninguna clave que copiar.',

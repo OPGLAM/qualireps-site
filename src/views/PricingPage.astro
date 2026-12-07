@@ -30,7 +30,7 @@ const description = fmt(p.description, { price: PRICE_LABEL });
     <article class="pricing">
       <header class="pricing-head">
         <div class="eyebrow">{p.eyebrow}</div>
-        <h1 set:html={html(p.h1Html)} />
+        <h1 set:html={html(p.h1OfferHtml)} />
         <p class="lead">{p.lead}</p>
       </header>
 
@@ -54,7 +54,7 @@ const description = fmt(p.description, { price: PRICE_LABEL });
               <span class="amount" data-paddle-price>{PRICE_LABEL}</span>
               <span class="period">{p.paidPeriod}</span>
             </p>
-            <p class="plan-sub">{p.paidSub}</p>
+            <p class="plan-sub">{p.paidSubOffer}</p>
           </div>
           <ul class="plan-features">
             {d.offer.paid.map((f) => <li>{f}</li>)}

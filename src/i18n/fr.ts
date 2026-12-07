@@ -465,7 +465,7 @@ export const fr = {
       'Un exercice gratuit, avec tous les niveaux de son parcours. Pour {price} une fois : des exercices illimités, sur les parcours comme personnalisés, et des charges en kg ou en lb. Paiement via Paddle ; pas d’abonnement, pas de publicité.',
     eyebrow: 'Tarifs',
     /** HTML: `{price}` is the price element. */
-    h1Html: 'Un exercice gratuit. Tous les parcours pour {price}.',
+    h1OfferHtml: 'Un exercice gratuit. Autant que tu veux pour {price}.',
     lead: 'Installe l’app gratuitement depuis ton navigateur et utilise tout le carnet sur un exercice, aussi longtemps que tu veux. Paie une fois pour avoir autant d’exercices que tu veux, sur les parcours comme personnalisés, avec charge. Pas d’abonnement.',
     freeLabel: 'Gratuit',
     freeH: 'Gratuit',
@@ -476,7 +476,7 @@ export const fr = {
     paidLabel: 'À vie',
     paidH: 'À vie',
     paidPeriod: 'une fois',
-    paidSub: 'Tous les parcours, tes propres exercices.',
+    paidSubOffer: 'Exercices illimités, ceux des parcours comme les tiens.',
     ctaInstall: 'Installer gratuitement',
     reassure:
       'Installe gratuitement, puis achète depuis l’app quand tu veux. Sur cet appareil, l’app se débloque toute seule : aucune clé à recopier.',
