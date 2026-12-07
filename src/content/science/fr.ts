@@ -86,9 +86,9 @@ export const fr: ScienceContent = {
         {
           ul: [
             'Chaque série est calculée d’après ton max et reste au moins deux répétitions en dessous.',
-            'Après chaque série, tu notes combien de répétitions il te restait : 0, 1, 2 ou 3+. Plus c’était dur, plus le repos est long : 2, 3 ou 5 minutes.',
-            'Pour mettre ton max à jour sans aller à l’échec, une série de calibrage s’arrête avec deux répétitions en réserve, et une tenue de calibrage s’arrête au premier signe que ta position lâche. Ni l’une ni l’autre n’entraîne 24 heures de récupération.',
-            'Un test de max, ou toute série sans plus rien en réserve, est suivi de 24 heures de récupération pour cet exercice. Tes autres exercices ne sont pas concernés.',
+            'Après chaque série, tu notes combien de répétitions il te restait : 0, 1, 2 ou 3+. Plus c’était dur, plus le repos est long : 2, 3 ou 5 minutes, et 15 sans plus rien en réserve.',
+            'Pour mettre ton max à jour sans aller à l’échec, une série de calibrage s’arrête avec deux répétitions en réserve, et une tenue de calibrage s’arrête au premier signe que ta position lâche. Ni l’une ni l’autre n’est un effort maximal.',
+            'Un test de max, ou toute série sans plus rien en réserve, est suivi d’au moins 15 minutes de repos pour cet exercice ; si tu te sens encore entamé, attends plus longtemps. Tes autres exercices ne sont pas concernés.',
             'Si le volume musculaire est ton objectif principal, vise le haut de chaque fourchette : il rapproche les séries de ton max, toujours avec une marge.',
           ],
         },

@@ -17,9 +17,11 @@ of serverless endpoints for Paddle checkout fulfillment.
 - **Last commit (main):** `97fb7e0` — _copy: align site with app lot B
   (qualireps-v2 @ e004800)_ — 2026-11-04. Copy and form guides are being
   aligned with the app's rules v2 (qualireps-v2 @ 810f662): the check set
-  (as many clean reps as possible, 2 kept in reserve, max = reps + 2, no 24 h
-  rest) is the recommended way to set a max; the full test stays, with 24 h
-  of recovery.
+  (as many clean reps as possible, 2 kept in reserve, max = reps + 2, no
+  maximal effort) is the recommended way to set a max; the full test stays.
+  Since 2026-12-07 there is no 24 h recovery: minimum rest 3+ left → 2 min,
+  2 → 3, 1 → 5, 0 → 15; a full test (or a hold to the limit) rests 15 min;
+  48 h between two full tests at the same level.
 - **Live in prod?** The repo is wired for Vercel (`@astrojs/vercel` adapter +
   `vercel.json` headers) and the production origin is `https://qualireps.app`.
   Actual deployment/DNS being live **(to verify)** — not confirmable from the

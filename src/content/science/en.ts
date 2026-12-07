@@ -88,9 +88,9 @@ export const en: ScienceContent = {
         {
           ul: [
             'Every set is sized from your max and stays at least two reps short of it.',
-            'After each set, you note how many reps were left: 0, 1, 2 or 3+. The harder it was, the longer the rest: 2, 3 or 5 minutes.',
-            'To update your max without going to failure, a check set stops with two reps left, and a check hold stops at the first sign your position slips. Neither needs a 24-hour rest.',
-            'A max test, or any set with nothing left, is followed by 24 hours of rest for that exercise. Your other exercises are not affected.',
+            'After each set, you note how many reps were left: 0, 1, 2 or 3+. The harder it was, the longer the rest: 2, 3 or 5 minutes, and 15 with nothing left.',
+            'To update your max without going to failure, a check set stops with two reps left, and a check hold stops at the first sign your position slips. Neither is a maximal effort.',
+            'A max test, or any set with nothing left, is followed by at least 15 minutes of rest for that exercise; if you still feel drained, wait longer. Your other exercises are not affected.',
             'If muscle size is your main goal, aim for the high end of each range: it brings sets closer to your max, still with a margin.',
           ],
         },

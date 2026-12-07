@@ -160,7 +160,7 @@ export const en = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'One exercise free · {price} once',
       shotAlt:
-        'QualiReps home screen: six exercises listed by availability, each with its max and its sets today. Ready first, with their next set as a range: a custom Dumbbell Row at 22 kg (max 12, 6–9 reps per side), the One-Arm Kettlebell Strict Press at 16 kg (max 7, 3–4 reps per side), a Split Squat at level 1 (max 8, 4–5 reps per side) and a Strict Standard Push-Up at level 4 (max 10, 5–7 reps). Then a Hollow Body Hold resting (Wait 2 min) and a Standard Pull-Up in 24-hour recovery.',
+        'QualiReps home screen: six exercises listed by availability, each with its max and its sets today. Ready first, with their next set as a range: a custom Dumbbell Row at 22 kg (max 12, 6–9 reps per side), the One-Arm Kettlebell Strict Press at 16 kg (max 7, 3–4 reps per side), a Split Squat at level 1 (max 8, 4–5 reps per side) and a Strict Standard Push-Up at level 4 (max 10, 5–7 reps). Then a Hollow Body Hold resting (Wait 2 min) and a Standard Pull-Up resting after a max test.',
     },
     ledger: {
       eyebrow: '01 / The ledger',
@@ -181,11 +181,11 @@ export const en = {
         },
         {
           t: 'The rest.',
-          d: 'After each set, tap how many reps you had left: 0, 1, 2 or 3+. The rest follows: two, three or five minutes. A set with nothing left is a maximal effort, and that exercise rests for 24 hours; the app asks you to confirm first, and well below your max, whether it really was your limit.',
+          d: 'After each set, tap how many reps you had left: 0, 1, 2 or 3+. The minimum rest follows: 2 minutes with 3+ left, 3 with 2, 5 with 1, 15 with 0. A set with nothing left marks your limit: your max becomes the reps you did, higher or lower.',
         },
         {
           t: 'Your max.',
-          d: 'Set it with a check set: as many clean reps as you can while keeping 2 in reserve. For a hold, a check hold: stop at the first sign your position slips. No 24-hour rest. A full test is there if you want it; it rests that exercise for 24 hours.',
+          d: 'Set it with a check set: as many clean reps as you can while keeping 2 in reserve. For a hold, a check hold: stop at the first sign your position slips. No maximal effort. A full test is there if you want it; that exercise then rests at least 15 minutes.',
         },
       ],
       /** HTML: the link to the Science page. */
@@ -214,7 +214,7 @@ export const en = {
         },
         {
           textHtml:
-            '<strong>Sets kept well short of failure are recovered from within hours; sets taken to failure take one to two days.</strong> That is why QualiReps measures your max with 2 reps in reserve, and why a full test starts a 24-hour recovery.',
+            '<strong>Sets kept well short of failure are recovered from within hours; sets taken to failure take one to two days.</strong> That is why QualiReps measures your max with 2 reps in reserve, and never asks you to go to failure.',
           label: 'Morán-Navarro et al., 2017 →',
         },
         {
@@ -289,7 +289,7 @@ export const en = {
         },
         {
           caption: 'Your load, your call',
-          alt: 'Set max screen, moving to 62.5 kg: “How will you set your max?” with four choices — Check set, marked Recommended (as many clean reps as you can, keeping 2 in reserve; no 24-hour rest), Use estimated max (suggested start: 8 reps), Already performed, and Full test',
+          alt: 'Set max screen, moving to 62.5 kg: “How will you set your max?” with four choices — Check set, marked Recommended (as many clean reps as you can, keeping 2 in reserve), Use estimated max (suggested start: 8 reps), Already performed, and Full test',
         },
         {
           caption: 'Every set, kept',
@@ -386,8 +386,8 @@ export const en = {
         paras: [],
         items: [
           'Every exercise starts from a max: your best clean reps, or your best clean seconds for a hold.',
-          'You set your max in one of four ways. A check set, the recommended one: as many clean reps as you can while keeping 2 in reserve; your max becomes those reps plus 2, higher or lower than before, with no 24-hour rest. A full test, to your last clean rep, followed by 24 hours of recovery. A test you have already done. Or an estimate, marked as such, which the app suggests confirming with a check set. When you start an exercise, pick a level or load where you can do 5 to 10 clean reps: that is where sets size best. A hold has its own check, the check hold, also recommended: hold until the first sign your position is slipping (hips sag, grip slips, or shaking changes your position), then stop; the time held becomes your max, marked estimated, with no 24-hour rest. Maxes under 3 reps, or under 10 seconds for a hold, use a full test: a check set needs room for at least one rep with 2 left.',
-          'Your max also rises when a set shows you can do more: the reps you did plus the reps you had left, marked estimated. Only a check set, a check hold or a test can lower it.',
+          'You set your max in one of four ways. A check set, the recommended one: as many clean reps as you can while keeping 2 in reserve; your max becomes those reps plus 2, higher or lower than before, with no maximal effort. A full test, to your last clean rep, followed by at least 15 minutes of rest. A test you have already done. Or an estimate, marked as such, which the app suggests confirming with a check set. When you start an exercise, pick a level or load where you can do 5 to 10 clean reps: that is where sets size best. A hold has its own check, the check hold, also recommended: hold until the first sign your position is slipping (hips sag, grip slips, or shaking changes your position), then stop; the time held becomes your max, marked estimated, with no maximal effort. Maxes under 3 reps, or under 10 seconds for a hold, use a full test: a check set needs room for at least one rep with 2 left.',
+          'Your max also rises when a set shows you can do more: the reps you did plus the reps you had left, marked estimated. Only a check set, a check hold, a test or a set with 0 left can lower it.',
         ],
       },
       {
@@ -404,9 +404,9 @@ export const en = {
         h: 'Rest',
         paras: [],
         items: [
-          'After each set, tap how many reps you had left: 0, 1, 2 or 3+. The exercise then rests 2 minutes with 4 or more left, 3 minutes with 2 or 3, 5 minutes with 1. With 3+, the app uses how far the set was below your max.',
-          '0 means a maximal effort: the exercise rests for 24 hours, and at or above your max it counts as a max test. Before saving a 0, the app asks you to confirm; 2 reps or more below your max, it asks whether it really was your limit, or whether you had 1 left.',
-          'A hold that reaches your max: the app asks whether it was a true max effort.',
+          'After each set, tap how many reps you had left: 0, 1, 2 or 3+. The exercise then rests at least 2 minutes with 3+ left, 3 minutes with 2, 5 minutes with 1 and 15 minutes with 0. The app keeps the more cautious of what you tapped and how far the set was below your max.',
+          '0 marks your limit: the exercise rests at least 15 minutes, and your max becomes the reps you did, higher or lower than before. It is not a test. The app then shows: <em>Rest at least 15 min. If you still feel drained, wait longer.</em>',
+          'A hold taken to your max or beyond marks your limit too: the time held becomes your max, and the exercise rests at least 15 minutes.',
           'Rest is counted for each exercise on its own. The reserve buttons (or <em>Log set</em> for a hold) stay off until the exercise is <em>Fresh</em> again.',
         ],
       },
@@ -415,9 +415,9 @@ export const en = {
         paras: [],
         items: [
           'Before a full test, warm up: a few minutes of light movement, then 2 or 3 short sets building up, a short rest, then test.',
-          'A full test puts that exercise in <em>Recovery</em> for 24 hours. A check set and a check hold do not: after a check set the exercise rests 3 minutes, like a set with 2 left; after a check hold, 5 minutes, like a set with 1 left. Your other exercises are not affected.',
+          'After a full test, the exercise rests at least 15 minutes, with the same line: <em>Rest at least 15 min. If you still feel drained, wait longer.</em> A check set and a check hold need no maximal effort: after a check set the exercise rests 3 minutes, like a set with 2 left; after a check hold, 5 minutes, like a set with 1 left. Your other exercises are not affected.',
           'A new full test at the same level waits 48 hours.',
-          'A check set, a check hold or an estimated max starts no recovery.',
+          'A check set, a check hold or an estimated max is never a maximal effort: no rest beyond the usual.',
           'About every three weeks, or after a solid volume of work, the app suggests a check set to keep your max current, never sooner than a week after the last one (a check hold for a hold; a full test for small maxes).',
         ],
       },
@@ -442,7 +442,7 @@ export const en = {
         h: 'Sets logged later',
         paras: [],
         items: [
-          '<em>Log a past set</em> records a set you forgot. It counts in your volume and is never refused: not during rest, not during recovery, not on a rest day.',
+          '<em>Log a past set</em> records a set you forgot. It counts in your volume and is never refused: not during rest, not on a rest day.',
           'A past set cannot be dated in the future, or before your last check set, check hold or max test.',
         ],
       },

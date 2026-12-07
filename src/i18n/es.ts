@@ -151,7 +151,7 @@ export const es = {
       /** HTML: `{price}` is the price element. */
       metaPricingVHtml: 'Un ejercicio gratis · {price}, pago único',
       shotAlt:
-        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), un split squat en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow que está descansando («Descanso 2 min») y una dominada estricta en recuperación del test («Recup. 24 h»).',
+        'Pantalla de inicio de QualiReps: seis ejercicios ordenados según su disponibilidad, cada uno con su máximo y sus series de hoy. Primero los disponibles, con su siguiente serie como rango: un remo con mancuerna personalizado con 22 kg (máx. 12, 6–9 reps por lado), el press con kettlebell a una mano con 16 kg (máx. 7, 3–4 reps por lado), un split squat en el nivel 1 (máx. 8, 4–5 reps por lado) y una flexión estricta en el nivel 4 (máx. 10, 5–7 reps). Después, un isométrico en posición hollow que está descansando («Descanso 2 min») y una dominada estricta que descansa tras un test de máximo.',
     },
     ledger: {
       eyebrow: '01 / El diario',
@@ -172,11 +172,11 @@ export const es = {
         },
         {
           t: 'El descanso.',
-          d: 'Después de cada serie, toca cuántas repeticiones te quedaban: 0, 1, 2 o 3+. El descanso depende de eso: dos, tres o cinco minutos. Una serie sin nada en reserva es un esfuerzo máximo, y ese ejercicio descansa 24 horas; la app te pide confirmarlo antes y, muy por debajo de tu máximo, te pregunta si de verdad era tu límite.',
+          d: 'Después de cada serie, toca cuántas repeticiones te quedaban: 0, 1, 2 o 3+. De eso depende el descanso mínimo: 2 minutos con 3+, 3 con 2, 5 con 1 y 15 con 0. Una serie con 0 marca tu límite: tu máximo pasa a ser las repeticiones que hiciste, más alto o más bajo que antes.',
         },
         {
           t: 'Tu máximo.',
-          d: 'Establécelo con una serie de control: tantas repeticiones limpias como puedas, dejando 2 en reserva. En un isométrico, con un isométrico de control: detente a la primera señal de que pierdes la posición. No hace falta descansar 24 horas. Si quieres, puedes hacer un test completo; ese ejercicio descansa entonces 24 horas.',
+          d: 'Establécelo con una serie de control: tantas repeticiones limpias como puedas, dejando 2 en reserva. En un isométrico, con un isométrico de control: detente a la primera señal de que pierdes la posición. Sin esfuerzo máximo. Si quieres, puedes hacer un test completo; ese ejercicio descansa entonces al menos 15 minutos.',
         },
       ],
       /** HTML: the link to the Science page. */
@@ -205,7 +205,7 @@ export const es = {
         },
         {
           textHtml:
-            '<strong>De las series que se quedan lejos del fallo te recuperas en horas; de las series al fallo, en uno o dos días.</strong> Por eso QualiReps mide tu máximo con 2 repeticiones en reserva, y por eso un test completo inicia una recuperación de 24 horas.',
+            '<strong>De las series que se quedan lejos del fallo te recuperas en horas; de las series al fallo, en uno o dos días.</strong> Por eso QualiReps mide tu máximo con 2 repeticiones en reserva y nunca te pide llegar al fallo.',
           label: 'Morán-Navarro et al., 2017 →',
         },
         {
@@ -280,7 +280,7 @@ export const es = {
         },
         {
           caption: 'Tu carga, tu decisión',
-          alt: 'Pantalla «Tu máximo», al pasar a 62,5 kg: «¿Cómo quieres establecer tu máximo?» con cuatro opciones: Serie de control, marcada como Recomendado (tantas repeticiones limpias como puedas, dejando 2 en reserva; no hace falta descansar 24 h), Usar el máximo estimado (inicio sugerido: 8 reps), Ya hice el test y Test completo',
+          alt: 'Pantalla «Tu máximo», al pasar a 62,5 kg: «¿Cómo quieres establecer tu máximo?» con cuatro opciones: Serie de control, marcada como Recomendado (tantas repeticiones limpias como puedas, dejando 2 en reserva), Usar el máximo estimado (inicio sugerido: 8 reps), Ya hice el test y Test completo',
         },
         {
           caption: 'Cada serie, guardada',
@@ -377,8 +377,8 @@ export const es = {
         paras: [],
         items: [
           'Cada ejercicio parte de un máximo: tus mejores repeticiones limpias, o tus mejores segundos limpios en un isométrico.',
-          'Puedes establecer tu máximo de cuatro maneras. Una serie de control, la recomendada: tantas repeticiones limpias como puedas, dejando 2 en reserva; tu máximo pasa a ser esas repeticiones más 2, más alto o más bajo que antes, y no hace falta descansar 24 horas. Un test completo, hasta tu última repetición limpia, seguido de 24 horas de recuperación. Un test que ya hiciste. O una estimación, marcada como tal, que la app te sugiere confirmar con una serie de control. Al empezar un ejercicio, elige un nivel o una carga con los que puedas hacer de 5 a 10 repeticiones limpias: ahí es donde mejor se ajustan las series. Un isométrico tiene su propio control, el isométrico de control, también recomendado: aguanta hasta la primera señal de que pierdes la posición (la cadera se hunde, el agarre cede o el temblor te desestabiliza) y entonces detente; el tiempo aguantado pasa a ser tu máximo, marcado como estimado, y no hace falta descansar 24 horas. Con un máximo de menos de 3 repeticiones, o de menos de 10 segundos en un isométrico, se hace un test completo: una serie de control necesita margen para al menos una repetición con 2 en reserva.',
-          'Tu máximo también sube cuando una serie muestra que puedes hacer más: las repeticiones que hiciste más las que te quedaban, marcado como estimado. Solo una serie de control, un isométrico de control o un test pueden bajarlo.',
+          'Puedes establecer tu máximo de cuatro maneras. Una serie de control, la recomendada: tantas repeticiones limpias como puedas, dejando 2 en reserva; tu máximo pasa a ser esas repeticiones más 2, más alto o más bajo que antes, sin esfuerzo máximo. Un test completo, hasta tu última repetición limpia, seguido de al menos 15 minutos de descanso. Un test que ya hiciste. O una estimación, marcada como tal, que la app te sugiere confirmar con una serie de control. Al empezar un ejercicio, elige un nivel o una carga con los que puedas hacer de 5 a 10 repeticiones limpias: ahí es donde mejor se ajustan las series. Un isométrico tiene su propio control, el isométrico de control, también recomendado: aguanta hasta la primera señal de que pierdes la posición (la cadera se hunde, el agarre cede o el temblor te desestabiliza) y entonces detente; el tiempo aguantado pasa a ser tu máximo, marcado como estimado, sin esfuerzo máximo. Con un máximo de menos de 3 repeticiones, o de menos de 10 segundos en un isométrico, se hace un test completo: una serie de control necesita margen para al menos una repetición con 2 en reserva.',
+          'Tu máximo también sube cuando una serie muestra que puedes hacer más: las repeticiones que hiciste más las que te quedaban, marcado como estimado. Solo una serie de control, un isométrico de control, un test o una serie con 0 en reserva pueden bajarlo.',
         ],
       },
       {
@@ -395,9 +395,9 @@ export const es = {
         h: 'Descanso',
         paras: [],
         items: [
-          'Después de cada serie, toca cuántas repeticiones te quedaban: 0, 1, 2 o 3+. El ejercicio descansa entonces 2 minutos si te quedaban 4 o más, 3 minutos con 2 o 3, y 5 minutos con 1. Con 3+, la app tiene en cuenta cuánto quedó la serie por debajo de tu máximo.',
-          '0 significa un esfuerzo máximo: el ejercicio descansa 24 horas y, en tu máximo o por encima, cuenta como test de máximo. Antes de guardar un 0, la app te pide confirmarlo; si la serie se queda 2 repeticiones o más por debajo de tu máximo, te pregunta si de verdad era tu límite o si te quedaba 1.',
-          'Un isométrico que alcanza tu máximo: la app te pregunta si fue de verdad un esfuerzo máximo.',
+          'Después de cada serie, toca cuántas repeticiones te quedaban: 0, 1, 2 o 3+. El ejercicio descansa entonces al menos 2 minutos con 3+, 3 minutos con 2, 5 minutos con 1 y 15 minutos con 0. La app toma el valor más prudente: lo que tocaste o lo que la serie quedó por debajo de tu máximo.',
+          '0 marca tu límite: el ejercicio descansa al menos 15 minutos, y tu máximo pasa a ser las repeticiones que hiciste, más alto o más bajo que antes. No es un test. La app muestra entonces: <em>Descanso mínimo: 15 min. Si todavía notas el cansancio, espera un poco más.</em>',
+          'Un isométrico que llega a tu máximo o lo supera también marca tu límite: el tiempo aguantado pasa a ser tu máximo, y el ejercicio descansa al menos 15 minutos.',
           'El descanso se cuenta para cada ejercicio por separado. Los botones de reserva (o <em>Registrar serie</em> en un isométrico) siguen desactivados hasta que el ejercicio vuelve a estar <em>Disponible</em>.',
         ],
       },
@@ -406,9 +406,9 @@ export const es = {
         paras: [],
         items: [
           'Antes de un test completo, calienta: unos minutos de movimiento suave, luego 2 o 3 series cortas de dificultad creciente, un descanso corto y el test.',
-          'Un test completo pone ese ejercicio en <em>Recuperación del test</em> durante 24 horas. Una serie de control o un isométrico de control no: tras una serie de control, el ejercicio descansa 3 minutos, como tras una serie con 2 en reserva; tras un isométrico de control, 5 minutos, como con 1 en reserva. Tus otros ejercicios no se ven afectados.',
+          'Tras un test completo, el ejercicio descansa al menos 15 minutos, con el mismo aviso: <em>Descanso mínimo: 15 min. Si todavía notas el cansancio, espera un poco más.</em> Una serie de control o un isométrico de control no exigen un esfuerzo máximo: tras una serie de control, el ejercicio descansa 3 minutos, como tras una serie con 2 en reserva; tras un isométrico de control, 5 minutos, como con 1 en reserva. Tus otros ejercicios no se ven afectados.',
           'Un nuevo test completo en el mismo nivel espera 48 horas.',
-          'Una serie de control, un isométrico de control o un máximo estimado no inician ninguna recuperación.',
+          'Una serie de control, un isométrico de control o un máximo estimado nunca son un esfuerzo máximo: no añaden descanso al habitual.',
           'Más o menos cada tres semanas, o tras un buen volumen de trabajo, la app te sugiere una serie de control para mantener tu máximo al día, nunca antes de que pase una semana desde la última (un isométrico de control en un isométrico; un test completo con un máximo pequeño).',
         ],
       },
@@ -433,7 +433,7 @@ export const es = {
         h: 'Series registradas después',
         paras: [],
         items: [
-          '<em>Registrar una serie ya hecha</em> guarda una serie que olvidaste registrar. Cuenta en tu volumen y nunca se rechaza: ni durante un descanso, ni durante una recuperación, ni en un día de descanso.',
+          '<em>Registrar una serie ya hecha</em> guarda una serie que olvidaste registrar. Cuenta en tu volumen y nunca se rechaza: ni durante un descanso, ni en un día de descanso.',
           'Una serie ya hecha no puede tener una fecha futura, ni anterior a tu última serie de control, isométrico de control o test de máximo.',
         ],
       },

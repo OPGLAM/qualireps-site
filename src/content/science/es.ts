@@ -82,9 +82,9 @@ export const es: ScienceContent = {
         {
           ul: [
             'Cada serie se calcula a partir de tu máximo y se queda al menos dos repeticiones por debajo.',
-            'Después de cada serie, anotas cuántas repeticiones te quedaban: 0, 1, 2 o 3+. Cuanto más dura fue, más largo el descanso: 2, 3 o 5 minutos.',
-            'Para actualizar tu máximo sin llegar al fallo, una serie de control se detiene con dos repeticiones en reserva, y un isométrico de control se detiene a la primera señal de que pierdes la posición. En ninguno de los dos casos hace falta descansar 24 horas.',
-            'Un test de máximo, o cualquier serie sin nada en reserva, va seguido de 24 horas de descanso para ese ejercicio. Tus otros ejercicios no se ven afectados.',
+            'Después de cada serie, anotas cuántas repeticiones te quedaban: 0, 1, 2 o 3+. Cuanto más dura fue, más largo el descanso: 2, 3 o 5 minutos, y 15 sin nada en reserva.',
+            'Para actualizar tu máximo sin llegar al fallo, una serie de control se detiene con dos repeticiones en reserva, y un isométrico de control se detiene a la primera señal de que pierdes la posición. Ninguno de los dos es un esfuerzo máximo.',
+            'Un test de máximo, o cualquier serie sin nada en reserva, va seguido de al menos 15 minutos de descanso para ese ejercicio; si todavía notas el cansancio, espera un poco más. Tus otros ejercicios no se ven afectados.',
             'Si tu objetivo principal es la masa muscular, apunta a la parte alta de cada rango: acerca las series a tu máximo, siempre con margen.',
           ],
         },
