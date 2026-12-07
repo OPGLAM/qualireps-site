@@ -18,8 +18,15 @@ export const LEGAL_EMAIL = 'legal@qualireps.app';
 /** Public contact for support: license keys, payments, the app (footer + buy/thanks). */
 export const SUPPORT_EMAIL = 'support@qualireps.app';
 
-/** Price shown across the site. One purchase, lifetime access. The same in every language. */
-export const PRICE_LABEL = '9,99 €';
+/**
+ * The price: the one place it is written. One purchase, lifetime access, the
+ * same in every language. `PRICE_AMOUNT` feeds the JSON-LD offer; every price
+ * shown on the site is `PRICE_LABEL`, derived from it (decimal comma,
+ * non-breaking space before the euro sign).
+ */
+export const PRICE_AMOUNT = '14.99';
+export const PRICE_CURRENCY = 'EUR';
+export const PRICE_LABEL = `${PRICE_AMOUNT.replace('.', ',')} €`;
 
 /**
  * The price element: the static price, which Paddle replaces with the local

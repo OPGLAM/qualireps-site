@@ -13,7 +13,7 @@ Production origin: **https://qualireps.app**
 | ---------------- | -------------------------------------------------------------- |
 | `/`              | Home — the strength ledger, offer, install block (`#install`)  |
 | `/how-it-works`  | The exact rules: max, set size, rest, recovery, levels, loads  |
-| `/pricing`       | Pricing (9,99 €, lifetime, no subscription)                    |
+| `/pricing`       | Pricing (14,99 €, lifetime, no subscription)                   |
 | `/buy`           | Paddle checkout overlay (gated by `CHECKOUT_LIVE`)             |
 | `/thanks`        | Purchase success page — shows the issued license key           |
 | `/privacy`       | Privacy policy (rendered from `PRIVACY.md`)                     |

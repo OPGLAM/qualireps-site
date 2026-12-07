@@ -458,8 +458,9 @@ export const de = {
   /** Pricing (src/views/PricingPage.astro). */
   pricing: {
     title: 'Preise – QualiReps',
+    /** Plain text (meta description): `{price}` is the price label. */
     description:
-      'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für 9,99 € einmalig kommen dazu: unbegrenzt viele Übungen, aus den Progressionen und eigene, und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
+      'Eine Übung kostenlos, mit allen Stufen ihrer Progression. Für {price} einmalig kommen dazu: unbegrenzt viele Übungen, aus den Progressionen und eigene, und Gewicht in kg oder lb. Bezahlung über Paddle; kein Abo, keine Werbung.',
     eyebrow: 'Preise',
     /** HTML: `{price}` is the price element. */
     h1Html: 'Eine Übung kostenlos. Alle Progressionen für {price}.',
@@ -510,8 +511,9 @@ export const de = {
   /** Buy (src/views/BuyPage.astro). */
   buy: {
     title: 'QualiReps kaufen – unbefristete Lizenz',
+    /** Plain text (meta description): `{price}` is the price label. */
     description:
-      'Einmalkauf für 9,99 €: eine unbefristete Lizenz, kein Abo, keine Werbung. Du bekommst einen Lizenzschlüssel per E-Mail und auf der Bestätigungsseite.',
+      'Einmalkauf für {price}: eine unbefristete Lizenz, kein Abo, keine Werbung. Du bekommst einen Lizenzschlüssel per E-Mail und auf der Bestätigungsseite.',
     eyebrow: 'Bezahlen',
     h1: 'QualiReps – unbefristete Lizenz',
     /** HTML: `{price}` is the price element. */

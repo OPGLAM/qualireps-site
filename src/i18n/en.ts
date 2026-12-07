@@ -11,10 +11,11 @@
  *    in it are written with the English address (`href="/pricing"`); the page
  *    rewrites them to the page's language (`localizeLinks`).
  *  - `{name}` placeholders are filled by the page (`fmt`). `{price}` becomes
- *    the price element (`<span data-paddle-price>9,99 €</span>`), which Paddle
- *    replaces with the local price.
- *  - The price itself (9,99 €) is not a text: it stays the same in every
- *    language (src/lib/site.ts).
+ *    the price element (`<span data-paddle-price>…</span>`), which Paddle
+ *    replaces with the local price; in a plain text (a meta description) it
+ *    becomes the bare price label.
+ *  - The price itself is not a text: it stays the same in every language and
+ *    is written once, in src/lib/site.ts (`PRICE_AMOUNT`).
  *
  * Copy sources: qualireps-v2/qualireps-audit/Landing page textes.md and the
  * comments of each page (src/views/).
@@ -468,8 +469,9 @@ export const en = {
   /** Pricing (src/views/PricingPage.astro). */
   pricing: {
     title: 'Pricing — QualiReps',
+    /** Plain text (meta description): `{price}` is the price label. */
     description:
-      'One exercise free, with every level of its path. 9,99 € once adds unlimited exercises, on the paths and of your own, and loads in kg or lb. Paid through Paddle; no subscription, no ads.',
+      'One exercise free, with every level of its path. {price} once adds unlimited exercises, on the paths and of your own, and loads in kg or lb. Paid through Paddle; no subscription, no ads.',
     eyebrow: 'Pricing',
     /** HTML: `{price}` is the price element. */
     h1Html: 'One exercise free. Every path for {price}.',
@@ -520,8 +522,9 @@ export const en = {
   /** Buy (src/views/BuyPage.astro). */
   buy: {
     title: 'Buy QualiReps — lifetime license',
+    /** Plain text (meta description): `{price}` is the price label. */
     description:
-      'One-time 9,99 € purchase: a lifetime license, no subscription, no ads. Delivered as a license key by email and on the success page.',
+      'One-time {price} purchase: a lifetime license, no subscription, no ads. Delivered as a license key by email and on the success page.',
     eyebrow: 'Checkout',
     h1: 'QualiReps — lifetime license',
     /** HTML: `{price}` is the price element. */

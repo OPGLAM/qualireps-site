@@ -6,7 +6,7 @@
 // (src/lib/checkout.ts, src/server/paddle.ts `licenseLangOf`).
 import Base from '../layouts/Base.astro';
 import PaddlePrice from '../components/PaddlePrice.astro';
-import { priceHtml } from '../lib/site';
+import { PRICE_LABEL, priceHtml } from '../lib/site';
 import { fmt, localizeLinks, t, type Lang } from '../i18n';
 import { PADDLE_LOCALES, checkoutCustomData } from '../lib/checkout';
 
@@ -23,7 +23,7 @@ const b = d.buy;
 const html = (text: string) => localizeLinks(fmt(text, { price: priceHtml() }), lang);
 
 const title = b.title;
-const description = b.description;
+const description = fmt(b.description, { price: PRICE_LABEL });
 ---
 
 <Base title={title} description={description} path="/buy" lang={lang} noindex>

@@ -22,7 +22,7 @@ const html = (text: string) =>
   localizeLinks(fmt(text, { price: priceHtml(), app: `<a href="${APP_URL}">${APP_HOST}</a>` }), lang);
 
 const title = p.title;
-const description = p.description;
+const description = fmt(p.description, { price: PRICE_LABEL });
 ---
 
 <Base title={title} description={description} path="/pricing" lang={lang}>

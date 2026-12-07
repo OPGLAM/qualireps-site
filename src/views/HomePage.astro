@@ -10,7 +10,7 @@ import PlatformInstall from '../components/PlatformInstall.astro';
 import PaddlePrice from '../components/PaddlePrice.astro';
 import { groupByFamily } from '../lib/content';
 import { getGuides } from '../lib/guides';
-import { SITE_ORIGIN, PRICE_LABEL, priceHtml } from '../lib/site';
+import { SITE_ORIGIN, PRICE_AMOUNT, PRICE_CURRENCY, PRICE_LABEL, priceHtml } from '../lib/site';
 import { fmt, linkTo, localizeLinks, localizePath, t, type Lang } from '../i18n';
 
 import heroShot from '../assets/screenshots/01-dashboard.png';
@@ -65,7 +65,7 @@ const jsonLd = [
     name: 'QualiReps',
     applicationCategory: 'HealthApplication',
     operatingSystem: 'Web, Android, iOS',
-    offers: { '@type': 'Offer', price: '9.99', priceCurrency: 'EUR' },
+    offers: { '@type': 'Offer', price: PRICE_AMOUNT, priceCurrency: PRICE_CURRENCY },
     description,
     url: SITE_ORIGIN + (lang === 'en' ? '' : localizePath('/', lang)),
     inLanguage: lang,

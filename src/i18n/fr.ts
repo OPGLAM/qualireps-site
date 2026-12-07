@@ -460,8 +460,9 @@ export const fr = {
   /** Pricing (src/views/PricingPage.astro). */
   pricing: {
     title: 'Tarifs — QualiReps',
+    /** Plain text (meta description): `{price}` is the price label. */
     description:
-      'Un exercice gratuit, avec tous les niveaux de son parcours. Pour 9,99 € une fois : des exercices illimités, sur les parcours comme personnalisés, et des charges en kg ou en lb. Paiement via Paddle ; pas d’abonnement, pas de publicité.',
+      'Un exercice gratuit, avec tous les niveaux de son parcours. Pour {price} une fois : des exercices illimités, sur les parcours comme personnalisés, et des charges en kg ou en lb. Paiement via Paddle ; pas d’abonnement, pas de publicité.',
     eyebrow: 'Tarifs',
     /** HTML: `{price}` is the price element. */
     h1Html: 'Un exercice gratuit. Tous les parcours pour {price}.',
@@ -512,8 +513,9 @@ export const fr = {
   /** Buy (src/views/BuyPage.astro). */
   buy: {
     title: 'Acheter QualiReps — licence à vie',
+    /** Plain text (meta description): `{price}` is the price label. */
     description:
-      'Un seul achat de 9,99 € : une licence à vie, sans abonnement, sans publicité. Livrée sous forme de clé de licence, par e-mail et sur la page de confirmation.',
+      'Un seul achat de {price} : une licence à vie, sans abonnement, sans publicité. Livrée sous forme de clé de licence, par e-mail et sur la page de confirmation.',
     eyebrow: 'Paiement',
     h1: 'QualiReps — licence à vie',
     /** HTML: `{price}` is the price element. */

@@ -35,7 +35,7 @@ Pages (`src/pages/`):
 - `/how-it-works` — the exact rules (max and check sets, set range, reserve and
   rest, full tests and recovery, breaks, levels and loads, past sets, rest
   days), checked against the app code (qualireps-v2 @ 810f662).
-- `/pricing` — single-story pricing (9,99 €, lifetime, no subscription).
+- `/pricing` — single-story pricing (14,99 €, lifetime, no subscription).
 - `/buy` — Paddle checkout overlay (gated by `CHECKOUT_LIVE`).
 - `/thanks` — purchase success page; surfaces the issued license key.
 - `/privacy`, `/terms`, `/refund` — legal pages rendered from `PRIVACY.md`,
@@ -54,7 +54,7 @@ API routes (serverless, `prerender = false`):
 
 Components (`src/components/`): `PlatformInstall` (Android/Desktop/iOS install
 steps; iOS uses the single canonical 4-step list covering iPhone + iPad),
-`PaddlePrice` (localized price via `Paddle.PricePreview` with 9,99 € static
+`PaddlePrice` (localized price via `Paddle.PricePreview` with 14,99 € static
 fallback), `PlayBadge` + `QRCode` (gated behind `PLAY_TWA_ENABLED`), `FicheCard`,
 `Logo`.
 
@@ -92,7 +92,7 @@ Form content is synced (committed) from the `qualireps-v2` app repo via
 - **Paddle integration (merchant of record):** client opens the Paddle overlay
   from `/buy`; `api/paddle/webhook.ts` fulfills purchases; `api/license.ts`
   returns the license key; Ed25519-derived license keys (`src/server/`). Static
-  9,99 € fallback price, localized at runtime via `Paddle.PricePreview`.
+  14,99 € fallback price, localized at runtime via `Paddle.PricePreview`.
 - **Fonts/assets:** self-hosted Inter (`public/fonts/`); third-party scripts load from cdn.paddle.com and gc.zgo.at.
 - **Content pipeline:** `npm run sync-content <sha>` copies form guides from
   `qualireps-v2` at a pinned commit into `src/content/forms/` (committed to git
