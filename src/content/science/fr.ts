@@ -92,6 +92,7 @@ export const fr: ScienceContent = {
             'Si le volume musculaire est ton objectif principal, vise le haut de chaque fourchette : il rapproche les séries de ton max, toujours avec une marge.',
           ],
         },
+        { p: 'Pour la force, la recherche montre des progrès dès quelques séries par semaine, à condition de pratiquer régulièrement ([[ACSM 2026]]) ; QualiReps propose 2 séries par jour pour en faire une habitude.' },
         { p: 'QualiReps applique ces résultats. L’application n’est approuvée ni par l’ACSM ni par les auteurs cités.' },
       ],
     },

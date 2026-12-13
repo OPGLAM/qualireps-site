@@ -94,6 +94,7 @@ export const en: ScienceContent = {
             'If muscle size is your main goal, aim for the high end of each range: it brings sets closer to your max, still with a margin.',
           ],
         },
+        { p: 'For strength, research shows progress from just a few sets a week, as long as you practice regularly ([[ACSM 2026]]); QualiReps suggests 2 sets a day to make it a habit.' },
         { p: 'QualiReps applies these findings. It is not endorsed by the ACSM or by any of the authors cited.' },
       ],
     },
