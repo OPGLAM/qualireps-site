@@ -88,7 +88,7 @@ export const es: ScienceContent = {
             'Si tu objetivo principal es la masa muscular, apunta a la parte alta de cada rango: acerca las series a tu máximo, siempre con margen.',
           ],
         },
-        { p: 'Para la fuerza, la investigación muestra progresos desde unas pocas series por semana, siempre que practiques con regularidad ([[ACSM 2026]]); QualiReps propone 2 series al día para convertirlo en un hábito.' },
+        { p: 'Para la fuerza, la investigación muestra progresos desde unas pocas series por semana, siempre que practiques con regularidad ([[ACSM 2026]]); QualiReps propone al menos 2 series al día, todos los días si puedes, para convertirlo en un hábito.' },
         {
           p: 'QualiReps aplica estos resultados. No cuenta con el respaldo del ACSM ni de ninguno de los autores citados.',
         },

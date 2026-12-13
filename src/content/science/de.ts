@@ -89,7 +89,7 @@ export const de: ScienceContent = {
             'Wenn Muskelmasse dein Hauptziel ist, peile das obere Ende jedes Bereichs an: Es bringt die Sätze näher an dein Max, weiterhin mit Spielraum.',
           ],
         },
-        { p: 'Für Kraft zeigt die Forschung Fortschritte schon ab wenigen Sätzen pro Woche, solange du regelmäßig trainierst ([[ACSM 2026]]); QualiReps schlägt 2 Sätze pro Tag vor, damit daraus eine Gewohnheit wird.' },
+        { p: 'Für Kraft zeigt die Forschung Fortschritte schon ab wenigen Sätzen pro Woche, solange du regelmäßig trainierst ([[ACSM 2026]]); QualiReps schlägt mindestens 2 Sätze pro Tag vor, möglichst jeden Tag, damit daraus eine Gewohnheit wird.' },
         {
           p: 'QualiReps wendet diese Ergebnisse an. Weder das ACSM noch die zitierten Autorinnen und Autoren stehen hinter QualiReps.',
         },
